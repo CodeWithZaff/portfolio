@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "phase": "phase-1e-motion-design",
+    "version": "1.0.0",
+    "matchMediaEngine": "gsap.matchMedia()"
+  },
+  "tiers": [
+    {
+      "tier": "desktop",
+      "mediaQuery": "(min-width: 1024px)",
+      "testedWidths": [1920, 1440, 1280, 1024],
+      "lenisEnabled": true,
+      "horizontalPinEnabled": true,
+      "stickyExperienceHeader": true,
+      "footerCurtainParallax": true,
+      "magneticCtaQuery": "(min-width: 1024px) and (pointer: fine)",
+      "heroEntranceMaxSec": 0.9,
+      "staggerMaxChildren": 8
+    },
+    {
+      "tier": "tablet",
+      "mediaQuery": "(min-width: 768px) and (max-width: 1023px)",
+      "testedWidths": [768],
+      "lenisEnabled": false,
+      "horizontalPinEnabled": false,
+      "stickyExperienceHeader": false,
+      "footerCurtainParallax": false,
+      "magneticCtaQuery": "disabled",
+      "heroEntranceMaxSec": 0.65,
+      "workFallbackLayout": "Vertical 2-column or stacked panel flow with zero pin spacers"
+    },
+    {
+      "tier": "mobile",
+      "mediaQuery": "(max-width: 767px)",
+      "testedWidths": [430, 390, 360, 320],
+      "lenisEnabled": false,
+      "horizontalPinEnabled": false,
+      "stickyExperienceHeader": false,
+      "footerCurtainParallax": false,
+      "magneticCtaQuery": "disabled",
+      "heroEntranceMaxSec": 0.5,
+      "workFallbackLayout": "Single-column stacked cards with full readability and touch targets >=44px",
+      "parallaxDisabled": true
+    }
+  ]
+}

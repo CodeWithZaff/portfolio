@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-motion-mode="full">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Work Archive Motion Prototype — MD Zafar Ansari</title>
+  <script>(function(){var p=new URLSearchParams(location.search);var t=p.get('theme')||localStorage.getItem('p1e_theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);var rm=p.get('motion')||localStorage.getItem('p1e_motion');if(rm==='reduced'||(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches&&rm!=='full'))document.documentElement.setAttribute('data-motion-mode','reduced');})();</script>
+  <link rel="stylesheet" href="vendor/lenis.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <div class="route-curtain" aria-hidden="true"></div>
+  <div class="prototype-banner font-mono"><span>PHASE 1E MOTION PROTOTYPE // /work/ ARCHIVE</span><a href="index.html" data-route-link>← Back to Homepage</a></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-lockup" data-route-link>
+        <svg width="28" height="24" viewBox="0 0 110 94" aria-hidden="true">
+          <path d="M4,6 H68 L14,88 H74" fill="none" stroke="currentColor" stroke-width="10"/>
+          <path d="M38,88 L70,12 L102,88" fill="none" stroke="var(--accent-primary)" stroke-width="10"/>
+          <line x1="50" y1="62" x2="90" y2="62" stroke="var(--accent-secondary)" stroke-width="8"/>
+        </svg>
+        <span class="brand-name font-display">ZAFAR ANSARI</span>
+      </a>
+      <nav class="nav-links font-mono" aria-label="Primary">
+        <a href="index.html" data-route-link>Home</a>
+        <a href="work.html" class="active" data-route-link>Work</a>
+        <a href="index.html#contact" data-route-link>Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button id="motion-toggle" class="icon-btn font-mono" type="button" aria-pressed="false">FX: Full</button>
+        <button id="theme-toggle" class="icon-btn font-mono" type="button" aria-pressed="false">☀ Light</button>
+      </div>
+    </div>
+    <div class="progress-bar" aria-hidden="true"></div>
+  </header>
+
+  <main id="main-content" class="scene">
+    <div class="container">
+      <p class="eyebrow font-mono">ENGINEERING ARCHIVE // FLAGSHIP &amp; SUPPORTING</p>
+      <h1 class="h2 font-display">Selected Platforms, Microservices &amp; Automation Systems</h1>
+      <p class="lead">Organized across Headless CMS, Full-Stack Microservices, AI Orchestration, and E-Commerce builds. Unverified candidates remain excluded.</p>
+
+      <div class="tab-group" style="margin-bottom:32px;" role="group" aria-label="Filter projects by category">
+        <button class="tab-btn font-mono" data-filter="all" aria-pressed="true">All (7)</button>
+        <button class="tab-btn font-mono" data-filter="architecture" aria-pressed="false">Architecture &amp; CMS</button>
+        <button class="tab-btn font-mono" data-filter="automation" aria-pressed="false">AI &amp; Automation</button>
+        <button class="tab-btn font-mono" data-filter="ecommerce" aria-pressed="false">E-Commerce</button>
+        <button class="tab-btn font-mono" data-filter="none-demo" aria-pressed="false">Empty State Demo</button>
+      </div>
+
+      <div class="eco-grid" style="grid-template-columns:repeat(auto-fit,minmax(290px,1fr));">
+        <article class="project-panel" data-category="architecture">
+          <span class="font-mono" style="font-size:11px;color:var(--accent-primary);">01 // FLAGSHIP · HEADLESS CMS</span>
+          <h2 class="h3 font-display">WILA Headless CMS Architecture</h2>
+          <p style="font-size:14px;color:var(--text-secondary);margin:0;">Next.js 15 + React 19 + TypeScript 5.8 + Tailwind v4 decoupled from WordPress REST API + ADRs.</p>
+          <a href="case-study-wila.html" class="btn btn-primary btn-sm" data-route-link>Read Case Study →</a>
+        </article>
+        <article class="project-panel" data-category="automation">
+          <span class="font-mono" style="font-size:11px;color:var(--accent-primary);">02 // FLAGSHIP · MICROSERVICE</span>
+          <h2 class="h3 font-display">Student Admission &amp; PDF Automation</h2>
+          <p style="font-size:14px;color:var(--text-secondary);margin:0;">React/TS admission portal + Node.js barcode PDF service + Playwright/Jest QA.</p>
+          <a href="case-study-admission.html" class="btn btn-primary btn-sm" data-route-link>Read Case Study →</a>
+        </article>
+        <article class="project-panel" data-category="automation">
+          <span class="font-mono" style="font-size:11px;color:var(--accent-secondary);">03 // FLAGSHIP · AI OPS</span>
+          <h2 class="h3 font-display">AI-Driven Business Operations</h2>
+          <p style="font-size:14px;color:var(--text-secondary);margin:0;">n8n + AI agents automating lead intake, validation, routing &amp; SEO content workflows.</p>
+        </article>
+        <article class="project-panel" data-category="architecture">
+          <span class="font-mono" style="font-size:11px;color:var(--accent-primary);">04 // FLAGSHIP · INTEGRATION</span>
+          <h2 class="h3 font-display">Unified EdTech Platform</h2>
+          <p style="font-size:14px;color:var(--text-secondary);margin:0;">WordPress funnels + React/Node.js LMS backend unified via Salesforce CRM.</p>
+        </article>
+        <article class="project-panel" data-category="architecture">
+          <span class="font-mono" style="font-size:11px;color:var(--accent-primary);">05 // FLAGSHIP · GUTENBERG</span>
+          <h2 class="h3 font-display">Custom Gutenberg Block Engineering</h2>
+          <p style="font-size:14px;color:var(--text-secondary);margin:0;">Drag Globe, Marquee &amp; Hover Cards powering scalable reusable landing page architectures.</p>
+        </article>
+        <article class="project-panel" data-category="automation">
+          <span class="font-mono" style="font-size:11px;color:var(--text-muted);">06 // SUPPORTING · CRM</span>
+          <h2 class="h3 font-display">Salesforce CRM Integration Workflows</h2>
+          <p style="font-size:14px;color:var(--text-secondary);margin:0;">Standardized multi-form lead intake across multiple campaign landing pages integrated via Pabbly Connect.</p>
+        </article>
+        <article class="project-panel" data-category="ecommerce">
+          <span class="font-mono" style="font-size:11px;color:var(--text-muted);">07 // SUPPORTING · COMMERCE</span>
+          <h2 class="h3 font-display">Custom E-Commerce Storefronts</h2>
+          <p style="font-size:14px;color:var(--text-secondary);margin:0;">Custom themes, payment gateways &amp; checkout UX (employer &amp; dates pending).</p>
+        </article>
+      </div>
+
+      <div id="archive-empty" style="display:none;margin-top:24px;padding:32px;border:1px dashed var(--border-control);border-radius:6px;">
+        <p style="margin:0 0 12px;font-weight:700;">No matching projects in this filter.</p>
+        <button id="archive-reset-btn" class="btn btn-secondary btn-sm" type="button">Reset Filters</button>
+      </div>
+    </div>
+  </main>
+
+  <script defer src="vendor/gsap.min.js"></script>
+  <script defer src="vendor/ScrollTrigger.min.js"></script>
+  <script defer src="vendor/lenis.min.js"></script>
+  <script defer src="prototype.js"></script>
+</body>
+</html>

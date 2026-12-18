@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560">
+  <rect width="1200" height="560" fill="#090C12"/>
+  <g stroke="#171E2E" stroke-width="1">
+    <line x1="60" y1="0" x2="60" y2="560"/><line x1="120" y1="0" x2="120" y2="560"/><line x1="180" y1="0" x2="180" y2="560"/><line x1="240" y1="0" x2="240" y2="560"/><line x1="300" y1="0" x2="300" y2="560"/><line x1="360" y1="0" x2="360" y2="560"/><line x1="420" y1="0" x2="420" y2="560"/><line x1="480" y1="0" x2="480" y2="560"/><line x1="540" y1="0" x2="540" y2="560"/><line x1="600" y1="0" x2="600" y2="560"/><line x1="660" y1="0" x2="660" y2="560"/><line x1="720" y1="0" x2="720" y2="560"/><line x1="780" y1="0" x2="780" y2="560"/><line x1="840" y1="0" x2="840" y2="560"/><line x1="900" y1="0" x2="900" y2="560"/><line x1="960" y1="0" x2="960" y2="560"/><line x1="1020" y1="0" x2="1020" y2="560"/><line x1="1080" y1="0" x2="1080" y2="560"/><line x1="1140" y1="0" x2="1140" y2="560"/>
+    <line x1="0" y1="60" x2="1200" y2="60"/><line x1="0" y1="120" x2="1200" y2="120"/><line x1="0" y1="180" x2="1200" y2="180"/><line x1="0" y1="240" x2="1200" y2="240"/><line x1="0" y1="300" x2="1200" y2="300"/><line x1="0" y1="360" x2="1200" y2="360"/><line x1="0" y1="420" x2="1200" y2="420"/><line x1="0" y1="480" x2="1200" y2="480"/><line x1="0" y1="540" x2="1200" y2="540"/>
+  </g>
+  <rect x="24" y="20" width="1152" height="520" rx="6" fill="none" stroke="#273248" stroke-width="1.5"/>
+  <text x="48" y="58" fill="#22D3EE" font-family="JetBrains Mono, monospace" font-size="13" letter-spacing="1.5">ACCESSIBILITY ARCHITECTURE // WCAG 2.2 PREFERS-REDUCED-MOTION</text>
+  <text x="48" y="92" fill="#F4F6FA" font-family="Instrument Sans, Inter, sans-serif" font-size="26" font-weight="700">Accessibility Motion Contract: Full Motion vs Reduced Motion</text>
+  
+  <rect x="48" y="145" width="540" height="340" rx="6" fill="#101520" stroke="#22D3EE"/>
+  <text x="72" y="182" fill="#22D3EE" font-family="JetBrains Mono, monospace" font-size="13">FULL MOTION MODE (DEFAULT WHEN PREFERS-NO-PREFERENCE)</text>
+  <text x="72" y="224" fill="#F4F6FA" font-family="Inter, sans-serif" font-size="14">• Hero Split-Word Unmask + 4.2s Isometric Lattice Float</text>
+  <text x="72" y="256" fill="#F4F6FA" font-family="Inter, sans-serif" font-size="14">• Lenis Inertia Scroll Synced on GSAP Ticker</text>
+  <text x="72" y="288" fill="#F4F6FA" font-family="Inter, sans-serif" font-size="14">• Pinned Horizontal Work Showcase (&gt;= 1024px)</text>
+  <text x="72" y="320" fill="#F4F6FA" font-family="Inter, sans-serif" font-size="14">• Tabular Numeric Counters &amp; Scrubbed Timeline Spine</text>
+  <text x="72" y="352" fill="#F4F6FA" font-family="Inter, sans-serif" font-size="14">• In-View Animated Automation SVG Data Flow</text>
+  <text x="72" y="384" fill="#F4F6FA" font-family="Inter, sans-serif" font-size="14">• Route Curtain Wipe (200ms) + Magnetic CTAs (&lt;=12px)</text>
+
+  <rect x="612" y="145" width="540" height="340" rx="6" fill="#101520" stroke="#34D399"/>
+  <text x="636" y="182" fill="#34D399" font-family="JetBrains Mono, monospace" font-size="13">REDUCED MOTION MODE (OS MEDIA QUERY OR FX: REDUCED TOGGLE)</text>
+  <text x="636" y="224" fill="#F4F6FA" font-family="Inter, sans-serif" font-size="14">• All Elements Immediately Visible (opacity: 1, transform: none)</text>
+  <text x="636" y="256" fill="#F4F6FA" font-family="Inter, sans-serif" font-size="14">• Lenis Destroyed — Native Instant Scroll Restored</text>
+  <text x="636" y="288" fill="#F4F6FA" font-family="Inter, sans-serif" font-size="14">• Zero Pin Spacers — Vertical 2-Col / Stacked Work Grid</text>
+  <text x="636" y="320" fill="#F4F6FA" font-family="Inter, sans-serif" font-size="14">• Final KPI Values &amp; Full ScaleY(1) Spine Shown Immediately</text>
+  <text x="636" y="352" fill="#F4F6FA" font-family="Inter, sans-serif" font-size="14">• Automation Flow Loop Paused; Static Arrows &amp; Inspector Active</text>
+  <text x="636" y="384" fill="#F4F6FA" font-family="Inter, sans-serif" font-size="14">• Zero Curtain Delay; Instant Color/Border Hover &amp; Focus Rings</text>
+
+</svg>

@@ -1,0 +1,117 @@
+{
+  "verifiedAt": "2026-12-18",
+  "scope": "Existing production assets and approved Phase 1D artifacts preserved alongside Phase 1E checkpoint",
+  "fileCount": 22,
+  "files": [
+    {
+      "path": "index.html",
+      "bytes": 14040,
+      "sha256": "5b2387dd9ce8edcd7bf4340e2aa07ab39b7a0394e0767e158428c1aa5e80747b"
+    },
+    {
+      "path": "styles.css",
+      "bytes": 15209,
+      "sha256": "2f2535dc1335b995ec9f265aa841006e9eeae630c18655e43cdd1d818fca5db9"
+    },
+    {
+      "path": "script.js",
+      "bytes": 191,
+      "sha256": "19a75eedc7fc633f10a0e209942d0d184e49c35396069909337a5394122222e1"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 219,
+      "sha256": "c66ad73f0b8e42399176a1a02a2a41c9b154175382d370bef15a93eede7df079"
+    },
+    {
+      "path": "design/tokens/design-tokens.json",
+      "bytes": 12217,
+      "sha256": "0c77f6da360a9e303fd6ca498d11d1cf596ca03f299a2388421dafd98ec11d64"
+    },
+    {
+      "path": "design/brand/za-monogram.svg",
+      "bytes": 592,
+      "sha256": "aea3d3b214f45bd78e9313c588c1f24f255bb0e74eb069f5be690e261a265a95"
+    },
+    {
+      "path": "prototypes/portfolio-v2/404.html",
+      "bytes": 1500,
+      "sha256": "23294e914be96468bb6c871e68e8dc07a0b1c622b3fcf243eb563e5cc2ba2ff3"
+    },
+    {
+      "path": "prototypes/portfolio-v2/case-study-admission.html",
+      "bytes": 3234,
+      "sha256": "f6993cd2568fcd4c6bbb981ba019b6e8402b79f9805e3004ba046bc6de3d64ec"
+    },
+    {
+      "path": "prototypes/portfolio-v2/case-study-wila.html",
+      "bytes": 3815,
+      "sha256": "e4e007c1049b0a1aa965aba4f9c93c885af8bb3850a51c53473f1b346ee7a8f5"
+    },
+    {
+      "path": "prototypes/portfolio-v2/index.html",
+      "bytes": 28038,
+      "sha256": "78d06f1c708555abd30c5d0a9bd7697be248732be02987e59841a69b5532aa5f"
+    },
+    {
+      "path": "prototypes/portfolio-v2/prototype.js",
+      "bytes": 4166,
+      "sha256": "4477be224afab85477e7a059bc7332b37e12d53c88875140309ed9480f9cf0d9"
+    },
+    {
+      "path": "prototypes/portfolio-v2/styles.css",
+      "bytes": 15685,
+      "sha256": "e06b242b8bffe7283d63266c8afeaa10e21779c91faba16728542238a9f55990"
+    },
+    {
+      "path": "prototypes/portfolio-v2/work.html",
+      "bytes": 6715,
+      "sha256": "e566c28ccfdad40c28e8e6a839b5da8b97e0064e11e97dd8b65ddf5919ee20ca"
+    },
+    {
+      "path": "DP/logo1.png",
+      "bytes": 267410,
+      "sha256": "4ee717abb1d971ca4cb4e155b2361f18d50d99adacf985065838f7f61bfff1b8"
+    },
+    {
+      "path": "DP/logo2.png",
+      "bytes": 299922,
+      "sha256": "acb32d9609a28f55bd8452bd0e75d70bb34b109bc600a86c1ccb210bb8d83aa6"
+    },
+    {
+      "path": "DP/logo3.png",
+      "bytes": 374788,
+      "sha256": "9a6e3b8f2b1823b294915bee47f20cb902b12df0f66caae5ef8db8bcfd50d175"
+    },
+    {
+      "path": "DP/profile-pic (3).png",
+      "bytes": 252612,
+      "sha256": "f191957a8f0e2017ee849b65057bc0d1baee73e5faf05de6746e2cfc568104d4"
+    },
+    {
+      "path": "DP/profile-pic (4).png",
+      "bytes": 364527,
+      "sha256": "c5eb7f610a3908433f0fde59c7137e1f06aedb63287afdfb15e3c756da30333d"
+    },
+    {
+      "path": "DP/profile-pic (5).png",
+      "bytes": 357842,
+      "sha256": "035018eb4f8a63069c6d0af9b54fae7e4b6e1f31d44b5ddc5e820fefb9cc7687"
+    },
+    {
+      "path": "images/amazon.PNG",
+      "bytes": 1063824,
+      "sha256": "11bf7a12cb2d50d25b1d1a4fb194c589fc6fa13acc114670b9785e70204e8f99"
+    },
+    {
+      "path": "images/drum k.JPG",
+      "bytes": 82456,
+      "sha256": "a947947709387b5586d154b975e82a783c2e76383db184773b5e2461cf5c5d07"
+    },
+    {
+      "path": "images/port.PNG",
+      "bytes": 1058118,
+      "sha256": "1f925fcf9c909163f43dcb8988995bb4b7b46724c6260aaa5af04bd63006585a"
+    }
+  ]
+}

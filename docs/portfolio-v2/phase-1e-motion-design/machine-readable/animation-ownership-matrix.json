@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "phase": "phase-1e-motion-design",
+    "version": "1.0.0",
+    "principle": "Single owner per animated DOM property to prevent transform/CSS transition collisions"
+  },
+  "ownership": [
+    { "componentOrFeature": "Header scroll progress bar (.progress-bar)", "owner": "GSAP ScrollTrigger (desktop/tablet) / CSS fallback", "futureProdOwner": "GSAP ScrollTrigger", "animatedProps": ["scaleX"] },
+    { "componentOrFeature": "Theme crossfade tokens & hover states (.btn, .nav-links a)", "owner": "CSS Transitions", "futureProdOwner": "Tailwind CSS transitions", "animatedProps": ["background-color", "color", "border-color"] },
+    { "componentOrFeature": "Hero typography & CTA entrance", "owner": "GSAP Timeline", "futureProdOwner": "GSAP / Motion", "animatedProps": ["transform", "opacity"] },
+    { "componentOrFeature": "Hero architectural lattice (Variation 01 SVG)", "owner": "GSAP Timeline + ScrollTrigger scrub", "futureProdOwner": "GSAP (SVG static/lightweight)", "animatedProps": ["transform", "opacity"] },
+    { "componentOrFeature": "Global smooth scroll momentum", "owner": "Lenis (driven by gsap.ticker, autoRaf: false)", "futureProdOwner": "Lenis + gsap.ticker", "animatedProps": ["scrollTop"] },
+    { "componentOrFeature": "Mobile drawer open/close", "owner": "CSS + JS class/focus trap", "futureProdOwner": "Motion AnimatePresence or Radix Dialog", "animatedProps": ["opacity", "transform"] },
+    { "componentOrFeature": "Selected Work Horizontal Showcase (>=1024px)", "owner": "GSAP ScrollTrigger (single pin)", "futureProdOwner": "GSAP ScrollTrigger + matchMedia", "animatedProps": ["transform (x)"] },
+    { "componentOrFeature": "Experience vertical spine", "owner": "GSAP ScrollTrigger scrub", "futureProdOwner": "GSAP ScrollTrigger", "animatedProps": ["scaleY"] },
+    { "componentOrFeature": "Ecosystem node highlight / dim", "owner": "CSS state class + JS aria state", "futureProdOwner": "CSS + React state", "animatedProps": ["opacity", "border-color"] },
+    { "componentOrFeature": "Automation SVG packet flow", "owner": "GSAP Tween controlled by ScrollTrigger in-view + Pause button", "futureProdOwner": "GSAP Tween", "animatedProps": ["stroke-dashoffset"] },
+    { "componentOrFeature": "Magnetic fine-pointer CTA", "owner": "GSAP quickTo (pointer: fine only)", "futureProdOwner": "GSAP quickTo / Motion spring", "animatedProps": ["x", "y"] },
+    { "componentOrFeature": "Route transition overlay", "owner": "CSS + GSAP curtain", "futureProdOwner": "Next.js App Router template.tsx + Motion", "animatedProps": ["scaleY", "opacity"] }
+  ]
+}

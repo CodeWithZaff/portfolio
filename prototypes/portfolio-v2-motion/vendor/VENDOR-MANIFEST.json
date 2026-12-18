@@ -1,0 +1,44 @@
+{
+  "gsap": {
+    "version": "3.15.1",
+    "source": "https://gsap.com",
+    "license": "GreenSock Standard No-Charge License (https://gsap.com/standard-license)"
+  },
+  "lenis": {
+    "version": "1.3.31",
+    "source": "https://lenis.darkroom.engineering",
+    "license": "MIT (see LENIS-LICENSE)"
+  },
+  "files": [
+    {
+      "file": "GSAP-README.md",
+      "bytes": 6140,
+      "sha256": "af5842848530b4f645a822a08813c52789982e1d895189f0b3faeb034070225e"
+    },
+    {
+      "file": "gsap.min.js",
+      "bytes": 73357,
+      "sha256": "3d1bea374ab1b703cc5c4105358eec63c4465efdc573931dc116e34a0a190c1b"
+    },
+    {
+      "file": "LENIS-LICENSE",
+      "bytes": 1088,
+      "sha256": "7d1896b31f2eed9f286b05faca067c4e35b2f109ae7c4ed5105220e2d2820228"
+    },
+    {
+      "file": "lenis.css",
+      "bytes": 513,
+      "sha256": "2f668ae84a668327f246faf8a770383a2bf69196d214290fbc4d5548910606c5"
+    },
+    {
+      "file": "lenis.min.js",
+      "bytes": 22315,
+      "sha256": "9eed341d982a1fcfdb7e557afadd428469ab10d5e4934feba87dc837df6f18f2"
+    },
+    {
+      "file": "ScrollTrigger.min.js",
+      "bytes": 44683,
+      "sha256": "b5bb360661f478f0ff6ffa11500d8ce5e2b6aaf6f7288237cdca3aac9548035a"
+    }
+  ]
+}

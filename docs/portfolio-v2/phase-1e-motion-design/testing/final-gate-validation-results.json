@@ -1,0 +1,587 @@
+{
+  "executedAt": "2026-12-18T09:18:25.890Z",
+  "targetBaseUrl": "http://127.0.0.1:18096/prototypes/portfolio-v2-motion",
+  "routeChecks": [
+    {
+      "url": "http://127.0.0.1:18096/prototypes/portfolio-v2-motion/index.html",
+      "status": 200,
+      "bytes": 35338
+    },
+    {
+      "url": "http://127.0.0.1:18096/prototypes/portfolio-v2-motion/work.html",
+      "status": 200,
+      "bytes": 7623
+    },
+    {
+      "url": "http://127.0.0.1:18096/prototypes/portfolio-v2-motion/case-study-wila.html",
+      "status": 200,
+      "bytes": 4648
+    },
+    {
+      "url": "http://127.0.0.1:18096/prototypes/portfolio-v2-motion/case-study-admission.html",
+      "status": 200,
+      "bytes": 4267
+    },
+    {
+      "url": "http://127.0.0.1:18096/prototypes/portfolio-v2-motion/404.html",
+      "status": 200,
+      "bytes": 2427
+    },
+    {
+      "url": "http://127.0.0.1:18096/prototypes/portfolio-v2-motion/motion-review-viewer.html",
+      "status": 200,
+      "bytes": 11144
+    },
+    {
+      "url": "http://127.0.0.1:18096/prototypes/portfolio-v2-motion/styles.css",
+      "status": 200,
+      "bytes": 19226
+    },
+    {
+      "url": "http://127.0.0.1:18096/prototypes/portfolio-v2-motion/prototype.js",
+      "status": 200,
+      "bytes": 30787
+    },
+    {
+      "url": "http://127.0.0.1:18096/prototypes/portfolio-v2-motion/vendor/gsap.min.js",
+      "status": 200,
+      "bytes": 73357
+    },
+    {
+      "url": "http://127.0.0.1:18096/prototypes/portfolio-v2-motion/vendor/ScrollTrigger.min.js",
+      "status": 200,
+      "bytes": 44683
+    },
+    {
+      "url": "http://127.0.0.1:18096/prototypes/portfolio-v2-motion/vendor/lenis.min.js",
+      "status": 200,
+      "bytes": 22315
+    },
+    {
+      "url": "http://127.0.0.1:18096/prototypes/portfolio-v2-motion/vendor/lenis.css",
+      "status": 200,
+      "bytes": 513
+    }
+  ],
+  "runtimeMatrix": [
+    {
+      "id": "FG-01",
+      "name": "Approved 3-workflow mapping & optional Headless Revalidation exclusion",
+      "status": "PASS",
+      "detail": {
+        "wfTabsCount": 3,
+        "wfChecks": {
+          "lead-intake": {
+            "tabText": "1. Intelligent Lead Intake & Routing",
+            "svg0": "Lead Intake",
+            "svg3": "Priority Routing"
+          },
+          "salesforce-sync": {
+            "tabText": "2. Salesforce Integration",
+            "svg0": "Multi-form Lead Intake",
+            "svg3": "Salesforce CRM"
+          },
+          "admission-doc": {
+            "tabText": "3. Student Admission & Documents",
+            "svg0": "Admission Portal",
+            "svg3": "Gov API & QA"
+          }
+        }
+      }
+    },
+    {
+      "id": "FG-16",
+      "name": "Offscreen decorative animation suspension",
+      "status": "PASS",
+      "detail": {
+        "heroAtTop": false,
+        "atAutoLattice": true,
+        "atAutoFlow": false
+      }
+    },
+    {
+      "id": "FG-18",
+      "name": "Continuous hero lattice pause/stop behavior",
+      "status": "PASS",
+      "detail": {
+        "latticeUserPaused": true
+      }
+    },
+    {
+      "id": "FG-17",
+      "name": "Background-tab animation suspension",
+      "status": "PASS",
+      "detail": {
+        "bgHidden": true,
+        "bgPaused": true,
+        "fgPaused": false
+      }
+    },
+    {
+      "id": "FG-19",
+      "name": "Illustrative counter accessibility & aria-label parity",
+      "status": "PASS",
+      "detail": [
+        {
+          "text": "8",
+          "aria": "8",
+          "ok": true
+        },
+        {
+          "text": "4",
+          "aria": "4",
+          "ok": true
+        },
+        {
+          "text": "3",
+          "aria": "3",
+          "ok": true
+        },
+        {
+          "text": "2",
+          "aria": "2",
+          "ok": true
+        },
+        {
+          "text": "100%",
+          "aria": "100%",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "FG-21",
+      "name": "Cinematic closing animation",
+      "status": "PASS",
+      "detail": {
+        "closingOk": true
+      }
+    },
+    {
+      "id": "FG-05",
+      "name": "Native keyboard scrolling",
+      "status": "PASS",
+      "detail": {
+        "kb0": 0,
+        "kb1": 703
+      }
+    },
+    {
+      "id": "FG-06",
+      "name": "Keyboard access to offscreen horizontal project panels",
+      "status": "PASS",
+      "detail": {
+        "idx": 4,
+        "rect": {
+          "x": 824.6485595703125,
+          "y": 271.609375,
+          "width": 540,
+          "height": 630.3125,
+          "top": 271.609375,
+          "right": 1364.6485595703125,
+          "bottom": 901.921875,
+          "left": 824.6485595703125
+        },
+        "readout": "05 / 05"
+      }
+    },
+    {
+      "id": "FG-07",
+      "name": "Previous, Next and dot navigation",
+      "status": "PASS",
+      "detail": {
+        "prevR": "04 / 05",
+        "dotR": "02 / 05",
+        "nextR": "03 / 05"
+      }
+    },
+    {
+      "id": "FG-08",
+      "name": "Fast and reverse scrolling",
+      "status": "PASS",
+      "detail": {
+        "y": 0,
+        "op": "1"
+      }
+    },
+    {
+      "id": "FG-09",
+      "name": "Direct anchor navigation",
+      "status": "PASS",
+      "detail": {
+        "anchY": 754
+      }
+    },
+    {
+      "id": "FG-15",
+      "name": "Light-theme focus visibility",
+      "status": "PASS",
+      "detail": {
+        "theme": "light",
+        "outline": "solid 2px rgb(14, 116, 144)"
+      }
+    },
+    {
+      "id": "FG-11",
+      "name": "Runtime reduced-motion preference changes",
+      "status": "PASS",
+      "detail": {
+        "rmOnPins": 0,
+        "rmOffPins": 1
+      }
+    },
+    {
+      "id": "FG-12",
+      "name": "Resize across 1024px pinning breakpoint (9+ widths verified)",
+      "status": "PASS",
+      "detail": [
+        {
+          "viewport": "1920x1080",
+          "innerWidth": 1920,
+          "scrollWidth": 1905,
+          "overflowPx": -15,
+          "pinSpacers": 1,
+          "lenisActive": true
+        },
+        {
+          "viewport": "1440x900",
+          "innerWidth": 1440,
+          "scrollWidth": 1425,
+          "overflowPx": -15,
+          "pinSpacers": 1,
+          "lenisActive": true
+        },
+        {
+          "viewport": "1280x800",
+          "innerWidth": 1280,
+          "scrollWidth": 1265,
+          "overflowPx": -15,
+          "pinSpacers": 1,
+          "lenisActive": true
+        },
+        {
+          "viewport": "1024x768",
+          "innerWidth": 1024,
+          "scrollWidth": 1009,
+          "overflowPx": -15,
+          "pinSpacers": 1,
+          "lenisActive": true
+        },
+        {
+          "viewport": "1023x768",
+          "innerWidth": 1023,
+          "scrollWidth": 1008,
+          "overflowPx": -15,
+          "pinSpacers": 0,
+          "lenisActive": false
+        },
+        {
+          "viewport": "768x1024",
+          "innerWidth": 768,
+          "scrollWidth": 768,
+          "overflowPx": 0,
+          "pinSpacers": 0,
+          "lenisActive": false
+        },
+        {
+          "viewport": "844x390",
+          "innerWidth": 844,
+          "scrollWidth": 844,
+          "overflowPx": 0,
+          "pinSpacers": 0,
+          "lenisActive": false
+        },
+        {
+          "viewport": "430x932",
+          "innerWidth": 430,
+          "scrollWidth": 430,
+          "overflowPx": 0,
+          "pinSpacers": 0,
+          "lenisActive": false
+        },
+        {
+          "viewport": "390x844",
+          "innerWidth": 390,
+          "scrollWidth": 390,
+          "overflowPx": 0,
+          "pinSpacers": 0,
+          "lenisActive": false
+        },
+        {
+          "viewport": "360x800",
+          "innerWidth": 385,
+          "scrollWidth": 385,
+          "overflowPx": 0,
+          "pinSpacers": 0,
+          "lenisActive": false
+        },
+        {
+          "viewport": "320x640",
+          "innerWidth": 385,
+          "scrollWidth": 385,
+          "overflowPx": 0,
+          "pinSpacers": 0,
+          "lenisActive": false
+        },
+        {
+          "viewport": "1024x768",
+          "innerWidth": 1024,
+          "scrollWidth": 1009,
+          "overflowPx": -15,
+          "pinSpacers": 1,
+          "lenisActive": true
+        }
+      ]
+    },
+    {
+      "id": "FG-13",
+      "name": "Orientation changes (portrait <-> landscape zero overflow)",
+      "status": "PASS",
+      "detail": [
+        {
+          "viewport": "1024x768",
+          "innerWidth": 1024,
+          "scrollWidth": 1009,
+          "overflowPx": -15,
+          "pinSpacers": 1,
+          "lenisActive": true
+        },
+        {
+          "viewport": "768x1024",
+          "innerWidth": 768,
+          "scrollWidth": 768,
+          "overflowPx": 0,
+          "pinSpacers": 0,
+          "lenisActive": false
+        },
+        {
+          "viewport": "844x390",
+          "innerWidth": 844,
+          "scrollWidth": 844,
+          "overflowPx": 0,
+          "pinSpacers": 0,
+          "lenisActive": false
+        },
+        {
+          "viewport": "390x844",
+          "innerWidth": 390,
+          "scrollWidth": 390,
+          "overflowPx": 0,
+          "pinSpacers": 0,
+          "lenisActive": false
+        },
+        {
+          "viewport": "1024x768",
+          "innerWidth": 1024,
+          "scrollWidth": 1009,
+          "overflowPx": -15,
+          "pinSpacers": 1,
+          "lenisActive": true
+        }
+      ]
+    },
+    {
+      "id": "FG-14",
+      "name": "Focus restoration after mobile menu closure",
+      "status": "PASS",
+      "detail": {
+        "openF": "mobile-menu-close",
+        "closeF": {
+          "open": false,
+          "focusId": "mobile-menu-open"
+        }
+      }
+    },
+    {
+      "id": "FG-20",
+      "name": "Animation cleanup after repeated initialization",
+      "status": "PASS",
+      "detail": {
+        "base": 11,
+        "zeroCount": 0,
+        "zeroPins": 0,
+        "endCount": 11,
+        "endPins": 1
+      }
+    },
+    {
+      "id": "FG-22",
+      "name": "Case study motion progression",
+      "status": "PASS",
+      "detail": {
+        "url": "http://127.0.0.1:18096/prototypes/portfolio-v2-motion/case-study-wila.html",
+        "trig": 1,
+        "p0": "matrix(0, 0, 0, 1, 0, 0)",
+        "p1": "matrix(1, 0, 0, 1, 0, 0)"
+      }
+    },
+    {
+      "id": "FG-23",
+      "name": "Page transition behavior & nested route resolution",
+      "status": "PASS",
+      "detail": {
+        "workUrl": "http://127.0.0.1:18096/prototypes/portfolio-v2-motion/work.html",
+        "csUrl": "http://127.0.0.1:18096/prototypes/portfolio-v2-motion/case-study-wila.html"
+      }
+    },
+    {
+      "id": "FG-10",
+      "name": "Browser back and forward behavior",
+      "status": "PASS",
+      "detail": {
+        "backUrl": "http://127.0.0.1:18096/prototypes/portfolio-v2-motion/work.html",
+        "fwdUrl": "http://127.0.0.1:18096/prototypes/portfolio-v2-motion/case-study-wila.html"
+      }
+    },
+    {
+      "id": "FG-04",
+      "name": "Lenis dependency failure fallback",
+      "status": "PASS",
+      "detail": {
+        "gsap": true,
+        "lenis": false
+      }
+    },
+    {
+      "id": "FG-03",
+      "name": "GSAP dependency failure fallback",
+      "status": "PASS",
+      "detail": {
+        "gsap": false,
+        "op": "1"
+      }
+    },
+    {
+      "id": "FG-02",
+      "name": "JavaScript-disabled hero content visibility",
+      "status": "PASS",
+      "detail": {
+        "noJsOp": "1"
+      }
+    }
+  ],
+  "extendedScrollPerformance": {
+    "measuredAt": "2026-12-18T09:18:25.889Z",
+    "targetUrl": "http://127.0.0.1:18096/prototypes/portfolio-v2-motion/index.html",
+    "disclaimer": "Laboratory Headless Chrome CDP measurement against sanitized repository copy — not production field Core Web Vitals.",
+    "durationMs": 3402,
+    "sampleCount": 205,
+    "avgFrameMs": 16.67,
+    "p95FrameMs": 16.7,
+    "maxFrameMs": 16.8,
+    "longTaskCount": 0,
+    "scrollTriggerCount": 8,
+    "pinSpacerCount": 1,
+    "jsHeapUsedBeforeReinitBytes": 1955204,
+    "jsHeapUsedAfterReinitBytes": 2584308,
+    "jsHeapTotalAfterReinitBytes": 6553600
+  },
+  "motionReviewViewer": {
+    "url": "http://127.0.0.1:18096/prototypes/portfolio-v2-motion/motion-review-viewer.html",
+    "state": {
+      "counter": "FRAME 03 / 12",
+      "imgComplete": true
+    }
+  },
+  "viewportMatrix": [
+    {
+      "viewport": "1920x1080",
+      "innerWidth": 1920,
+      "scrollWidth": 1905,
+      "overflowPx": -15,
+      "pinSpacers": 1,
+      "lenisActive": true
+    },
+    {
+      "viewport": "1440x900",
+      "innerWidth": 1440,
+      "scrollWidth": 1425,
+      "overflowPx": -15,
+      "pinSpacers": 1,
+      "lenisActive": true
+    },
+    {
+      "viewport": "1280x800",
+      "innerWidth": 1280,
+      "scrollWidth": 1265,
+      "overflowPx": -15,
+      "pinSpacers": 1,
+      "lenisActive": true
+    },
+    {
+      "viewport": "1024x768",
+      "innerWidth": 1024,
+      "scrollWidth": 1009,
+      "overflowPx": -15,
+      "pinSpacers": 1,
+      "lenisActive": true
+    },
+    {
+      "viewport": "1023x768",
+      "innerWidth": 1023,
+      "scrollWidth": 1008,
+      "overflowPx": -15,
+      "pinSpacers": 0,
+      "lenisActive": false
+    },
+    {
+      "viewport": "768x1024",
+      "innerWidth": 768,
+      "scrollWidth": 768,
+      "overflowPx": 0,
+      "pinSpacers": 0,
+      "lenisActive": false
+    },
+    {
+      "viewport": "844x390",
+      "innerWidth": 844,
+      "scrollWidth": 844,
+      "overflowPx": 0,
+      "pinSpacers": 0,
+      "lenisActive": false
+    },
+    {
+      "viewport": "430x932",
+      "innerWidth": 430,
+      "scrollWidth": 430,
+      "overflowPx": 0,
+      "pinSpacers": 0,
+      "lenisActive": false
+    },
+    {
+      "viewport": "390x844",
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "overflowPx": 0,
+      "pinSpacers": 0,
+      "lenisActive": false
+    },
+    {
+      "viewport": "360x800",
+      "innerWidth": 385,
+      "scrollWidth": 385,
+      "overflowPx": 0,
+      "pinSpacers": 0,
+      "lenisActive": false
+    },
+    {
+      "viewport": "320x640",
+      "innerWidth": 385,
+      "scrollWidth": 385,
+      "overflowPx": 0,
+      "pinSpacers": 0,
+      "lenisActive": false
+    },
+    {
+      "viewport": "1024x768",
+      "innerWidth": 1024,
+      "scrollWidth": 1009,
+      "overflowPx": -15,
+      "pinSpacers": 1,
+      "lenisActive": true
+    }
+  ],
+  "consoleErrors": [],
+  "pageExceptions": [],
+  "httpFailures": []
+}

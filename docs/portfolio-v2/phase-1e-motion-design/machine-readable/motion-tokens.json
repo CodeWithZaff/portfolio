@@ -1,0 +1,68 @@
+{
+  "$schema": "https://tr.designtokens.org/format/",
+  "meta": {
+    "name": "MD Zafar Ansari Portfolio V2 — Motion Design Tokens",
+    "phase": "phase-1e-motion-design",
+    "version": "1.0.0",
+    "basedOnDesignTokens": "../../../design/tokens/design-tokens.json",
+    "designDirection": "Hybrid Architectural Editorial"
+  },
+  "duration": {
+    "instant": { "ms": 0, "sec": 0, "usage": "Reduced-motion immediate state swap" },
+    "micro": { "ms": 150, "sec": 0.15, "usage": "Button press, focus ring, icon shift" },
+    "fast": { "ms": 200, "sec": 0.2, "usage": "Hover states, border highlight, route curtain exit" },
+    "standard": { "ms": 300, "sec": 0.3, "usage": "Tabs, mobile drawer, node focus dim, theme fade" },
+    "magneticReturn": { "ms": 350, "sec": 0.35, "usage": "Pointer leave snap-back on fine-pointer CTAs" },
+    "routeEnter": { "ms": 350, "sec": 0.35, "usage": "Destination route settle reveal" },
+    "reveal": { "ms": 600, "sec": 0.6, "usage": "Scroll section entrance, portrait/image clip-path" },
+    "counter": { "ms": 700, "sec": 0.7, "usage": "Verified CV metric counter interpolation" },
+    "cinematic": { "ms": 900, "sec": 0.9, "usage": "Above-the-fold hero headline choreography" },
+    "scrubLag": { "ms": 800, "sec": 0.8, "usage": "ScrollTrigger scrub smoothing for desktop horizontal showcase" },
+    "spineScrub": { "ms": 600, "sec": 0.6, "usage": "ScrollTrigger scrub smoothing for vertical experience spine" },
+    "dataPacketCycle": { "ms": 2400, "sec": 2.4, "usage": "Linear SVG stroke-dashoffset packet loop when in-view" }
+  },
+  "stagger": {
+    "charMs": 15,
+    "charSec": 0.015,
+    "wordMs": 55,
+    "wordSec": 0.055,
+    "listItemMs": 50,
+    "listItemSec": 0.05,
+    "maxChildrenPerTrigger": 8
+  },
+  "easing": {
+    "architecturalOut": { "css": "cubic-bezier(0.16, 1, 0.3, 1)", "gsap": "expo.out", "usage": "Primary crisp entrance deceleration" },
+    "standardOut": { "css": "cubic-bezier(0.22, 1, 0.36, 1)", "gsap": "power3.out", "usage": "UI transitions, drawer, node highlight" },
+    "gentleOut": { "css": "cubic-bezier(0.25, 1, 0.5, 1)", "gsap": "power2.out", "usage": "Subtle scroll reveals and counters" },
+    "fastExit": { "css": "cubic-bezier(0.4, 0, 1, 1)", "gsap": "power2.in", "usage": "Route exit overlay and drawer close" },
+    "symmetricInOut": { "css": "cubic-bezier(0.45, 0, 0.55, 1)", "gsap": "sine.inOut", "usage": "Idle hero isometric lattice float loop" },
+    "magneticElastic": { "css": "cubic-bezier(0.34, 1.56, 0.64, 1)", "gsap": "elastic.out(1, 0.45)", "usage": "Magnetic CTA pointer-leave spring settlement" },
+    "scrubLinear": { "css": "linear", "gsap": "none", "usage": "Mandatory linear ease for scrubbed ScrollTrigger timelines" }
+  },
+  "distance": {
+    "microShiftPx": 6,
+    "subtleRevealYPx": 16,
+    "heroLineMaskPx": 28,
+    "sectionRevealYPx": 24,
+    "magneticMaxOffsetPx": 12,
+    "magneticStrength": 0.25,
+    "latticeFloatPx": 8,
+    "footerCurtainYPercent": -12
+  },
+  "smoothScroll": {
+    "library": "lenis",
+    "lerp": 0.1,
+    "duration": 1.1,
+    "smoothWheel": true,
+    "autoRaf": false,
+    "syncTarget": "gsap.ticker",
+    "lagSmoothing": 0,
+    "touchNative": true
+  },
+  "constraints": {
+    "compositedPropertiesOnly": ["transform", "opacity", "clip-path", "stroke-dashoffset"],
+    "forbiddenAnimatedProperties": ["width", "height", "top", "left", "margin", "padding", "box-shadow", "filter-blur"],
+    "maxPinnedSectionsPerPage": 1,
+    "maxMagneticElementsPerViewport": 2
+  }
+}

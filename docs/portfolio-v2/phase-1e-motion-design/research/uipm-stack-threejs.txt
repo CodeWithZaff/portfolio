@@ -1,0 +1,46 @@
+﻿## UI Pro Max Stack Guidelines
+**Stack:** threejs | **Query:** scene geometry performance
+**Source:** stacks/threejs.csv | **Found:** 3 results
+
+### Result 1
+- **Category:** Performance
+- **Guideline:** InstancedMesh for Repeated Objects
+- **Description:** Use THREE.InstancedMesh when rendering 50 or more identical objects. It submits all N transforms in one draw call instead of N draw calls and reduces CPU-GPU communication overhead dramatically.
+- **Do:** Use InstancedMesh for any group of 4 meshes sharing the same geometry and material
+- **Don't:** Create 4 separate Mesh objects with the same geometry and material
+- **Code Good:** const COUNT = 500; const iMesh = new THREE.InstancedMesh(geo, mat, COUNT); const matrix = new THREE.Matrix4(); for (let i = 0; i < COUNT; i++) { matrix.setPosition(Math.random()*10, Math.random()*10, Math.random()*10); iMesh.setMatrixAt(i, matrix); } iMesh.instanceMatrix.needsUpdate = true; scene.add(iMesh);
+- **Code Bad:** for (let i = 0; i < 500; i++) { scene.add(new THREE.Mesh(geo, mat)); } // 500 separate draw calls per frame
+- **Severity:** High
+- **Docs URL:** https://threejs.org/docs/#api/en/objects/InstancedMesh
+- **Applies To:** threejs 0.185.1
+- **Status:** active
+- **Verified At:** 2026-08-13
+
+### Result 2
+- **Category:** Geometry
+- **Guideline:** dispose on Scene Removal
+- **Description:** Call geometry.dispose() and material.dispose() and texture.dispose() for every texture map when removing objects from the scene. Three.js never releases GPU resources automatically — they stay in VRAM until explicitly freed.
+- **Do:** Dispose of geometry + material + every texture map before calling scene.remove()
+- **Don't:** Call scene.remove() alone without any dispose calls
+- **Code Good:** function removeMesh(mesh) { scene.remove(mesh); mesh.geometry.dispose(); if (mesh.material.map) mesh.material.map.dispose(); if (mesh.material.normalMap) mesh.material.normalMap.dispose(); mesh.material.dispose(); }
+- **Code Bad:** scene.remove(mesh); // geometry and all texture maps stay in GPU VRAM forever
+- **Severity:** Critical
+- **Docs URL:** https://threejs.org/docs/#api/en/core/BufferGeometry.dispose
+- **Applies To:** threejs 0.185.1
+- **Status:** active
+- **Verified At:** 2026-08-13
+
+### Result 3
+- **Category:** Geometry
+- **Guideline:** Share Geometry Across Meshes
+- **Description:** When multiple objects share the same shape create one geometry instance and pass it to every Mesh. Each Mesh gets its own transform and material while all share a single GPU buffer.
+- **Do:** Create one geometry and pass the same reference to every Mesh constructor
+- **Don't:** Create a separate identical geometry inside a loop for each object
+- **Code Good:** const geo = new THREE.BoxGeometry(1, 1, 1); // one GPU buffer for (let i = 0; i < 200; i++) { const m = new THREE.Mesh(geo, mat); m.position.set(Math.random() * 10, 0, Math.random() * 10); scene.add(m); }
+- **Code Bad:** for (let i = 0; i < 200; i++) { const geo = new THREE.BoxGeometry(1, 1, 1); // 200 separate GPU buffers scene.add(new THREE.Mesh(geo, mat)); }
+- **Severity:** Critical
+- **Docs URL:** https://threejs.org/docs/#api/en/core/BufferGeometry
+- **Applies To:** threejs 0.185.1
+- **Status:** active
+- **Verified At:** 2026-08-13
+

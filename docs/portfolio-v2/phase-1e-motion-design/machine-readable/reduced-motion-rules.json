@@ -1,0 +1,25 @@
+{
+  "meta": {
+    "phase": "phase-1e-motion-design",
+    "version": "1.0.0",
+    "compliance": ["WCAG 2.2 AA", "prefers-reduced-motion: reduce"]
+  },
+  "detectionSources": [
+    "CSS @media (prefers-reduced-motion: reduce)",
+    "JS window.matchMedia('(prefers-reduced-motion: reduce)') live change listener",
+    "In-page accessibility toggle [data-motion-mode='reduced'] / #motion-toggle"
+  ],
+  "rules": {
+    "lenisSmoothScroll": "Disabled cleanly (destroyed and reverted to native instant browser scrolling)",
+    "heroEntrance": "Immediate opacity 1, transform none, clip-path inset(0%); zero blocking entrance",
+    "heroLatticeFloat": "Paused/killed immediately at clean isometric rest frame",
+    "scrollReveals": "All sections and cards stay visible at opacity 1 with zero slide/scale motion",
+    "impactCounters": "Final target metric text rendered immediately on initial paint",
+    "experienceSpine": "Full spine rendered at scaleY(1) statically",
+    "workShowcasePin": "Never pinned; vertical stacked/grid cards with direct anchor/card navigation",
+    "automationDataFlow": "Infinite stroke-dashoffset packet loop paused cleanly; directional arrows remain visible",
+    "magneticButtons": "Zero cursor displacement; standard instant hover border/color shift only",
+    "footerCurtain": "Disabled; footer stays in normal document flow",
+    "routeTransitions": "Instant navigation (no animated curtain wipe)"
+  }
+}

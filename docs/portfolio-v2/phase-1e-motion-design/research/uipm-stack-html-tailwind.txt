@@ -1,0 +1,46 @@
+﻿## UI Pro Max Stack Guidelines
+**Stack:** html-tailwind | **Query:** tailwind transition animation reduced motion
+**Source:** stacks/html-tailwind.csv | **Found:** 3 results
+
+### Result 1
+- **Category:** Accessibility
+- **Guideline:** Reduced motion
+- **Description:** Respect user motion preferences
+- **Do:** motion-reduce:animate-none
+- **Don't:** Ignore motion preferences
+- **Code Good:** motion-reduce:transition-none
+- **Code Bad:** No reduced motion support
+- **Severity:** High
+- **Docs URL:** https://tailwindcss.com/docs/hover-focus-and-other-states#prefers-reduced-motion
+- **Applies To:** html-tailwind 4.3
+- **Status:** active
+- **Verified At:** 2026-08-13
+
+### Result 2
+- **Category:** Animation
+- **Guideline:** Use Tailwind animate utilities
+- **Description:** Built-in animations are optimized and respect reduced-motion
+- **Do:** Use animate-pulse animate-spin animate-ping
+- **Don't:** Custom @keyframes for simple effects
+- **Code Good:** animate-pulse
+- **Code Bad:** @keyframes pulse {...}
+- **Severity:** Medium
+- **Docs URL:** https://tailwindcss.com/docs/animation
+- **Applies To:** html-tailwind 4.3
+- **Status:** active
+- **Verified At:** 2026-08-13
+
+### Result 3
+- **Category:** Animation
+- **Guideline:** Limit bounce animations
+- **Description:** Continuous bounce is distracting and can conflict with reduced-motion preferences
+- **Do:** Use animate-bounce sparingly and add motion-reduce:animate-none
+- **Don't:** Multiple unbounded bounce animations
+- **Code Good:** animate-bounce motion-reduce:animate-none
+- **Code Bad:** 5+ elements with animate-bounce
+- **Severity:** High
+- **Docs URL:** https://tailwindcss.com/docs/hover-focus-and-other-states#prefers-reduced-motion
+- **Applies To:** html-tailwind 4.3
+- **Status:** active
+- **Verified At:** 2026-08-13
+

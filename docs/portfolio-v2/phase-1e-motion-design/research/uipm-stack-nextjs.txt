@@ -1,0 +1,46 @@
+﻿## UI Pro Max Stack Guidelines
+**Stack:** nextjs | **Query:** animation scroll gsap performance
+**Source:** stacks/nextjs.csv | **Found:** 3 results
+
+### Result 1
+- **Category:** Link
+- **Guideline:** Use scroll option appropriately
+- **Description:** Control scroll behavior on navigation
+- **Do:** scroll={false} for tabs pagination
+- **Don't:** Always scroll to top
+- **Code Good:** <Link scroll={false}>
+- **Code Bad:** Manual scroll management
+- **Severity:** Low
+- **Docs URL:** 
+- **Applies To:** nextjs 16.2
+- **Status:** active
+- **Verified At:** 2026-08-13
+
+### Result 2
+- **Category:** Performance
+- **Guideline:** Avoid layout shifts
+- **Description:** Reserve space for dynamic content
+- **Do:** Skeleton loaders aspect ratios
+- **Don't:** Content popping in
+- **Code Good:** <Skeleton className="h-48"/>
+- **Code Bad:** No placeholder for async content
+- **Severity:** High
+- **Docs URL:** https://nextjs.org/docs/app/api-reference/components/image
+- **Applies To:** nextjs 16.2
+- **Status:** active
+- **Verified At:** 2026-08-13
+
+### Result 3
+- **Category:** Performance
+- **Guideline:** Analyze bundle size
+- **Description:** Use @next/bundle-analyzer
+- **Do:** Bundle analyzer in dev
+- **Don't:** Ship large bundles blindly
+- **Code Good:** ANALYZE=true npm run build
+- **Code Bad:** No bundle analysis
+- **Severity:** Medium
+- **Docs URL:** https://nextjs.org/docs/app/building-your-application/optimizing/bundle-analyzer
+- **Applies To:** nextjs 16.2
+- **Status:** active
+- **Verified At:** 2026-08-13
+

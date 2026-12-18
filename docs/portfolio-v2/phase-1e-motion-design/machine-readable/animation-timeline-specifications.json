@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "phase": "phase-1e-motion-design",
+    "version": "1.0.0",
+    "frameBudgetMs": 16.6
+  },
+  "timelines": [
+    {
+      "timelineId": "tl-hero-entrance",
+      "sceneId": "scene-01-hero",
+      "totalDurationSec": 0.9,
+      "autoPlay": true,
+      "repeat": 0,
+      "steps": [
+        { "atSec": 0.0, "target": "#hero .eyebrow, #hero .hero-role", "durationSec": 0.35, "ease": "power3.out", "from": { "y": 14, "opacity": 0 }, "to": { "y": 0, "opacity": 1 } },
+        { "atSec": 0.08, "target": "#hero .hero-word", "staggerSec": 0.07, "durationSec": 0.55, "ease": "expo.out", "from": { "yPercent": 100, "opacity": 0 }, "to": { "yPercent": 0, "opacity": 1 } },
+        { "atSec": 0.28, "target": "#hero .lead", "durationSec": 0.45, "ease": "power2.out", "from": { "y": 16, "opacity": 0 }, "to": { "y": 0, "opacity": 1 } },
+        { "atSec": 0.38, "target": "#hero .cta-row .btn, #hero .scroll-cue", "staggerSec": 0.06, "durationSec": 0.4, "ease": "power3.out", "from": { "y": 12, "opacity": 0 }, "to": { "y": 0, "opacity": 1 } },
+        { "atSec": 0.12, "target": "#hero .lattice-svg", "durationSec": 0.72, "ease": "expo.out", "from": { "scale": 0.94, "opacity": 0 }, "to": { "scale": 1, "opacity": 1 } }
+      ]
+    },
+    {
+      "timelineId": "tl-lattice-idle",
+      "sceneId": "scene-01-hero",
+      "totalDurationSec": 4.8,
+      "autoPlay": true,
+      "repeat": -1,
+      "yoyo": true,
+      "steps": [
+        { "atSec": 0.0, "target": "#hero .lattice-inner-group", "durationSec": 4.8, "ease": "sine.inOut", "to": { "y": -6, "rotate": 1.2 } }
+      ]
+    },
+    {
+      "timelineId": "tl-identity-reveal",
+      "sceneId": "scene-02-identity",
+      "totalDurationSec": 0.75,
+      "trigger": "st-identity-reveal",
+      "steps": [
+        { "atSec": 0.0, "target": "#identity .portrait-placeholder", "durationSec": 0.65, "ease": "expo.out", "from": { "clipPath": "inset(0 0 100% 0)", "scale": 1.04 }, "to": { "clipPath": "inset(0 0 0% 0)", "scale": 1 } },
+        { "atSec": 0.1, "target": "#identity .pillars-list li", "staggerSec": 0.06, "durationSec": 0.45, "ease": "power2.out", "from": { "y": 18, "opacity": 0 }, "to": { "y": 0, "opacity": 1 } }
+      ]
+    },
+    {
+      "timelineId": "tl-impact-counters",
+      "sceneId": "scene-03-impact",
+      "totalDurationSec": 0.7,
+      "trigger": "st-impact-counters",
+      "steps": [
+        { "atSec": 0.0, "target": "#impact .impact-cell", "staggerSec": 0.05, "durationSec": 0.45, "ease": "power2.out", "from": { "y": 16, "opacity": 0 }, "to": { "y": 0, "opacity": 1 } },
+        { "atSec": 0.05, "target": "#impact .impact-num[data-counter-target]", "durationSec": 0.7, "ease": "power2.out", "note": "Numeric counter tween updating textContent; full string preserved in aria-label" }
+      ]
+    },
+    {
+      "timelineId": "tl-experience-spine",
+      "sceneId": "scene-04-experience",
+      "trigger": "st-experience-spine",
+      "scrub": 0.6,
+      "steps": [
+        { "atSec": 0.0, "target": "#experience .timeline-spine-fill", "ease": "none", "from": { "scaleY": 0 }, "to": { "scaleY": 1 } }
+      ]
+    },
+    {
+      "timelineId": "tl-work-horizontal-rail",
+      "sceneId": "scene-05-selected-work",
+      "trigger": "st-work-horizontal-pin",
+      "scrub": 0.8,
+      "steps": [
+        { "atSec": 0.0, "target": "#work .rail-track", "ease": "none", "to": { "x": "dynamic:-horizontalTravel" } }
+      ]
+    },
+    {
+      "timelineId": "tl-ecosystem-reveal",
+      "sceneId": "scene-06-ecosystem",
+      "totalDurationSec": 0.6,
+      "trigger": "st-ecosystem-grid",
+      "steps": [
+        { "atSec": 0.0, "target": "#systems .eco-group", "staggerSec": 0.05, "durationSec": 0.45, "ease": "power2.out", "from": { "y": 16, "opacity": 0 }, "to": { "y": 0, "opacity": 1 } }
+      ]
+    },
+    {
+      "timelineId": "tl-automation-flow",
+      "sceneId": "scene-07-automation",
+      "totalDurationSec": 2.4,
+      "repeat": -1,
+      "pausedOffscreen": true,
+      "steps": [
+        { "atSec": 0.0, "target": "#automation .pipe-packet-path", "durationSec": 2.4, "ease": "none", "from": { "strokeDashoffset": 48 }, "to": { "strokeDashoffset": 0 } }
+      ]
+    },
+    {
+      "timelineId": "tl-closing-curtain",
+      "sceneId": "scene-08-closing",
+      "totalDurationSec": 0.65,
+      "trigger": "st-closing-reveal",
+      "steps": [
+        { "atSec": 0.0, "target": "#contact .closing-line", "staggerSec": 0.08, "durationSec": 0.55, "ease": "expo.out", "from": { "yPercent": 100, "opacity": 0 }, "to": { "yPercent": 0, "opacity": 1 } }
+      ]
+    },
+    {
+      "timelineId": "tl-route-transition",
+      "sceneId": "global-chrome",
+      "totalDurationSec": 0.55,
+      "steps": [
+        { "atSec": 0.0, "target": ".route-curtain", "durationSec": 0.2, "ease": "power2.in", "to": { "scaleY": 1 } },
+        { "atSec": 0.2, "target": ".route-curtain", "durationSec": 0.35, "ease": "expo.out", "to": { "scaleY": 0 } }
+      ]
+    }
+  ]
+}

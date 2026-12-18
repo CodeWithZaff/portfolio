@@ -1,0 +1,40 @@
+﻿## UI Pro Max Search Results
+**Domain:** typography | **Query:** editorial technical swiss grotesque monospace
+**Source:** typography.csv | **Found:** 3 results
+
+### Result 1
+- **Font Pairing Name:** Brutalist Raw
+- **Category:** Mono + Mono
+- **Heading Font:** Space Mono
+- **Body Font:** Space Mono
+- **Mood/Style Keywords:** brutalist, raw, technical, monospace, minimal, stark
+- **Best For:** Brutalist designs, developer portfolios, experimental, tech art
+- **Google Fonts URL:** https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap
+- **CSS Import:** @import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap');
+- **Tailwind Config:** fontFamily: { mono: ['Space Mono', 'monospace'] }
+- **Notes:** All-mono for raw brutalist aesthetic. Limited weights.
+
+### Result 2
+- **Font Pairing Name:** Minimal Swiss
+- **Category:** Sans + Sans
+- **Heading Font:** Inter
+- **Body Font:** Inter
+- **Mood/Style Keywords:** minimal, clean, swiss, functional, neutral, professional
+- **Best For:** Dashboards, admin panels, documentation, enterprise apps, design systems
+- **Google Fonts URL:** https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap
+- **CSS Import:** @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+- **Tailwind Config:** fontFamily: { sans: ['Inter', 'sans-serif'] }
+- **Notes:** Single font family with weight variations. Ultimate simplicity.
+
+### Result 3
+- **Font Pairing Name:** Terminal CLI Monospace
+- **Category:** Mono + Mono (Single Family)
+- **Heading Font:** JetBrains Mono
+- **Body Font:** JetBrains Mono
+- **Mood/Style Keywords:** terminal, cli, hacker, monospace, matrix, developer, retro-future, command line, precision, OLED
+- **Best For:** Developer tools, Web3/blockchain apps, hacker aesthetic, sci-fi games, ARG, security tools, geek-culture portfolios
+- **Google Fonts URL:** https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;1,400
+- **CSS Import:** @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;1,400&display=swap');
+- **Tailwind Config:** fontFamily: { mono: ['JetBrains Mono', 'monospace'] }
+- **Notes:** Single monospace system: use ONLY JetBrains Mono (or SpaceMono-Regular as system fallback). Strict sizes: 12pt / 14pt / 16pt only — no in-between. Weight: 400 normal (bold ruins mono character). Line height: 1.2x font size for information density. Letter spacing: normal (monospaced auto-spacing). Al...
+

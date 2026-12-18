@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "phase": "phase-1e-motion-design",
+    "version": "1.0.0",
+    "totalScenes": 8,
+    "defaultTheme": "dark",
+    "secondaryTheme": "light"
+  },
+  "scenes": [
+    {
+      "sceneId": "scene-01-hero",
+      "order": 1,
+      "anchor": "#hero",
+      "title": "Cinematic Architectural Hero",
+      "patternIds": ["masked-headline-reveal", "lattice-idle-breath", "magnetic-cta"],
+      "trigger": "onMount",
+      "timelineId": "tl-hero-entrance",
+      "desktopBehavior": "Immediate choreographed typography + CTA reveal alongside Variation 01 isometric SVG lattice subtle float; lattice scrubs gently on scroll exit.",
+      "mobileBehavior": "Line-level stagger (<900ms), static or ultra-subtle lattice, no magnetic cursor hover.",
+      "reducedMotion": "All elements rendered immediately at opacity 1 and transform none; idle float disabled.",
+      "engineOwner": "gsap"
+    },
+    {
+      "sceneId": "scene-02-identity",
+      "order": 2,
+      "anchor": "#identity",
+      "title": "Professional Identity & Four Pillars",
+      "patternIds": ["image-clip-reveal", "staggered-text-reveal"],
+      "trigger": "ScrollTrigger(top 82%)",
+      "timelineId": "tl-identity-reveal",
+      "desktopBehavior": "4:5 portrait placeholder unmasks with inset clip-path + 4 pillar rows stagger bottom-to-top.",
+      "mobileBehavior": "Reduced vertical slide (12px) and faster 50ms stagger.",
+      "reducedMotion": "Clip-path already full inset(0%); rows immediately visible.",
+      "engineOwner": "gsap"
+    },
+    {
+      "sceneId": "scene-03-impact",
+      "order": 3,
+      "anchor": "#impact",
+      "title": "Verified Impact & Operational Scale",
+      "patternIds": ["animated-counter", "staggered-text-reveal"],
+      "trigger": "ScrollTrigger(top 85%, once: true)",
+      "timelineId": "tl-impact-counters",
+      "desktopBehavior": "5 provisional KPI ledger cells reveal cleanly; tabular numerals interpolate to verified target values while aria-label preserves final readout.",
+      "mobileBehavior": "2-col tablet / 1-col mobile with shortened 450ms counters.",
+      "reducedMotion": "Final numeric strings displayed immediately with zero counting tween.",
+      "engineOwner": "gsap"
+    },
+    {
+      "sceneId": "scene-04-experience",
+      "order": 4,
+      "anchor": "#experience",
+      "title": "Career Progression & Technical Leadership",
+      "patternIds": ["sticky-context", "scroll-linked-timeline", "staggered-text-reveal"],
+      "trigger": "ScrollTrigger(scrub: 0.6) + CSS sticky",
+      "timelineId": "tl-experience-spine",
+      "desktopBehavior": "Left header column uses native CSS sticky (>=1024px); vertical progress spine scales cleanly 0->1 with scroll; career role cards enter as crossed.",
+      "mobileBehavior": "Header unsticks into natural top block; role cards reveal sequentially cleanly.",
+      "reducedMotion": "Full spine scaleY(1) visible immediately; cards static.",
+      "engineOwner": "hybrid-css-gsap"
+    },
+    {
+      "sceneId": "scene-05-selected-work",
+      "order": 5,
+      "anchor": "#work",
+      "title": "Selected Engineering Work Showcase",
+      "patternIds": ["horizontal-project-rail"],
+      "trigger": "ScrollTrigger(pin: true, scrub: 0.8) >= 1024px",
+      "timelineId": "tl-work-horizontal-rail",
+      "desktopBehavior": "Single pinned horizontal showcase moving track by -horizontalTravel (track.scrollWidth - viewport.clientWidth) with ease: 'none', synchronized progress indicator, and keyboard/button Prev/Next/Jump navigation.",
+      "mobileBehavior": "Pinning disabled <1024px; renders standard vertical card stack.",
+      "reducedMotion": "Pinning disabled completely across all viewports; clean wrapped/vertical grid layout.",
+      "engineOwner": "gsap"
+    },
+    {
+      "sceneId": "scene-06-ecosystem",
+      "order": 6,
+      "anchor": "#systems",
+      "title": "Technology Ecosystem Matrix",
+      "patternIds": ["architecture-node-activation", "staggered-text-reveal"],
+      "trigger": "ScrollTrigger(top 82%) + hover/focus/click",
+      "timelineId": "tl-ecosystem-reveal",
+      "desktopBehavior": "6 capability domain cards reveal in grid; hovering/focusing/clicking a node highlights it and dims unrelated peers to opacity 0.45.",
+      "mobileBehavior": "Single/two-column tap activation; zero hover traps.",
+      "reducedMotion": "Instant highlight/opacity toggle with 0ms transform.",
+      "engineOwner": "hybrid-css-gsap"
+    },
+    {
+      "sceneId": "scene-07-automation",
+      "order": 7,
+      "anchor": "#automation",
+      "title": "AI & Business Automation Pipelines",
+      "patternIds": ["data-flow-visualization", "architecture-node-activation"],
+      "trigger": "ScrollTrigger(in-view play/pause) + interactive tabs/pause",
+      "timelineId": "tl-automation-flow",
+      "desktopBehavior": "Interactive SVG topology lines draw packets along dashed paths while in-view across 3 selectable workflows; offscreen pauses automatically; user Pause/Play toggle honored.",
+      "mobileBehavior": "Single-column stacked stage nodes + clean flow connector + inspector panel.",
+      "reducedMotion": "Animated packet loop stopped; directional static connector & inspector active.",
+      "engineOwner": "hybrid-css-gsap"
+    },
+    {
+      "sceneId": "scene-08-closing",
+      "order": 8,
+      "anchor": "#contact",
+      "title": "Engineering Practices, Collaboration & Curtain Footer",
+      "patternIds": ["staggered-text-reveal", "magnetic-cta", "footer-curtain-reveal"],
+      "trigger": "ScrollTrigger(top 84% & bottom scrub)",
+      "timelineId": "tl-closing-curtain",
+      "desktopBehavior": "Closing headline unmasks; Email CTA has fine-pointer <=12px magnetic pull; footer glides with restrained transform yPercent (never blocking focus or clicks).",
+      "mobileBehavior": "Static natural footer flow; standard press state on CTAs.",
+      "reducedMotion": "All closing copy visible statically; zero footer yPercent shift.",
+      "engineOwner": "hybrid-css-gsap"
+    }
+  ]
+}

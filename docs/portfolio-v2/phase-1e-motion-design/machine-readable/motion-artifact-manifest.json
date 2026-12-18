@@ -1,0 +1,577 @@
+{
+  "meta": {
+    "phase": "phase-1e-motion-design",
+    "version": "1.0.1-repo-checkpoint",
+    "repositoryPathsOnly": true,
+    "totalFilesIndexed": 114,
+    "totalBytesExcludingManifest": 2252018,
+    "duplicateHashCount": 0
+  },
+  "artifacts": [
+    {
+      "path": "design/motion-storyboards/phase-1e/automation/scene-07-automation-storyboard.svg",
+      "bytes": 5762,
+      "sha256": "7e17eca32dc66fd609b66a9449a8f095fb37324fa3aed705845918f4fb78e612"
+    },
+    {
+      "path": "design/motion-storyboards/phase-1e/closing/route-nav-micro-storyboard.svg",
+      "bytes": 3760,
+      "sha256": "091534619eadbaf4b01bc3fc4abf7936ee08c5ef4e61cf46e224626535f92d9b"
+    },
+    {
+      "path": "design/motion-storyboards/phase-1e/closing/scene-08-closing-storyboard.svg",
+      "bytes": 5769,
+      "sha256": "6d59c6c7af7e1567f555b65e31c9ccefddd3ab84e0a54c4f6295e99f4cc0ec6b"
+    },
+    {
+      "path": "design/motion-storyboards/phase-1e/ecosystem/scene-06-ecosystem-storyboard.svg",
+      "bytes": 5737,
+      "sha256": "32b3de685f568845d464cdee3c58ef605790682b660bc44e37344797d162155e"
+    },
+    {
+      "path": "design/motion-storyboards/phase-1e/experience/scene-04-experience-storyboard.svg",
+      "bytes": 5780,
+      "sha256": "6388d91d8d7fbd182c586b86543662960535ffc76c2d9024b03b9d8f40db09f5"
+    },
+    {
+      "path": "design/motion-storyboards/phase-1e/hero/scene-01-hero-storyboard.svg",
+      "bytes": 5744,
+      "sha256": "c0fad13dc56b2ff2b8236f4daa3e14b9dcb138b5e01da543ca9bffc1d311d162"
+    },
+    {
+      "path": "design/motion-storyboards/phase-1e/identity/scene-02-identity-storyboard.svg",
+      "bytes": 5722,
+      "sha256": "a88e636232d6d6dfba8e3ceff8e2c6a8c69c0b730f11e0325bf4fa8b0bde6e9f"
+    },
+    {
+      "path": "design/motion-storyboards/phase-1e/impact/scene-03-impact-storyboard.svg",
+      "bytes": 5710,
+      "sha256": "daa2bf0fb732f4489062ecc090c37f6f2c322e54921a828557acf33672f3b929"
+    },
+    {
+      "path": "design/motion-storyboards/phase-1e/reduced-motion/full-vs-reduced-motion-comparison.svg",
+      "bytes": 4222,
+      "sha256": "4376c5f01b097756519c7ed492f790ed23d06c843cc08951046f80d547900687"
+    },
+    {
+      "path": "design/motion-storyboards/phase-1e/responsive-studies/desktop-vs-tablet-vs-mobile-motion.svg",
+      "bytes": 4575,
+      "sha256": "9136d7e402a63071203d48bf3181857db4127f4e536273acf9060f933c4f08d4"
+    },
+    {
+      "path": "design/motion-storyboards/phase-1e/screenshots/01-desktop-hero-dark.png",
+      "bytes": 67208,
+      "sha256": "205db72f83df21fef668d9fa171a6b51e41de19e95293983c0cb285f99938068"
+    },
+    {
+      "path": "design/motion-storyboards/phase-1e/screenshots/02-desktop-hero-light.png",
+      "bytes": 66355,
+      "sha256": "404b35de9f737fe151e01026b53fc1ee6d6cfa04e723b6e58415e8fa4a7c7adf"
+    },
+    {
+      "path": "design/motion-storyboards/phase-1e/screenshots/03-work-pin-start.png",
+      "bytes": 79457,
+      "sha256": "ba3c0587678c85b7fdab0eaa3f2cbd390f391eddce7f889807373f72ef16da0c"
+    },
+    {
+      "path": "design/motion-storyboards/phase-1e/screenshots/04-work-pin-mid.png",
+      "bytes": 68851,
+      "sha256": "b5f75a08c614348d00a11da214e533549c4898000a6f58ef6202cf8ae1ced3a4"
+    },
+    {
+      "path": "design/motion-storyboards/phase-1e/screenshots/05-work-pin-end.png",
+      "bytes": 61168,
+      "sha256": "0af059faeb9c510f4981cdb2939411ee7d2dfc0a76c482273df17d02f553edda"
+    },
+    {
+      "path": "design/motion-storyboards/phase-1e/screenshots/06-automation-interactive.png",
+      "bytes": 56530,
+      "sha256": "2ba2cb088956641e2728a17fffc2edc773fa8c6ea4e15354a95c657154be6bfe"
+    },
+    {
+      "path": "design/motion-storyboards/phase-1e/screenshots/07-closing-footer-1440.png",
+      "bytes": 64963,
+      "sha256": "875f798bb025933e44f4a2b642dcfd63ed90c8b71ebfb59260fd5c5bbeacf980"
+    },
+    {
+      "path": "design/motion-storyboards/phase-1e/screenshots/08-reduced-motion-1440.png",
+      "bytes": 67651,
+      "sha256": "ce261b3d286e6e73586ba173b5b9886286105f7292d0537d211059e4c61a3cd7"
+    },
+    {
+      "path": "design/motion-storyboards/phase-1e/screenshots/09-tablet-768.png",
+      "bytes": 51198,
+      "sha256": "c276b5f4ea72f7b52ea108412c32f4c268180c13ddffcef6da93149a76c4b445"
+    },
+    {
+      "path": "design/motion-storyboards/phase-1e/screenshots/10-mobile-390.png",
+      "bytes": 39705,
+      "sha256": "44b9d893dcaee69b87c2fca4f173b32adc1d3e1e479aa4247c286f6e03eebf70"
+    },
+    {
+      "path": "design/motion-storyboards/phase-1e/screenshots/11-mobile-drawer-390.png",
+      "bytes": 12561,
+      "sha256": "e10d89f1b4343196ded51556718b88a4ab18edd4af357c9683e9a5d092380f1d"
+    },
+    {
+      "path": "design/motion-storyboards/phase-1e/screenshots/12-work-archive.png",
+      "bytes": 97931,
+      "sha256": "6a7e21035b2f63cc979627aab30543e3d2073aa6b76253f560726700f491938e"
+    },
+    {
+      "path": "design/motion-storyboards/phase-1e/screenshots/13-case-study-wila.png",
+      "bytes": 77306,
+      "sha256": "283de6892158bec69e44289225f13f207c84585303673b0eae4a6ec740c66f81"
+    },
+    {
+      "path": "design/motion-storyboards/phase-1e/screenshots/14-404.png",
+      "bytes": 31710,
+      "sha256": "235683ac24d7d7aaf8e558d692c8d7d54b865f5581c43161dfde1b9ea226ed82"
+    },
+    {
+      "path": "design/motion-storyboards/phase-1e/screenshots/15-no-js-fallback.png",
+      "bytes": 63406,
+      "sha256": "21396251d6be3a5aa31380c3ee10bc7eec53e736a0813a3d2265a70197581fd0"
+    },
+    {
+      "path": "design/motion-storyboards/phase-1e/screenshots/16-motion-review-viewer.png",
+      "bytes": 100104,
+      "sha256": "7fe0f1d2f7b6e3876792e8bfbc00dc1992fc533752e7458f811b65793562bf02"
+    },
+    {
+      "path": "design/motion-storyboards/phase-1e/scroll-maps/horizontal-pin-mechanics-diagram.svg",
+      "bytes": 4899,
+      "sha256": "54c08733db7b0980538bef2cb4b9bb94c205c3e3c051814f81b3f0620b789e75"
+    },
+    {
+      "path": "design/motion-storyboards/phase-1e/scroll-maps/master-scroll-choreography-map.svg",
+      "bytes": 6676,
+      "sha256": "b91a3d84818b57040f95a5ce49ae6b3276fd71e7a77114c4f085b93b1671d56e"
+    },
+    {
+      "path": "design/motion-storyboards/phase-1e/selected-work/scene-05-selected-work-storyboard.svg",
+      "bytes": 5772,
+      "sha256": "61d9ba2b2d39432bf36387d468e69de87348413a3bccfd8a5b7f45d2f11199c5"
+    },
+    {
+      "path": "design/motion-storyboards/phase-1e/timelines/hero-entrance-timeline.svg",
+      "bytes": 4698,
+      "sha256": "56918f1de14c31c7419206c51c2b1a4c78cabedd697aa75f72a1a17f6f426665"
+    },
+    {
+      "path": "docs/portfolio-v2/CHANGELOG.md",
+      "bytes": 2515,
+      "sha256": "abad4489cdfd10f1369dfe6c3e47717c19dd32a4b0c0fe276603ea650541fc23"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/machine-readable/animation-ownership-matrix.json",
+      "bytes": 2612,
+      "sha256": "f9842b31c4dfad03e71be2244aa363afe117fffe33461c6989a859013ab76571"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/machine-readable/animation-timeline-specifications.json",
+      "bytes": 5046,
+      "sha256": "50041f48ddc3a3fddaac8240da3f482b75d3c0b7e9a2fc51f93fa4920c776f10"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/machine-readable/motion-performance-budget.json",
+      "bytes": 844,
+      "sha256": "05b6e0071593b1a73944e454382e2621c8a2fdc42e948182790733a2fa9949d7"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/machine-readable/motion-scene-map.json",
+      "bytes": 6123,
+      "sha256": "c992dae7a12740de10d988542d9deb0301a7b0966c195a45cb10830f12933246"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/machine-readable/motion-test-matrix.json",
+      "bytes": 3109,
+      "sha256": "5fb50b7dcb7d9cf8c664daa5ebf890fc94f289743971e28b4a63209893c0db08"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/machine-readable/motion-tokens.json",
+      "bytes": 3567,
+      "sha256": "c2a4e29d271798e9c33ecf09d2c51dc80523d008b0c7e4532b40ea733a54f71c"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/machine-readable/reduced-motion-rules.json",
+      "bytes": 1456,
+      "sha256": "076d3f8ecd5ba24ec177b969cffa75f2e36c9c2a7a7a0b498d8392952e4dc769"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/machine-readable/responsive-motion-rules.json",
+      "bytes": 1503,
+      "sha256": "a796a06f164489c640c86d1b2e9f8f1945f25af8aed9f68c1aa3c539ae41f1bc"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/machine-readable/scroll-trigger-specifications.json",
+      "bytes": 5098,
+      "sha256": "68302bbe4a9f007dc7e5961c4f08ad6973ec20a113f6493d4845a076358f2410"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/MASTER-MOTION-DESIGN-SYSTEM.md",
+      "bytes": 3569,
+      "sha256": "4dc7c99d4087afc33ba9f4f5ab3c07b809f0f021dbe6b1fa5cbc19a63b48c6ba"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/MASTER-SCROLL-CHOREOGRAPHY.md",
+      "bytes": 2188,
+      "sha256": "a261b23b4d0f2e7ea6801fa32601e2a3921941d8fb99b6aa0a3a5c9ee2d39a80"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/performance/cdp-performance-metrics.json",
+      "bytes": 575,
+      "sha256": "42fd12041a665608079d72d786754264b2cf2531ed251aa7fea8d6cfc8ee3d36"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/README.md",
+      "bytes": 1439,
+      "sha256": "549f1e7ccf22c46bf10dc6cf32ccedce37d7fb4ad4a48ee942bee10456bbf35d"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/references/02-external-motion-references.md",
+      "bytes": 2237,
+      "sha256": "d8b57dfd61b9b144883021996165298f40af432b35b443ace8d07b0129116395"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/research/01-ui-ux-pro-max-motion-research.md",
+      "bytes": 1831,
+      "sha256": "42a958523952a84befb16043fad90519310621158b790818fc7ae68d8fe9061b"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/research/uipm-design-system.md",
+      "bytes": 3939,
+      "sha256": "8e30d31d8386349d9b679b18c0c084b909a11b5550574871f5123b6fbf5d0172"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/research/uipm-domain-gsap.txt",
+      "bytes": 3048,
+      "sha256": "0309152b4ca2acdf160ae474432db166e9ef51ad95e0fb1156687b5a34e9921a"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/research/uipm-domain-style.txt",
+      "bytes": 1911,
+      "sha256": "d76d72f27b989a721f5f9141638df8daefc9fb8bb46a1b8d3e8eebe3585c580e"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/research/uipm-domain-typography.txt",
+      "bytes": 2601,
+      "sha256": "d0b5d43b49bab293fbe5995f3847307a13e1c5ca50f8c9509bd457889b98ccda"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/research/uipm-domain-ux.txt",
+      "bytes": 1529,
+      "sha256": "828840b97ecfcdcc8eaa58590ac3d3c068536de510ca829286cc918f2c9896bd"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/research/uipm-stack-html-tailwind.txt",
+      "bytes": 1846,
+      "sha256": "9c524617f68edac680832a3df7776464ca412fa612d26129f8187487f4774c1a"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/research/uipm-stack-nextjs.txt",
+      "bytes": 1571,
+      "sha256": "7b54955f2d77384378d43c2ca5ae56d6deac40e68551843724bde667593375a7"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/research/uipm-stack-react.txt",
+      "bytes": 451,
+      "sha256": "61e15d2b45aa6affed12fd4cbc91427537f28a329f851730eb0594f0fd9681bc"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/research/uipm-stack-threejs.txt",
+      "bytes": 3310,
+      "sha256": "734352f450f26beb6ae83e582e28b079734d850cfcb85e6c9898baf0bac3d9fe"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/review/26-artifacts-and-visual-inventory.md",
+      "bytes": 1063,
+      "sha256": "30d0c3a1c82be9c20205465f6bd3a472e30d390e6dfe9d54f5e9929437f7488c"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/review/27-motion-quality-evaluation.md",
+      "bytes": 1386,
+      "sha256": "69c9f388ad53a35661ab58509abf89168f113cdd7c883a4842ff2fdda836be8b"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/review/28-phase1e-final-review.md",
+      "bytes": 2887,
+      "sha256": "89e42269dd87339b72985a54620db4d0433d29f5138bfcf4e2055caf43f7bce5"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/specifications/03-motion-philosophy-and-principles.md",
+      "bytes": 1011,
+      "sha256": "2c93b1edc0825531487ad10a9b0c50e43190745d45557490c7fbf76efedc099a"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/specifications/04-motion-tokens-and-easing-system.md",
+      "bytes": 789,
+      "sha256": "9afdde73122c24495c15a9c8eee0dd05e5689423d6a250c7b31e4848856bd006"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/specifications/05-smooth-scrolling-architecture.md",
+      "bytes": 894,
+      "sha256": "6980d4642f06618896df004cc2f8ca5f385c3ea0388e447210110a0418749b01"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/specifications/06-page-load-and-route-transitions.md",
+      "bytes": 834,
+      "sha256": "b5a9c1cc543e07be8cf808e37080af5146e073a46d10b35c357048f41aec59b4"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/specifications/07-hero-motion-choreography.md",
+      "bytes": 1224,
+      "sha256": "ec6433f17993aaf7ec9845f34fe37663130c7d608a6c1b35b363047895a1c24e"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/specifications/08-scroll-storytelling-blueprint.md",
+      "bytes": 887,
+      "sha256": "f5e1971db9fc51dd992bc37d1225821282ba25374a3240409ce27e520cce38a9"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/specifications/09-pinning-and-horizontal-scroll-specs.md",
+      "bytes": 1274,
+      "sha256": "d2c1f66e3505cac8ecc35cc6b20d74870f13bbaa49aa044f646391062c08f48d"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/specifications/10-typography-and-mask-motion.md",
+      "bytes": 622,
+      "sha256": "60e285610617faaed99aeff4922ff91180d94486635403ca69edc94b39b80e29"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/specifications/11-project-card-and-media-motion.md",
+      "bytes": 597,
+      "sha256": "a0dc02603c7904d9a2b70aa65a28741d30975463a294d3a1d916c0fa115e3ab5"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/specifications/12-ecosystem-and-automation-diagrams.md",
+      "bytes": 1320,
+      "sha256": "5aa7444c8ce6eaa9c57ff893cf4117a05ca7431d9c25ccfa605674dd0630a82c"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/specifications/13-case-study-motion-experience.md",
+      "bytes": 536,
+      "sha256": "d8725cb2af337621cb44bd499c1299c45304c5f5a124890d0ecc7b108bd3b593"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/specifications/14-navigation-and-drawer-motion.md",
+      "bytes": 854,
+      "sha256": "1aabef48e73d09f380bca26ae06afb95190281d4e7c3f6bfafea401f030fc9b6"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/specifications/15-micro-interactions-and-cursor-behavior.md",
+      "bytes": 723,
+      "sha256": "4c06e7c968184071bbd1bf9dd68c8370af5805ae789f1349378199a61699c9ec"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/specifications/16-library-ownership-matrix.md",
+      "bytes": 943,
+      "sha256": "e2f1f00dc31cb537391af1a15f709e9ca5bf53d5da9f48945a3ba4dbefb4596e"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/specifications/17-nextjs-gsap-lenis-lifecycle.md",
+      "bytes": 922,
+      "sha256": "6f4ea4b9f489ded4eaa55543d84e31a3d2725fc82d90f7972619dd392d36c77c"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/specifications/18-responsive-motion-adaptation.md",
+      "bytes": 792,
+      "sha256": "1569913bf234d82508fd7d419042f8409639ffdacdb368a1a0fb9619c5c7c251"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/specifications/19-reduced-motion-and-accessibility.md",
+      "bytes": 949,
+      "sha256": "83aacfe8cd50d02d894dfba98f536ed32cb00487d37e1a86764f139f63f8ccef"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/specifications/20-motion-performance-budget.md",
+      "bytes": 994,
+      "sha256": "1987dcc5681f02879be7ce42e20ba156e7a1433f85f4fdc90716ffdf95261465"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/specifications/21-threejs-hero-motion-preparation.md",
+      "bytes": 900,
+      "sha256": "fb30c466505d31bba7059dcebd65aed93d0d01e24b183167052ad27001f3503c"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/specifications/22-prototype-architecture.md",
+      "bytes": 789,
+      "sha256": "b5f06b60089ce0005cad5674f2cbb507503a00946d591f117dbc11b5d07f4688"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/testing/23-browser-qa-and-scroll-testing.md",
+      "bytes": 2819,
+      "sha256": "72ab3013e7ebdead5f24fefd3c1c2f9f5a4148cfe632dc57c8f74f4419519822"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/testing/24-fallback-and-degradation-report.md",
+      "bytes": 1013,
+      "sha256": "51756dc67bccd0c50983d4ef8a753a040ad705dfc10e0b39b88accccf95cbc33"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/testing/25-phase-1d-parity-and-content-safety.md",
+      "bytes": 916,
+      "sha256": "978ded5cb6e558a0de7520e4a415b6d859b677678e22d28bd8bb7fdd5fba3f4f"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/testing/baseline-integrity-report.json",
+      "bytes": 3800,
+      "sha256": "014ce9cbf0b88ba423b9b7cb973b7794629184398c950b809df4a97fbd581883"
+    },
+    {
+      "path": "docs/portfolio-v2/phase-1e-motion-design/testing/final-gate-validation-results.json",
+      "bytes": 14298,
+      "sha256": "f92694168ccbd9bfd3b3aaf3023f4d9061a3647ad8e849fb409e26eca440bd4e"
+    },
+    {
+      "path": "docs/portfolio-v2/README.md",
+      "bytes": 5480,
+      "sha256": "51ecfc4be7800f7ccee1ca0f35214d01988fae60008fa64dcc56afba2ca92d47"
+    },
+    {
+      "path": "docs/portfolio-v2/ROADMAP.md",
+      "bytes": 2676,
+      "sha256": "53bfb7d1020add7e79e59fc972f65ebebbed69f895f766afad295d478fdc3c6d"
+    },
+    {
+      "path": "prototypes/portfolio-v2-motion/404.html",
+      "bytes": 2427,
+      "sha256": "8909dbdcb1910c24a19726d019e181767f7bba2998d0786fd549c34cf7e4490d"
+    },
+    {
+      "path": "prototypes/portfolio-v2-motion/case-study-admission.html",
+      "bytes": 4267,
+      "sha256": "908677df75aa77c21e02396a480cc826fe310ede9a976d2396210daaf746249f"
+    },
+    {
+      "path": "prototypes/portfolio-v2-motion/case-study-wila.html",
+      "bytes": 4648,
+      "sha256": "0655861dfde5772673fb96e7ee619f70e82aa2ed630a713f4cd5c538abcfe31e"
+    },
+    {
+      "path": "prototypes/portfolio-v2-motion/index.html",
+      "bytes": 35338,
+      "sha256": "89bfc931474bb4bfaa15d009ed7c6aadad49ef217a522d835a3e5f4777b5fe8f"
+    },
+    {
+      "path": "prototypes/portfolio-v2-motion/motion-review-viewer.html",
+      "bytes": 11144,
+      "sha256": "4843bddb07586570db0427c53200e85903d201330807b9e1c4c022e1a125bb43"
+    },
+    {
+      "path": "prototypes/portfolio-v2-motion/prototype.js",
+      "bytes": 30787,
+      "sha256": "964e706f2494196b717b8c68f58f7d33ee26d0f21b7c34e0d4c4ccaf6d0e3760"
+    },
+    {
+      "path": "prototypes/portfolio-v2-motion/README.md",
+      "bytes": 1419,
+      "sha256": "b3b158701bcfa4da2126adf0045efff450134044e7697d5eda459134939b5fac"
+    },
+    {
+      "path": "prototypes/portfolio-v2-motion/review-keyframes/hero-frame-00.png",
+      "bytes": 31677,
+      "sha256": "aafd5b09e3b3898b6aaba9fed25ea662cd67c1bc7e478acd067193a5a9b71c50"
+    },
+    {
+      "path": "prototypes/portfolio-v2-motion/review-keyframes/hero-frame-01.png",
+      "bytes": 66230,
+      "sha256": "3371dc9d227086f500150d92d13a20860ac00a6e457cf51dd372f00f6b54f516"
+    },
+    {
+      "path": "prototypes/portfolio-v2-motion/review-keyframes/hero-frame-02.png",
+      "bytes": 65892,
+      "sha256": "85481d7ed642d46dc37a3a7feff47c6ed434325226b4d70ca46a650ed231cc56"
+    },
+    {
+      "path": "prototypes/portfolio-v2-motion/review-keyframes/hero-frame-03.png",
+      "bytes": 66401,
+      "sha256": "d1f5224074eeeb8988516d1e6339f640003e05a6eb184ab62fa578a6ead02dd4"
+    },
+    {
+      "path": "prototypes/portfolio-v2-motion/review-keyframes/hero-frame-04.png",
+      "bytes": 66808,
+      "sha256": "13e79e1fe412f10049908a0da081dee8c0cec185611591620f57e936c38e349e"
+    },
+    {
+      "path": "prototypes/portfolio-v2-motion/review-keyframes/hero-frame-05.png",
+      "bytes": 67203,
+      "sha256": "2b0134299f0061d0bb8a8157e6b64b06f89a72bf6b38adfee4e223c060c56f3f"
+    },
+    {
+      "path": "prototypes/portfolio-v2-motion/review-keyframes/pin-frame-00.png",
+      "bytes": 79354,
+      "sha256": "70f49d1704ec7e808a8ff2946a8b7fc6ffc58c073a7997616124d83c8e29e7e4"
+    },
+    {
+      "path": "prototypes/portfolio-v2-motion/review-keyframes/pin-frame-01.png",
+      "bytes": 73569,
+      "sha256": "c9b8b24ad47b19da7a8f5e9a75b6d97f508cbec3d36e68917adc0369851d7595"
+    },
+    {
+      "path": "prototypes/portfolio-v2-motion/review-keyframes/pin-frame-02.png",
+      "bytes": 76201,
+      "sha256": "43d758e0c3e5ab7779ca65be628e39126dbf5afd047f40ffeb6e6f79c5d4019b"
+    },
+    {
+      "path": "prototypes/portfolio-v2-motion/review-keyframes/pin-frame-03.png",
+      "bytes": 64897,
+      "sha256": "dbc690fc8e0776b12eb6e35c8b121aeb7f4f4e5a6bcc781bef77adb995756ef4"
+    },
+    {
+      "path": "prototypes/portfolio-v2-motion/review-keyframes/pin-frame-04.png",
+      "bytes": 67227,
+      "sha256": "e46064cbbccb1fd272953e956fbec40cb1cfc3bf83b2e14259f4203969c3ef05"
+    },
+    {
+      "path": "prototypes/portfolio-v2-motion/review-keyframes/pin-frame-05.png",
+      "bytes": 61289,
+      "sha256": "f5664536715a1bd6e92a686ad8fed55267035b51b4bf9203f55fd6b87798734d"
+    },
+    {
+      "path": "prototypes/portfolio-v2-motion/styles.css",
+      "bytes": 19226,
+      "sha256": "2bd4ead1af3388ac0f771f926a99fcdd8fe4f8d0a354fba563fd3ed85048da9d"
+    },
+    {
+      "path": "prototypes/portfolio-v2-motion/vendor/GSAP-README.md",
+      "bytes": 6140,
+      "sha256": "af5842848530b4f645a822a08813c52789982e1d895189f0b3faeb034070225e"
+    },
+    {
+      "path": "prototypes/portfolio-v2-motion/vendor/gsap.min.js",
+      "bytes": 73357,
+      "sha256": "3d1bea374ab1b703cc5c4105358eec63c4465efdc573931dc116e34a0a190c1b"
+    },
+    {
+      "path": "prototypes/portfolio-v2-motion/vendor/LENIS-LICENSE",
+      "bytes": 1088,
+      "sha256": "7d1896b31f2eed9f286b05faca067c4e35b2f109ae7c4ed5105220e2d2820228"
+    },
+    {
+      "path": "prototypes/portfolio-v2-motion/vendor/lenis.css",
+      "bytes": 513,
+      "sha256": "2f668ae84a668327f246faf8a770383a2bf69196d214290fbc4d5548910606c5"
+    },
+    {
+      "path": "prototypes/portfolio-v2-motion/vendor/lenis.min.js",
+      "bytes": 22315,
+      "sha256": "9eed341d982a1fcfdb7e557afadd428469ab10d5e4934feba87dc837df6f18f2"
+    },
+    {
+      "path": "prototypes/portfolio-v2-motion/vendor/ScrollTrigger.min.js",
+      "bytes": 44683,
+      "sha256": "b5bb360661f478f0ff6ffa11500d8ce5e2b6aaf6f7288237cdca3aac9548035a"
+    },
+    {
+      "path": "prototypes/portfolio-v2-motion/vendor/VENDOR-MANIFEST.json",
+      "bytes": 1255,
+      "sha256": "9c8c62b16774094efda069a3703c1efc69de80768580442d899f44ecd9b3b204"
+    },
+    {
+      "path": "prototypes/portfolio-v2-motion/work.html",
+      "bytes": 7623,
+      "sha256": "170ea1facb742e39c736cee80c8ed76ca17ebb50d9182267f5e1d79cdc7ce5de"
+    }
+  ]
+}

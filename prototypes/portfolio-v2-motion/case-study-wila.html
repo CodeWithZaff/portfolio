@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-motion-mode="full">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WILA Case Study Motion Prototype — MD Zafar Ansari</title>
+  <script>(function(){var p=new URLSearchParams(location.search);var t=p.get('theme')||localStorage.getItem('p1e_theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);var rm=p.get('motion')||localStorage.getItem('p1e_motion');if(rm==='reduced'||(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches&&rm!=='full'))document.documentElement.setAttribute('data-motion-mode','reduced');})();</script>
+  <link rel="stylesheet" href="vendor/lenis.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <div class="route-curtain" aria-hidden="true"></div>
+  <div class="prototype-banner font-mono"><span>PHASE 1E PROTOTYPE // /work/wila-headless-cms/</span><a href="work.html" data-route-link>← All Projects</a></div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-lockup" data-route-link><span class="brand-name font-display">ZAFAR ANSARI</span></a>
+      <div class="header-actions">
+        <button id="motion-toggle" class="icon-btn font-mono" type="button" aria-pressed="false">FX: Full</button>
+        <button id="theme-toggle" class="icon-btn font-mono" type="button" aria-pressed="false">☀ Light</button>
+      </div>
+    </div>
+    <div class="progress-bar" aria-hidden="true"></div>
+  </header>
+  <main id="main-content" class="scene">
+    <div class="container prose-container">
+      <p class="eyebrow font-mono">CASE STUDY 01 // HEADLESS CMS ARCHITECTURE</p>
+      <h1 class="h2 font-display">WILA — Next.js 15 Headless CMS Architecture &amp; Development</h1>
+      <p class="lead">Decoupling WordPress editorial authoring from a typed Next.js 15 + React 19 + Tailwind CSS v4 presentation layer governed by ADRs.</p>
+      <div class="stack-row"><span class="tag font-mono">Next.js 15</span><span class="tag font-mono">React 19</span><span class="tag font-mono">TypeScript 5.8</span><span class="tag font-mono">Tailwind CSS v4</span><span class="tag font-mono">WordPress REST API</span><span class="tag font-mono">PHP / MySQL</span></div>
+
+      <section class="cs-section"><h2 class="h3 font-display">A. Overview &amp; B. Business Context</h2><p style="color:var(--text-secondary);">Author content cleanly inside WordPress while delivering fast static/decoupled frontend performance, strong SEO readiness, and maintainable component architecture. <span class="provisional-tag font-mono">TIMELINE &amp; LIVE URL PENDING</span></p></section>
+      <section class="cs-section"><h2 class="h3 font-display">C. Engineering Challenges</h2><p style="color:var(--text-secondary);">Enforcing strict TypeScript content contracts over WordPress REST JSON payloads, preserving SEO metadata parity, and establishing phased ADR documentation.</p></section>
+      <section class="cs-section">
+        <h2 class="h3 font-display">D. Architecture &amp; Solution</h2>
+        <pre class="code-block font-mono">WordPress CMS (PHP + MySQL) ──[WP REST API]──▶ Typed Content Models ──▶ Next.js 15 + React 19 UI</pre>
+      </section>
+      <section class="cs-section"><h2 class="h3 font-display">E. Individual Contributions</h2><p style="color:var(--text-secondary);">Architected decoupled boundaries, reusable React components, Tailwind design system, and ADRs (exact team vs. solo breakdown pending confirmation).</p></section>
+      <section class="cs-section"><h2 class="h3 font-display">F. Results &amp; G. Reflection</h2><p style="color:var(--text-secondary);">Delivered structured ADR governance and SEO-ready foundation; live traffic/Lighthouse metrics omitted until verified.</p></section>
+      <section class="cs-section"><h2 class="h3 font-display">H. Supporting Evidence</h2><a href="https://github.com/CodeWithZaff/wilacms" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Inspect GitHub Repository ↗</a> <a href="case-study-admission.html" class="btn btn-secondary btn-sm" data-route-link>Next: Admission &amp; PDF Service →</a></section>
+    </div>
+  </main>
+  <script defer src="vendor/gsap.min.js"></script>
+  <script defer src="vendor/ScrollTrigger.min.js"></script>
+  <script defer src="vendor/lenis.min.js"></script>
+  <script defer src="prototype.js"></script>
+</body>
+</html>

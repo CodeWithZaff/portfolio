@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Phase 1E Motion Keyframe Review Viewer — MD Zafar Ansari</title>
+  <script>(function(){var t=new URLSearchParams(location.search).get('theme')||localStorage.getItem('p1e_theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);})();</script>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .viewer-shell { max-width: 1120px; margin: 0 auto; padding: 32px 20px 64px; }
+    .viewer-notice {
+      padding: 12px 16px; border-radius: 6px; border: 1px solid var(--status-warning);
+      background: var(--surface-elevated); color: var(--status-warning); font-size: 12px; margin-bottom: 20px;
+    }
+    .viewer-stage {
+      border: 1px solid var(--border-subtle); border-radius: 6px; background: var(--surface-default);
+      padding: 16px; display: flex; flex-direction: column; gap: 16px;
+    }
+    .viewer-meta {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px;
+      padding-bottom: 12px; border-bottom: 1px solid var(--border-hairline);
+    }
+    .viewer-img-wrap {
+      background: var(--bg-primary); border: 1px solid var(--border-hairline); border-radius: 4px;
+      aspect-ratio: 16 / 10; display: flex; align-items: center; justify-content: center; overflow: hidden;
+    }
+    .viewer-img-wrap img { width: 100%; height: 100%; object-fit: contain; display: block; }
+    .viewer-controls {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+    }
+    .viewer-range { flex: 1 1 240px; accent-color: var(--accent-primary); cursor: pointer; }
+    .thumb-strip {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 8px;
+    }
+    .thumb-btn {
+      padding: 8px; border-radius: 4px; border: 1px solid var(--border-subtle);
+      background: var(--surface-elevated); color: var(--text-secondary); cursor: pointer;
+      text-align: left; font-size: 11px;
+    }
+    .thumb-btn[aria-current="true"] {
+      border-color: var(--accent-primary); color: var(--text-primary); background: var(--surface-interactive);
+    }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <div class="prototype-banner font-mono">
+    <span>PHASE 1E MOTION KEYFRAME REVIEW VIEWER</span>
+    <a href="index.html">← Back to Motion Prototype</a>
+  </div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-lockup"><span class="brand-name font-display">ZAFAR ANSARI // KEYFRAME VIEWER</span></a>
+      <div class="header-actions">
+        <button id="theme-toggle" class="icon-btn font-mono" type="button" aria-pressed="false">☀ Light</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="viewer-shell">
+    <div class="viewer-notice font-mono" role="note">
+      KEYFRAME REVIEW VIEWER — DISCRETE TIMESTAMPED PNG SNAPSHOTS CAPTURED VIA HEADLESS CHROME CDP. THIS IS NOT A REAL-TIME VIDEO OR GIF RECORDING (PILLOW/FFMPEG NOT INSTALLED IN ENVIRONMENT).
+    </div>
+
+    <div class="viewer-stage">
+      <div class="viewer-meta">
+        <div>
+          <p id="kf-scene" class="eyebrow font-mono" style="margin:0 0 4px;">SCENE 01 // HERO ENTRANCE</p>
+          <h1 id="kf-caption" class="h3 font-display" style="margin:0;">Hero Frame 00 — Unmask Start</h1>
+        </div>
+        <div class="font-mono tabular" style="text-align:right;font-size:12px;">
+          <div id="kf-timestamp" style="color:var(--accent-primary);font-weight:700;">TIMESTAMP: +165ms</div>
+          <div id="kf-counter" style="color:var(--text-muted);">FRAME 01 / 12</div>
+        </div>
+      </div>
+
+      <div class="viewer-img-wrap">
+        <img id="kf-image" src="review-keyframes/hero-frame-00.png" alt="Hero entrance keyframe 00 at 165ms" />
+      </div>
+
+      <div class="viewer-controls">
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button id="kf-prev" class="icon-btn font-mono" type="button">← Previous</button>
+          <button id="kf-play" class="btn btn-primary btn-sm font-mono" type="button" aria-pressed="false">▶ Play</button>
+          <button id="kf-pause" class="btn btn-secondary btn-sm font-mono" type="button" aria-pressed="true">⏸ Pause</button>
+          <button id="kf-next" class="icon-btn font-mono" type="button">Next →</button>
+        </div>
+        <input id="kf-timeline" class="viewer-range" type="range" min="0" max="11" value="0" aria-label="Keyframe timeline scrubber" />
+        <div id="kf-progress-text" class="font-mono tabular" style="font-size:12px;color:var(--accent-secondary);">0%</div>
+      </div>
+
+      <div id="kf-thumbs" class="thumb-strip" role="group" aria-label="Select keyframe"></div>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const themeBtn = document.getElementById('theme-toggle');
+      function setTheme(t) {
+        root.setAttribute('data-theme', t);
+        if (themeBtn) {
+          themeBtn.setAttribute('aria-pressed', String(t === 'light'));
+          themeBtn.textContent = t === 'dark' ? '☀ Light' : '☾ Dark';
+        }
+      }
+      setTheme(root.getAttribute('data-theme') || 'dark');
+      if (themeBtn) {
+        themeBtn.addEventListener('click', function () {
+          setTheme((root.getAttribute('data-theme') || 'dark') === 'dark' ? 'light' : 'dark');
+        });
+      }
+
+      const frames = [
+        { src: 'review-keyframes/hero-frame-00.png', scene: 'SCENE 01 // HERO ENTRANCE', ts: '+165ms (Capture Step 1/6)', caption: 'Hero Frame 00 — Early word unmask & lattice entry (Sanitized Repo Copy)' },
+        { src: 'review-keyframes/hero-frame-01.png', scene: 'SCENE 01 // HERO ENTRANCE', ts: '+330ms (Capture Step 2/6)', caption: 'Hero Frame 01 — Split-line stagger progression' },
+        { src: 'review-keyframes/hero-frame-02.png', scene: 'SCENE 01 // HERO ENTRANCE', ts: '+495ms (Capture Step 3/6)', caption: 'Hero Frame 02 — Lead copy & primary CTAs entering' },
+        { src: 'review-keyframes/hero-frame-03.png', scene: 'SCENE 01 // HERO ENTRANCE', ts: '+660ms (Capture Step 4/6)', caption: 'Hero Frame 03 — Isometric lattice settling' },
+        { src: 'review-keyframes/hero-frame-04.png', scene: 'SCENE 01 // HERO ENTRANCE', ts: '+825ms (Capture Step 5/6)', caption: 'Hero Frame 04 — Above-the-fold layout stabilized' },
+        { src: 'review-keyframes/hero-frame-05.png', scene: 'SCENE 01 // HERO ENTRANCE', ts: '+990ms (Capture Step 6/6)', caption: 'Hero Frame 05 — Idle lattice breathing loop active' },
+        { src: 'review-keyframes/pin-frame-00.png', scene: 'SCENE 05 // HORIZONTAL PIN SHOWCASE', ts: 'Pin 0% (+0ms offset step 1/6)', caption: 'Pin Frame 00 — Panel 01 (WILA Architecture) aligned at start' },
+        { src: 'review-keyframes/pin-frame-01.png', scene: 'SCENE 05 // HORIZONTAL PIN SHOWCASE', ts: 'Pin 20% (+220ms step 2/6)', caption: 'Pin Frame 01 — Track scrubbing toward Panel 02' },
+        { src: 'review-keyframes/pin-frame-02.png', scene: 'SCENE 05 // HORIZONTAL PIN SHOWCASE', ts: 'Pin 40% (+440ms step 3/6)', caption: 'Pin Frame 02 — Panel 02 (Student Admission) & Panel 03' },
+        { src: 'review-keyframes/pin-frame-03.png', scene: 'SCENE 05 // HORIZONTAL PIN SHOWCASE', ts: 'Pin 60% (+660ms step 4/6)', caption: 'Pin Frame 03 — Mid-track Panel 03 & Panel 04 progress' },
+        { src: 'review-keyframes/pin-frame-04.png', scene: 'SCENE 05 // HORIZONTAL PIN SHOWCASE', ts: 'Pin 80% (+880ms step 5/6)', caption: 'Pin Frame 04 — Approaching Panel 05 (Gutenberg Blocks)' },
+        { src: 'review-keyframes/pin-frame-05.png', scene: 'SCENE 05 // HORIZONTAL PIN SHOWCASE', ts: 'Pin 100% (+1100ms step 6/6)', caption: 'Pin Frame 05 — Maximum horizontalTravel reached at pin release' }
+      ];
+
+      let index = 0;
+      let timer = null;
+
+      const img = document.getElementById('kf-image');
+      const sceneEl = document.getElementById('kf-scene');
+      const capEl = document.getElementById('kf-caption');
+      const tsEl = document.getElementById('kf-timestamp');
+      const cntEl = document.getElementById('kf-counter');
+      const rangeEl = document.getElementById('kf-timeline');
+      const progEl = document.getElementById('kf-progress-text');
+      const thumbsEl = document.getElementById('kf-thumbs');
+      const playBtn = document.getElementById('kf-play');
+      const pauseBtn = document.getElementById('kf-pause');
+
+      frames.forEach(function (f, i) {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'thumb-btn font-mono';
+        b.innerHTML = '<strong>#' + String(i + 1).padStart(2, '0') + '</strong><br/>' + f.ts.split(' ')[0] + ' ' + (f.ts.split(' ')[1] || '');
+        b.addEventListener('click', function () { stop(); render(i); });
+        thumbsEl.appendChild(b);
+      });
+
+      function render(i) {
+        index = (i + frames.length) % frames.length;
+        const f = frames[index];
+        img.src = f.src;
+        img.alt = f.caption + ' (' + f.ts + ')';
+        sceneEl.textContent = f.scene;
+        capEl.textContent = f.caption;
+        tsEl.textContent = 'TIMESTAMP: ' + f.ts;
+        cntEl.textContent = 'FRAME ' + String(index + 1).padStart(2, '0') + ' / ' + frames.length;
+        rangeEl.value = String(index);
+        progEl.textContent = Math.round((index / (frames.length - 1)) * 100) + '%';
+        Array.from(thumbsEl.children).forEach(function (el, idx) {
+          el.setAttribute('aria-current', String(idx === index));
+        });
+      }
+
+      function play() {
+        if (timer) return;
+        playBtn.setAttribute('aria-pressed', 'true');
+        pauseBtn.setAttribute('aria-pressed', 'false');
+        timer = setInterval(function () { render(index + 1); }, 650);
+      }
+
+      function stop() {
+        if (timer) { clearInterval(timer); timer = null; }
+        playBtn.setAttribute('aria-pressed', 'false');
+        pauseBtn.setAttribute('aria-pressed', 'true');
+      }
+
+      document.getElementById('kf-prev').addEventListener('click', function () { stop(); render(index - 1); });
+      document.getElementById('kf-next').addEventListener('click', function () { stop(); render(index + 1); });
+      playBtn.addEventListener('click', play);
+      pauseBtn.addEventListener('click', stop);
+      rangeEl.addEventListener('input', function () { stop(); render(Number(rangeEl.value)); });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowRight') { stop(); render(index + 1); }
+        else if (e.key === 'ArrowLeft') { stop(); render(index - 1); }
+        else if (e.key === ' ') { e.preventDefault(); timer ? stop() : play(); }
+      });
+
+      render(0);
+    })();
+  </script>
+</body>
+</html>

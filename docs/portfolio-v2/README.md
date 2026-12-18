@@ -1,49 +1,44 @@
-# Portfolio V2 — Design & Architecture Documentation
+# Portfolio V2 — Design, Architecture & Motion Documentation
 
-Complete architecture, brand identity, design system, information architecture, wireframes, high-fidelity UI specifications, and standalone HTML/CSS/JS prototype for **MD Zafar Ansari — Senior Web Developer & Automation Architect** (Phases `0A` through `1D` checkpoint).
+Complete brand identity, design system, information architecture, UI specifications, motion system, scroll choreography, and standalone HTML/CSS/JS prototypes for **MD Zafar Ansari — Senior Web Developer & Automation Architect** (`Phase 0A` through `Phase 1E` checkpoints).
 
-> **Branch Policy:** All V2 planning, design artifacts, and prototype code live exclusively on `develop/portfolio-v2`. The `main` branch and live GitHub Pages production site remain untouched.
+> **Branch Policy:** All V2 planning, design artifacts, and prototype code live exclusively on `develop/portfolio-v2`. The `main` branch (`d2ece03ecbb75d8fc822727076b539b0b47e1d62`) and live GitHub Pages production site remain untouched.
 
 ---
 
 ## 1. Project Vision & Creative Direction
 
-- **Approved Direction:** **Hybrid Architectural Editorial**
-  - **Visual Foundation:** Obsidian dark architectural surfaces (`#090C12` canvas, `#101520` surface) paired with restrained cyan (`#22D3EE`) and emerald (`#34D399`) accents, plus an accessible Light Editorial mode (`#F7F7F5` canvas, `#FFFFFF` elevated surface).
-  - **Layout & Motion Foundation:** Asymmetric 12-column Swiss editorial grid, kinetic display typography, and scroll-driven 8-scene narrative flow.
-  - **Technical Storytelling:** Interactive architectural lattice hero concept (Variation 01 — Modular Isometric Cube Lattice), system topology visualizations, and n8n/AI pipeline flows.
+- **Approved Direction:** **Hybrid Architectural Editorial** (`#090C12` Obsidian Dark default + `#F7F7F5` Light Editorial toggle, cyan `#22D3EE` and emerald `#34D399` accents).
 - **Approved Brand Identity:**
   - **Monogram:** Option 01 — `ZA` Architectural Interlock ([`za-monogram.svg`](../../design/brand/za-monogram.svg))
   - **Typography:** Display `Instrument Sans`, Body `Inter`, Technical/Meta `JetBrains Mono`
-  - **Social Channels:** GitHub, LinkedIn, and Email only (personal phone excluded).
+  - **Social Channels:** Email, GitHub, and LinkedIn only (personal phone excluded; public-safe resume PDF pending).
 
 ---
 
-## 2. Proposed Production Technology Stack (Target Phase 1E+)
+## 2. Phase 1E Motion Architecture & Deployment Target
 
-Validated for static GitHub Pages `/portfolio` subpath deployment (`output: 'export'` compatibility) during upcoming scaffolding phases:
-
-- **Core:** Next.js 15, React 19, TypeScript, Tailwind CSS v4
-- **Motion & Scroll:** GSAP, GSAP ScrollTrigger, Motion / Framer Motion, Lenis
-- **3D & Icons:** Three.js, React Three Fiber, React Three Drei, Lucide React
-- **Content & QA:** MDX, Playwright, GitHub Actions
-
-*(No framework scaffolding or production dependencies have been installed at this Phase 1D checkpoint.)*
+- **Motion Prototype Libraries (Isolated Vendor):** `gsap@3.15.1` (`ScrollTrigger`) + `lenis@1.3.31` (`autoRaf: false` synchronized via `gsap.ticker`), with CSS/DOM progressive fallbacks when JS, GSAP, or Lenis are unavailable.
+- **Eight-Scene Narrative:** Hero (`#hero`), Professional Identity (`#identity`), Illustrative Scale Ledger (`#impact`), Career Progression (`#experience`), Selected Work Desktop Pin (`#work`), Technology Ecosystem (`#systems`), Approved Automation Workflows (`#automation`: Intelligent Lead Intake & Routing, Salesforce Integration, Student Admission & Documents), and Closing / Footer Curtain (`#contact`).
+- **Desktop vs. Mobile Adaptation:** Desktop (`>= 1024px`) enables single horizontal pin (`#work`), Lenis inertia scroll, fine-pointer `<= 12px` magnetic buttons, sticky experience column, and Prev/Next/Dot + `focusin` keyboard panel sync. Tablet/Mobile (`< 1024px`) disables pinning & Lenis, rendering vertical stacked cards cleanly.
+- **Reduced Motion & Visibility:** OS `prefers-reduced-motion: reduce`, UI `#motion-toggle`, offscreen SVG pause (`st-hero-visibility`, `st-automation-visibility`), and `visibilitychange` background-tab suspension keep motion non-intrusive. *(Targeted 23-check browser QA validates prototype interaction behaviors and does not independently constitute formal `WCAG 2.2 AA` certification.)*
+- **Production Deployment Architecture (GitHub Pages `/portfolio`):**
+  `Content update -> Git commit -> GitHub Actions build -> Next.js static export -> GitHub Pages under /portfolio`
+  *(Next.js ISR, server runtime API routes, and Node.js server processes are incompatible with GitHub Pages static hosting and excluded from portfolio architecture.)*
 
 ---
 
-## 3. Current Milestone Status
+## 3. Milestone Status (`8 of 16` Approved · `50%` Milestone Count)
+
+> **Effort Clarification:** Milestone completion (`50%`) measures planning/design phase count only and does **not** represent 50% of production engineering effort.
 
 | Phase | Scope | Status |
 | :--- | :--- | :--- |
-| **Phase 0A** | Career positioning & initial project audit | **Approved** |
-| **Phase 0B** | Repository baseline & non-invasive backup | **Approved** |
-| **Phase 0C** | Python & UI UX Pro Max design tooling readiness | **Approved** |
-| **Phase 1A** | Product vision, concept exploration & 8-scene storyboard | **Approved** |
-| **Phase 1B** | Brand identity, tokens, typography, motion & design system | **Approved** |
-| **Phase 1C** | Content strategy, sitemap, IA, schemas & copy drafts | **Approved** |
-| **Phase 1D** | Wireframes, high-fidelity UI specs, screenshots & prototype | **Technical review complete; final visual approval pending** |
-| **Phase 1E onward** | Next.js 15 scaffolding, GSAP/Three.js, QA & deployment | **Not started** |
+| **Phase 0A–0C** | CV positioning, repo baseline & UI UX Pro Max tooling | **Approved** |
+| **Phase 1A–1D** | Vision, design system, IA, wireframes, high-fidelity UI & visual review | **Approved (`v2.0.0-phase1d-checkpoint`)** |
+| **Phase 1E** | Motion design system, 8-scene choreography, isolated GSAP/Lenis prototype & validation gate | **Owner-Approved (`2026-12-18`)** |
+| **Phase 1F** | 3D & Interactive Experience Design | **Not started** |
+| **Phase 2–8** | Technical Architecture/ADRs, Core Frontend, Motion/3D Production, SEO/A11y/Perf, QA, Deployment | **Not started** |
 
 ---
 
@@ -51,69 +46,48 @@ Validated for static GitHub Pages `/portfolio` subpath deployment (`output: 'exp
 
 ```text
 docs/portfolio-v2/
-  README.md                          # Overview, vision, preview & pending approvals
-  ROADMAP.md                         # Phase 0A-3 milestones and remaining gates
-  CHANGELOG.md                       # Version history and checkpoint notes
-  phase-0/                           # Sanitized Phase 0 summary & baseline hashes
-  phase-1a-creative-direction/       # Vision, UX research, 3 concepts, storyboard
-  phase-1b-design-system/            # Master design system, tokens, motion, 3D, a11y specs
-  phase-1c-content-strategy/         # IA, sitemap, copy drafts, JSON schemas, visuals
-  phase-1d-ui-design/                # Wireframe/scene/component specs & machine-readable maps
+  README.md
+  ROADMAP.md
+  CHANGELOG.md
+  phase-0/ ... phase-1d-ui-design/
+  phase-1e-motion-design/
+    README.md
+    MASTER-MOTION-DESIGN-SYSTEM.md
+    MASTER-SCROLL-CHOREOGRAPHY.md
+    specifications/
+    research/
+    references/
+    machine-readable/
+    testing/
+    performance/
+    review/
 
-design/
-  brand/                             # Approved ZA monogram SVG, concept sheets, moodboards
-  tokens/                            # Authoritative design-tokens.json + palette/type sheets
-  wireframes/                        # Low-fi wireframes & hero composition A/B/C SVGs
-  high-fidelity/                     # Grid, component, state SVGs & viewport screenshots
-  motion-storyboards/                # Motion choreography & scroll storyboards
-  responsive-studies/                # Multi-viewport responsive behavior diagrams
+design/motion-storyboards/phase-1e/
+  hero/ identity/ impact/ experience/ selected-work/ ecosystem/ automation/ closing/
+  timelines/ scroll-maps/ responsive-studies/ reduced-motion/ screenshots/
 
-prototypes/portfolio-v2/             # Standalone HTML/CSS/JS clickable prototype
+prototypes/
+  portfolio-v2/                      # Preserved Phase 1D static prototype
+  portfolio-v2-motion/               # Sanitized Phase 1E motion prototype + review viewer
 ```
 
 ---
 
-## 5. Key Entry Documents & Design System
+## 5. Standalone Prototype & Keyframe Viewer Preview
 
-- **Master Design System:** [`MASTER-DESIGN-SYSTEM.md`](phase-1b-design-system/MASTER-DESIGN-SYSTEM.md)
-- **Design Tokens:** [`design-tokens.json`](../../design/tokens/design-tokens.json)
-- **Information Architecture:** [`MASTER-INFORMATION-ARCHITECTURE.md`](phase-1c-content-strategy/MASTER-INFORMATION-ARCHITECTURE.md)
-- **Master UI & Responsive Specs:** [`MASTER-UI-DESIGN-SPECIFICATION.md`](phase-1d-ui-design/specifications/MASTER-UI-DESIGN-SPECIFICATION.md) · [`MASTER-RESPONSIVE-LAYOUT-SPECIFICATION.md`](phase-1d-ui-design/specifications/MASTER-RESPONSIVE-LAYOUT-SPECIFICATION.md)
-- **Visual Artifact Manifest:** [`visual-artifact-manifest.json`](phase-1d-ui-design/machine-readable/visual-artifact-manifest.json)
-
----
-
-## 6. Standalone Prototype Preview Instructions
-
-From the repository root:
+From repository root:
 
 ```bash
-python -m http.server 8085 --bind 127.0.0.1 --directory prototypes/portfolio-v2
+python -m http.server 18096 --bind 127.0.0.1
 ```
 
-Open in your browser:
-- Homepage: `http://127.0.0.1:8085/index.html` (`?theme=dark` or `?theme=light`)
-- Work Archive: `http://127.0.0.1:8085/work.html`
-- Case Study 01 (WILA): `http://127.0.0.1:8085/case-study-wila.html`
-- Case Study 02 (Admission): `http://127.0.0.1:8085/case-study-admission.html`
-- Custom 404: `http://127.0.0.1:8085/404.html`
+- **Phase 1E Motion Prototype:** `http://127.0.0.1:18096/prototypes/portfolio-v2-motion/index.html` (`work.html`, `case-study-wila.html`, `case-study-admission.html`, `404.html`)
+- **Keyframe Review Viewer:** `http://127.0.0.1:18096/prototypes/portfolio-v2-motion/motion-review-viewer.html` *(discrete timestamped PNG snapshots; not real-time video)*
 
 ---
 
-## 7. Accessibility & Performance Objectives
+## 6. Pending Production & Content Requirements
 
-- **Accessibility Target:** WCAG 2.2 AA (`>= 4.5:1` body contrast, `>= 3:1` UI controls in both themes), full keyboard tabbing, skip-to-content navigation, visible cyan/teal `:focus-visible` rings, semantic landmarks, and full `prefers-reduced-motion: reduce` alternatives across all animations.
-- **Performance Target:** Static export (`output: 'export'`) optimized for `/portfolio`, `Lighthouse >= 90` target across Performance/Accessibility/Best Practices/SEO, self-hosted/subset fonts (`display=swap`), lazy-loaded WebGL/Three.js (`<= 1.2MB` total initial budget), and zero horizontal overflow down to `320px`.
-
----
-
-## 8. Pending Confirmations Before Production Content Lock
-
-Before transitioning from Phase 1D review into Phase 2 content lock, the following items remain **explicitly pending owner confirmation**:
-
-1. Final visual sign-off on Phase 1D screens (homepage, archive, case studies, `404`, and `320px`–`1440px` responsive views).
-2. Approved high-resolution editorial portrait (`4:5`, `>= 1000x1250px`).
-3. Approved sanitized project screenshots.
-4. Confirmed employment date ranges and employer NDA naming permissions.
-5. Scope/metric confirmation for provisional CV figures and Student Admission PDF stack confirmation (`Node.js`, `Express`, `pdf-lib`, `bwip-js`).
-6. Redacted public-safe resume PDF (personal phone omitted).
+1. Approved high-resolution editorial portrait (`4:5`, `>= 1000x1250px`) and project screenshots.
+2. Confirmed employment dates, employer NDA naming clearances, verified achievement metrics, and redacted public-safe resume PDF.
+3. Longer GC-aware lifecycle memory profiling, production `WCAG 2.2 AA` audit, and real-device performance verification during Phases `3`–`7`.

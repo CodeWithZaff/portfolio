@@ -1,0 +1,125 @@
+{
+  "meta": {
+    "phase": "phase-1e-motion-design",
+    "version": "1.0.1-final-gate",
+    "totalChecks": 23,
+    "runner": "Headless Chrome CDP against sanitized repository copy (127.0.0.1:18096)"
+  },
+  "checks": [
+    {
+      "id": "FG-01",
+      "name": "Workflow specification mapping (3 approved core workflows)",
+      "category": "automation"
+    },
+    {
+      "id": "FG-02",
+      "name": "JavaScript-disabled hero content visibility",
+      "category": "fallback"
+    },
+    {
+      "id": "FG-03",
+      "name": "GSAP dependency failure fallback",
+      "category": "fallback"
+    },
+    {
+      "id": "FG-04",
+      "name": "Lenis dependency failure fallback",
+      "category": "fallback"
+    },
+    {
+      "id": "FG-05",
+      "name": "Native keyboard scrolling",
+      "category": "accessibility"
+    },
+    {
+      "id": "FG-06",
+      "name": "Keyboard access to offscreen horizontal project panels",
+      "category": "accessibility"
+    },
+    {
+      "id": "FG-07",
+      "name": "Previous, Next and dot navigation",
+      "category": "showcase"
+    },
+    {
+      "id": "FG-08",
+      "name": "Fast and reverse scrolling",
+      "category": "scroll"
+    },
+    {
+      "id": "FG-09",
+      "name": "Direct anchor navigation",
+      "category": "navigation"
+    },
+    {
+      "id": "FG-10",
+      "name": "Browser back and forward behavior",
+      "category": "navigation"
+    },
+    {
+      "id": "FG-11",
+      "name": "Runtime reduced-motion preference changes",
+      "category": "accessibility"
+    },
+    {
+      "id": "FG-12",
+      "name": "Resize across the 1024px pinning breakpoint",
+      "category": "responsive"
+    },
+    {
+      "id": "FG-13",
+      "name": "Orientation changes",
+      "category": "responsive"
+    },
+    {
+      "id": "FG-14",
+      "name": "Focus restoration after mobile menu closure",
+      "category": "accessibility"
+    },
+    {
+      "id": "FG-15",
+      "name": "Light-theme focus visibility",
+      "category": "accessibility"
+    },
+    {
+      "id": "FG-16",
+      "name": "Offscreen decorative animation suspension",
+      "category": "performance"
+    },
+    {
+      "id": "FG-17",
+      "name": "Background-tab animation suspension",
+      "category": "performance"
+    },
+    {
+      "id": "FG-18",
+      "name": "Continuous hero lattice pause/stop behavior",
+      "category": "controls"
+    },
+    {
+      "id": "FG-19",
+      "name": "Illustrative counter accessibility & aria-label parity",
+      "category": "accessibility"
+    },
+    {
+      "id": "FG-20",
+      "name": "Animation cleanup after repeated initialization",
+      "category": "lifecycle"
+    },
+    {
+      "id": "FG-21",
+      "name": "Cinematic closing animation",
+      "category": "scenes"
+    },
+    {
+      "id": "FG-22",
+      "name": "Case study motion progression",
+      "category": "routes"
+    },
+    {
+      "id": "FG-23",
+      "name": "Page transition behavior & nested route resolution",
+      "category": "routes"
+    }
+  ]
+}

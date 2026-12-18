@@ -1,0 +1,16 @@
+{
+  "measuredAt": "2026-12-18T09:18:25.889Z",
+  "targetUrl": "http://127.0.0.1:18096/prototypes/portfolio-v2-motion/index.html",
+  "disclaimer": "Laboratory Headless Chrome CDP measurement against sanitized repository copy — not production field Core Web Vitals.",
+  "durationMs": 3402,
+  "sampleCount": 205,
+  "avgFrameMs": 16.67,
+  "p95FrameMs": 16.7,
+  "maxFrameMs": 16.8,
+  "longTaskCount": 0,
+  "scrollTriggerCount": 8,
+  "pinSpacerCount": 1,
+  "jsHeapUsedBeforeReinitBytes": 1955204,
+  "jsHeapUsedAfterReinitBytes": 2584308,
+  "jsHeapTotalAfterReinitBytes": 6553600
+}

@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "phase": "phase-1e-motion-design",
+    "version": "1.0.0",
+    "measurementBoundary": "Laboratory Headless Chrome CDP traces on isolated prototype (NOT production CWV field data)"
+  },
+  "budgets": {
+    "heroVisibleReadyMaxMs": 1000,
+    "frameTimeBudgetMs": 16.6,
+    "targetRefreshRateHz": 60,
+    "maxCumulativeLayoutShiftDuringMotion": 0.0,
+    "maxPinnedSectionsPerRoute": 1,
+    "maxConcurrentSvgLoops": 1,
+    "maxWillChangeElementsSimultaneous": 8,
+    "maxAnimatedChildrenPerTrigger": 8,
+    "maxMagneticOffsetPx": 12,
+    "routeCurtainExitMaxMs": 250,
+    "routeCurtainEnterMaxMs": 400,
+    "cleanupRequirements": {
+      "duplicateScrollTriggersOnReinit": 0,
+      "orphanedPinSpacersAfterDestroy": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "httpFailures": 0
+    }
+  }
+}

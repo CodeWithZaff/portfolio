@@ -1,0 +1,13 @@
+{
+  "version": "1.0.0-phase1d",
+  "assets": [
+    { "id": "portrait-hero-identity", "type": "portrait", "evidenceKind": "user-photo-required", "minResolution": "1000x1250", "aspectRatio": "4:5", "status": "placeholder-pending-photo" },
+    { "id": "monogram-za", "type": "monogram", "evidenceKind": "brand-vector", "status": "approved-phase1b-option01" },
+    { "id": "lattice-fallback-svg", "type": "3d-fallback", "evidenceKind": "conceptual-vector", "status": "approved-variation01" },
+    { "id": "wila-visual", "type": "project-visual", "evidenceKind": "conceptual-architecture-or-approved-screenshot", "status": "pending-screenshot-or-diagram-lock" },
+    { "id": "admission-diagram", "type": "architecture-diagram", "evidenceKind": "sanitized-conceptual", "status": "sanitized-draft-ready" },
+    { "id": "ai-ops-diagram", "type": "architecture-diagram", "evidenceKind": "sanitized-conceptual", "status": "sanitized-draft-ready" },
+    { "id": "og-cover", "type": "social-preview", "resolution": "1200x630", "evidenceKind": "brand-graphic", "status": "pending-phase3-export" },
+    { "id": "public-resume-pdf", "type": "resume", "targetFilename": "MD-Zafar-Ansari-Resume.pdf", "status": "redaction-plan-ready-pending-export" }
+  ]
+}

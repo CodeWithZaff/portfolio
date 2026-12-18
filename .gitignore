@@ -1,0 +1,19 @@
+node_modules/
+.next/
+out/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+*.log
+.agents/
+.gemini/
+.DS_Store
+Thumbs.db
+
+# Private CV documents, local backups & session scratch artifacts
+CV/*.pdf
+*.bundle
+*.bak
+phase0b-backup/

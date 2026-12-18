@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 860" width="1440" height="860">
+  <rect width="1440" height="860" fill="#090C12"/>
+  <text x="56" y="48" fill="#22D3EE" font-family="monospace" font-size="13" letter-spacing="2">PHASE 1D // MOTION-READY LAYOUT STORYBOARDS</text>
+  <text x="56" y="82" fill="#F4F6FA" font-family="sans-serif" font-size="26" font-weight="700">Start/End Visual States · Mask Boundaries · Reduced-Motion &amp; Mobile Alternatives</text>
+
+  <g font-family="sans-serif">
+    <rect x="56" y="114" width="424" height="340" rx="8" fill="#101520" stroke="#22D3EE"/>
+    <text x="80" y="148" fill="#22D3EE" font-family="monospace" font-size="12">01 // HERO &amp; PORTRAIT REVEAL LAYERS</text>
+    <text x="80" y="180" fill="#F4F6FA" font-size="15" font-weight="700">Initial → Final State</text>
+    <text x="80" y="208" fill="#CBD5E1" font-size="13">• Hero SSR copy renders visible at opacity: 1 (no splash wait)</text>
+    <text x="80" y="232" fill="#CBD5E1" font-size="13">• H1 (3 words): line/char stagger (motion.cinematic · 900ms)</text>
+    <text x="80" y="256" fill="#CBD5E1" font-size="13">• Lattice Layer: R3F mounts lazily after LCP; ±6° tilt bound</text>
+    <text x="80" y="280" fill="#CBD5E1" font-size="13">• Portrait (Scene 02): clip-path inset(100% 0 0 0) → 0% (600ms)</text>
+    <text x="80" y="346" fill="#34D399" font-family="monospace" font-size="11">REDUCED-MOTION / MOBILE:</text>
+    <text x="80" y="368" fill="#94A3B8" font-size="12">Instant unclipped portrait, static SVG lattice, zero SplitText.</text>
+
+    <rect x="508" y="114" width="424" height="340" rx="8" fill="#101520" stroke="#22D3EE"/>
+    <text x="532" y="148" fill="#22D3EE" font-family="monospace" font-size="12">02 // HORIZONTAL PROJECT RAIL (MAX 1 PIN)</text>
+    <text x="532" y="180" fill="#F4F6FA" font-size="15" font-weight="700">Scroll Entry → Scrub → Exit</text>
+    <text x="532" y="208" fill="#CBD5E1" font-size="13">• Desktop ≥1024px: Pins section, translates 5 panels along X</text>
+    <text x="532" y="232" fill="#CBD5E1" font-size="13">• Scrub smooth: 0.8s + direct Prev/Next &amp; index pill jumps</text>
+    <text x="532" y="256" fill="#CBD5E1" font-size="13">• Exit unpins cleanly into Scene 06 Tech Ecosystem</text>
+    <text x="532" y="346" fill="#34D399" font-family="monospace" font-size="11">MOBILE (&lt;1024px) &amp; REDUCED-MOTION:</text>
+    <text x="532" y="368" fill="#94A3B8" font-size="12">Zero pinning; full vertical sequence of 5 project panels.</text>
+
+    <rect x="960" y="114" width="424" height="340" rx="8" fill="#101520" stroke="#34D399"/>
+    <text x="984" y="148" fill="#34D399" font-family="monospace" font-size="12">03 // AUTOMATION FLOW &amp; THEME SWITCH</text>
+    <text x="984" y="180" fill="#F4F6FA" font-size="15" font-weight="700">Live Packet Pulse + Pause Control</text>
+    <text x="984" y="208" fill="#CBD5E1" font-size="13">• SVG connector dash offset animates only while visible</text>
+    <text x="984" y="232" fill="#CBD5E1" font-size="13">• Explicit [Pause Flow] / [Play Flow] toggle button</text>
+    <text x="984" y="256" fill="#CBD5E1" font-size="13">• Theme toggle crossfades CSS tokens (250ms; 0ms reduced)</text>
+    <text x="984" y="346" fill="#34D399" font-family="monospace" font-size="11">ACCESSIBILITY INVARIANT:</text>
+    <text x="984" y="368" fill="#94A3B8" font-size="12">Keyboard Tab &amp; Enter/Space operate all nodes and theme switch.</text>
+
+    <rect x="56" y="484" width="1328" height="316" rx="8" fill="#101520" stroke="#5E7291"/>
+    <text x="80" y="520" fill="#22D3EE" font-family="monospace" font-size="12">04 // EIGHT-SCENE CONTINUITY MAP &amp; CURTAIN FOOTER BOUNDARIES</text>
+    <text x="80" y="556" fill="#CBD5E1" font-size="13">Scene 01 (Hero) ──▶ Scene 02 (Identity Portrait Wipe) ──▶ Scene 03 (Impact Ledger Draw) ──▶ Scene 04 (Sticky Timeline Spine)</text>
+    <text x="80" y="586" fill="#CBD5E1" font-size="13">──▶ Scene 05 (Pinned Horizontal Rail ≥1024px) ──▶ Scene 06 (Ecosystem Layout) ──▶ Scene 07 (AI Pipeline) ──▶ Scene 08 (Curtain Footer ≥1024px)</text>
+    <text x="80" y="636" fill="#FBBF24" font-family="monospace" font-size="12">NO-JS / REDUCED-MOTION GUARANTEE:</text>
+    <text x="80" y="666" fill="#94A3B8" font-size="13">• Zero sections depend on scroll triggers to become legible (final readable state by default).</text>
+    <text x="80" y="694" fill="#94A3B8" font-size="13">• Curtain Footer parallax disabled below 1024px and under reduced motion so footer links are never focus-obscured.</text>
+    <text x="80" y="722" fill="#94A3B8" font-size="13">• Detailed GSAP timelines, Lenis sync &amp; ScrollTrigger code reserved for Phase 1E.</text>
+  </g>
+</svg>

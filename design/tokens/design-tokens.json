@@ -1,0 +1,315 @@
+{
+  "$schema": "https://tr.designtokens.org/format/",
+  "meta": {
+    "name": "MD Zafar Ansari Portfolio Design System",
+    "version": "1.0.0-phase1b",
+    "direction": "Hybrid Architectural Editorial (Concept A + Concept B + Concept C Viz)",
+    "defaultTheme": "dark",
+    "secondaryTheme": "light",
+    "status": "pending-phase1b-approval"
+  },
+  "primitive": {
+    "color": {
+      "obsidian": {
+        "950": "#090C12",
+        "900": "#101520",
+        "850": "#171E2E",
+        "800": "#222B3D",
+        "700": "#273248"
+      },
+      "slate": {
+        "950": "#0F172A",
+        "700": "#334155",
+        "600": "#475569",
+        "550": "#5E7291",
+        "500": "#64748B",
+        "400": "#94A3B8",
+        "300": "#CBD5E1",
+        "200": "#E2E8F0"
+      },
+      "paper": {
+        "0": "#FFFFFF",
+        "50": "#F7F7F5",
+        "100": "#EFEFE9",
+        "200": "#E2E4DE",
+        "300": "#CBD5E1"
+      },
+      "ink": {
+        "50": "#F4F6FA"
+      },
+      "cyan": {
+        "300": "#67E8F9",
+        "400": "#22D3EE",
+        "500": "#38BDF8",
+        "700": "#0E7490",
+        "800": "#0369A1"
+      },
+      "emerald": {
+        "400": "#34D399",
+        "700": "#047857"
+      },
+      "amber": {
+        "400": "#FBBF24",
+        "700": "#B45309"
+      },
+      "red": {
+        "400": "#F87171",
+        "700": "#B91C1C"
+      },
+      "blue": {
+        "400": "#60A5FA",
+        "700": "#1D4ED8"
+      }
+    },
+    "fontFamily": {
+      "display": "'Instrument Sans', 'Inter', system-ui, -apple-system, sans-serif",
+      "sans": "'Inter', system-ui, -apple-system, sans-serif",
+      "mono": "'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace"
+    },
+    "fontWeight": {
+      "regular": 400,
+      "medium": 500,
+      "semibold": 600,
+      "bold": 700
+    },
+    "space": {
+      "0": "0px",
+      "1": "4px",
+      "2": "8px",
+      "3": "12px",
+      "4": "16px",
+      "5": "20px",
+      "6": "24px",
+      "8": "32px",
+      "10": "40px",
+      "12": "48px",
+      "16": "64px",
+      "20": "80px",
+      "24": "96px",
+      "32": "128px"
+    },
+    "borderWidth": {
+      "hairline": "1px",
+      "medium": "1.5px",
+      "focus": "2px"
+    },
+    "radius": {
+      "none": "0px",
+      "xs": "2px",
+      "sm": "4px",
+      "md": "6px",
+      "lg": "8px",
+      "pill": "9999px"
+    },
+    "opacity": {
+      "disabled": 0.45,
+      "mutedLayer": 0.65,
+      "gridHairline": 0.14,
+      "overlayScrim": 0.72
+    },
+    "duration": {
+      "instant": "0ms",
+      "micro": "150ms",
+      "fast": "200ms",
+      "standard": "300ms",
+      "reveal": "600ms",
+      "cinematic": "900ms",
+      "routeExit": "200ms",
+      "routeEnter": "350ms",
+      "staggerStep": "50ms",
+      "charStagger": "15ms",
+      "scrubSmooth": "0.8s"
+    },
+    "easing": {
+      "standard": "cubic-bezier(0.22, 1, 0.36, 1)",
+      "entrance": "cubic-bezier(0.16, 1, 0.3, 1)",
+      "exit": "cubic-bezier(0.4, 0, 1, 1)",
+      "inOut": "cubic-bezier(0.45, 0, 0.55, 1)",
+      "magnetic": "elastic.out(1, 0.4)",
+      "scrub": "none"
+    }
+  },
+  "semantic": {
+    "themes": {
+      "dark": {
+        "bg.primary": "{primitive.color.obsidian.950}",
+        "bg.secondary": "{primitive.color.obsidian.900}",
+        "surface.default": "{primitive.color.obsidian.900}",
+        "surface.elevated": "{primitive.color.obsidian.850}",
+        "surface.interactive": "{primitive.color.obsidian.800}",
+        "text.primary": "{primitive.color.ink.50}",
+        "text.secondary": "{primitive.color.slate.300}",
+        "text.muted": "{primitive.color.slate.400}",
+        "text.disabled": "{primitive.color.slate.500}",
+        "accent.primary": "{primitive.color.cyan.400}",
+        "accent.primaryHover": "{primitive.color.cyan.300}",
+        "accent.onPrimary": "{primitive.color.obsidian.950}",
+        "accent.secondary": "{primitive.color.emerald.400}",
+        "accent.onSecondary": "{primitive.color.obsidian.950}",
+        "link.default": "{primitive.color.cyan.500}",
+        "link.hover": "{primitive.color.cyan.300}",
+        "border.hairline": "{primitive.color.obsidian.800}",
+        "border.subtle": "{primitive.color.obsidian.700}",
+        "border.control": "{primitive.color.slate.550}",
+        "focus.ring": "{primitive.color.cyan.400}",
+        "focus.offset": "{primitive.color.obsidian.950}",
+        "status.success": "{primitive.color.emerald.400}",
+        "status.warning": "{primitive.color.amber.400}",
+        "status.error": "{primitive.color.red.400}",
+        "status.info": "{primitive.color.blue.400}",
+        "selection.bg": "rgba(34, 211, 238, 0.24)",
+        "selection.text": "{primitive.color.ink.50}",
+        "overlay.scrim": "rgba(9, 12, 18, 0.78)",
+        "shadow.surface": "0 12px 32px rgba(2, 6, 23, 0.55)",
+        "shadow.elevated": "0 24px 48px rgba(2, 6, 23, 0.72)",
+        "diagram.nodeBg": "{primitive.color.obsidian.850}",
+        "diagram.nodeBorder": "{primitive.color.slate.550}",
+        "diagram.nodeActive": "{primitive.color.cyan.400}",
+        "diagram.edgeDefault": "{primitive.color.slate.550}",
+        "diagram.edgeFlow": "{primitive.color.cyan.400}",
+        "diagram.edgeSuccess": "{primitive.color.emerald.400}"
+      },
+      "light": {
+        "bg.primary": "{primitive.color.paper.50}",
+        "bg.secondary": "{primitive.color.paper.100}",
+        "surface.default": "{primitive.color.paper.0}",
+        "surface.elevated": "{primitive.color.paper.0}",
+        "surface.interactive": "{primitive.color.paper.100}",
+        "text.primary": "{primitive.color.slate.950}",
+        "text.secondary": "{primitive.color.slate.700}",
+        "text.muted": "{primitive.color.slate.600}",
+        "text.disabled": "{primitive.color.slate.500}",
+        "accent.primary": "{primitive.color.cyan.700}",
+        "accent.primaryHover": "{primitive.color.cyan.800}",
+        "accent.onPrimary": "{primitive.color.paper.0}",
+        "accent.secondary": "{primitive.color.emerald.700}",
+        "accent.onSecondary": "{primitive.color.paper.0}",
+        "link.default": "{primitive.color.cyan.800}",
+        "link.hover": "{primitive.color.cyan.700}",
+        "border.hairline": "{primitive.color.paper.200}",
+        "border.subtle": "{primitive.color.paper.300}",
+        "border.control": "{primitive.color.slate.500}",
+        "focus.ring": "{primitive.color.cyan.700}",
+        "focus.offset": "{primitive.color.paper.50}",
+        "status.success": "{primitive.color.emerald.700}",
+        "status.warning": "{primitive.color.amber.700}",
+        "status.error": "{primitive.color.red.700}",
+        "status.info": "{primitive.color.blue.700}",
+        "selection.bg": "rgba(14, 116, 144, 0.16)",
+        "selection.text": "{primitive.color.slate.950}",
+        "overlay.scrim": "rgba(15, 23, 42, 0.56)",
+        "shadow.surface": "0 8px 24px rgba(15, 23, 42, 0.06)",
+        "shadow.elevated": "0 20px 40px rgba(15, 23, 42, 0.10)",
+        "diagram.nodeBg": "{primitive.color.paper.0}",
+        "diagram.nodeBorder": "{primitive.color.slate.500}",
+        "diagram.nodeActive": "{primitive.color.cyan.700}",
+        "diagram.edgeDefault": "{primitive.color.slate.500}",
+        "diagram.edgeFlow": "{primitive.color.cyan.700}",
+        "diagram.edgeSuccess": "{primitive.color.emerald.700}"
+      }
+    },
+    "layout": {
+      "containerMax": "1440px",
+      "editorialMax": "1160px",
+      "caseStudyMax": "840px",
+      "proseMeasure": "68ch",
+      "gridColumnsDesktop": 12,
+      "gridColumnsTablet": 8,
+      "gridColumnsMobile": 4,
+      "gutterDesktop": "24px",
+      "gutterTablet": "20px",
+      "gutterMobile": "16px",
+      "marginDesktop": "64px",
+      "marginTablet": "32px",
+      "marginMobile": "20px",
+      "sectionPadYDesktop": "120px",
+      "sectionPadYMobile": "72px",
+      "headerHeight": "76px"
+    },
+    "typography": {
+      "displayXl": { "family": "display", "size": "clamp(2.75rem, 6.2vw, 5.75rem)", "weight": 700, "lineHeight": 0.96, "tracking": "-0.035em" },
+      "displayL": { "family": "display", "size": "clamp(2.25rem, 4.5vw, 4.0rem)", "weight": 700, "lineHeight": 1.02, "tracking": "-0.03em" },
+      "displayM": { "family": "display", "size": "clamp(2.0rem, 3.6vw, 3.25rem)", "weight": 700, "lineHeight": 1.08, "tracking": "-0.025em" },
+      "h1": { "family": "display", "size": "clamp(2.0rem, 3.6vw, 3.25rem)", "weight": 700, "lineHeight": 1.08, "tracking": "-0.025em" },
+      "h2": { "family": "display", "size": "clamp(1.625rem, 2.8vw, 2.5rem)", "weight": 700, "lineHeight": 1.15, "tracking": "-0.02em" },
+      "h3": { "family": "display", "size": "clamp(1.25rem, 1.8vw, 1.75rem)", "weight": 600, "lineHeight": 1.25, "tracking": "-0.015em" },
+      "h4": { "family": "display", "size": "1.25rem", "weight": 600, "lineHeight": 1.35, "tracking": "-0.01em" },
+      "h5": { "family": "sans", "size": "1.125rem", "weight": 600, "lineHeight": 1.4, "tracking": "0em" },
+      "h6": { "family": "mono", "size": "0.875rem", "weight": 600, "lineHeight": 1.4, "tracking": "0.04em" },
+      "bodyLg": { "family": "sans", "size": "clamp(1.0625rem, 1.2vw, 1.25rem)", "weight": 400, "lineHeight": 1.6, "tracking": "0em" },
+      "body": { "family": "sans", "size": "1rem", "weight": 400, "lineHeight": 1.65, "tracking": "0em" },
+      "bodySm": { "family": "sans", "size": "0.875rem", "weight": 400, "lineHeight": 1.55, "tracking": "0em" },
+      "caption": { "family": "sans", "size": "0.75rem", "weight": 500, "lineHeight": 1.4, "tracking": "0.01em" },
+      "eyebrow": { "family": "mono", "size": "0.75rem", "weight": 500, "lineHeight": 1.35, "tracking": "0.08em" },
+      "nav": { "family": "mono", "size": "0.75rem", "weight": 500, "lineHeight": 1.2, "tracking": "0.06em" },
+      "button": { "family": "sans", "size": "0.875rem", "weight": 600, "lineHeight": 1.2, "tracking": "0.01em" },
+      "techLabel": { "family": "mono", "size": "0.75rem", "weight": 500, "lineHeight": 1.35, "tracking": "0.04em" },
+      "code": { "family": "mono", "size": "0.875rem", "weight": 400, "lineHeight": 1.6, "tracking": "0em" },
+      "metric": { "family": "mono", "size": "clamp(2.25rem, 4vw, 3.5rem)", "weight": 700, "lineHeight": 1.0, "tracking": "-0.02em" }
+    }
+  },
+  "component": {
+    "nav": {
+      "height": "76px",
+      "backdropBlur": "12px",
+      "progressBarHeight": "2px",
+      "drawerMaxWidth": "380px"
+    },
+    "button": {
+      "minHeight": "44px",
+      "minTouchTarget": "44px",
+      "paddingX": "24px",
+      "paddingY": "12px",
+      "radius": "{primitive.radius.sm}",
+      "magneticMaxOffsetPx": 12,
+      "magneticPullFactor": 0.3
+    },
+    "projectCard": {
+      "radius": "{primitive.radius.md}",
+      "paddingDesktop": "32px",
+      "paddingMobile": "20px",
+      "railPanelWidthDesktop": "min(62vw, 760px)"
+    },
+    "timeline": {
+      "spineWidth": "2px",
+      "markerSize": "12px",
+      "stickyLeftCols": 4,
+      "contentRightCols": 8
+    },
+    "contact": {
+      "inputMinHeight": "48px",
+      "inputRadius": "{primitive.radius.sm}",
+      "textareaMinHeight": "160px"
+    }
+  },
+  "creativeExperience": {
+    "lattice3d": {
+      "dark": {
+        "outerEdgeColor": "#5E7291",
+        "innerEdgeColor": "#22D3EE",
+        "accentEdgeColor": "#34D399",
+        "nodePointColor": "#F4F6FA",
+        "ambientIntensity": 0.45,
+        "keyLightColor": "#22D3EE",
+        "fillLightColor": "#34D399"
+      },
+      "light": {
+        "outerEdgeColor": "#475569",
+        "innerEdgeColor": "#0E7490",
+        "accentEdgeColor": "#047857",
+        "nodePointColor": "#0F172A",
+        "ambientIntensity": 0.75,
+        "keyLightColor": "#0E7490",
+        "fillLightColor": "#047857"
+      },
+      "constraints": {
+        "dprCap": [1, 2],
+        "maxPointerTiltDeg": 6,
+        "maxCameraScrollShift": 1.2,
+        "maxParallaxPercent": 12,
+        "suspendOffscreen": true,
+        "mobileStrategy": "static-svg-fallback"
+      }
+    }
+  }
+}

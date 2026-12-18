@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 920" width="1440" height="920">
+  <rect width="1440" height="920" fill="#090C12"/>
+  <text x="64" y="56" fill="#22D3EE" font-family="monospace" font-size="13" letter-spacing="2">PHASE 1B // VISUAL ARTIFACT 02</text>
+  <text x="64" y="92" fill="#F4F6FA" font-family="sans-serif" font-size="28" font-weight="700">Semantic Color Architecture — Dark Architectural &amp; Light Editorial</text>
+
+  <!-- LEFT PANEL: DARK ARCHITECTURAL MODE -->
+  <rect x="64" y="124" width="636" height="736" rx="8" fill="#101520" stroke="#273248"/>
+  <text x="96" y="164" fill="#22D3EE" font-family="monospace" font-size="12" letter-spacing="1.5">DEFAULT THEME // DARK ARCHITECTURAL MODE</text>
+  <text x="96" y="192" fill="#F4F6FA" font-family="sans-serif" font-size="20" font-weight="700">Obsidian Slate + Cyan &amp; Emerald</text>
+
+  <!-- Swatch Rows Dark -->
+  <g font-family="monospace" font-size="12">
+    <rect x="96" y="218" width="180" height="76" rx="4" fill="#090C12" stroke="#334155"/><text x="108" y="250" fill="#F4F6FA">bg.primary</text><text x="108" y="272" fill="#94A3B8">#090C12</text>
+    <rect x="292" y="218" width="180" height="76" rx="4" fill="#101520" stroke="#334155"/><text x="304" y="250" fill="#F4F6FA">surface.default</text><text x="304" y="272" fill="#94A3B8">#101520</text>
+    <rect x="488" y="218" width="180" height="76" rx="4" fill="#171E2E" stroke="#334155"/><text x="500" y="250" fill="#F4F6FA">surface.elevated</text><text x="500" y="272" fill="#94A3B8">#171E2E</text>
+
+    <rect x="96" y="314" width="180" height="76" rx="4" fill="#F4F6FA"/><text x="108" y="346" fill="#090C12" font-weight="700">text.primary</text><text x="108" y="368" fill="#334155">#F4F6FA · 18.09:1</text>
+    <rect x="292" y="314" width="180" height="76" rx="4" fill="#CBD5E1"/><text x="304" y="346" fill="#090C12" font-weight="700">text.secondary</text><text x="304" y="368" fill="#334155">#CBD5E1 · 13.18:1</text>
+    <rect x="488" y="314" width="180" height="76" rx="4" fill="#94A3B8"/><text x="500" y="346" fill="#090C12" font-weight="700">text.muted</text><text x="500" y="368" fill="#0F172A">#94A3B8 · 7.63:1</text>
+
+    <rect x="96" y="410" width="180" height="76" rx="4" fill="#22D3EE"/><text x="108" y="442" fill="#090C12" font-weight="700">accent.primary</text><text x="108" y="464" fill="#090C12">#22D3EE · 10.83:1</text>
+    <rect x="292" y="410" width="180" height="76" rx="4" fill="#34D399"/><text x="304" y="442" fill="#090C12" font-weight="700">accent.secondary</text><text x="304" y="464" fill="#090C12">#34D399 · 10.18:1</text>
+    <rect x="488" y="410" width="180" height="76" rx="4" fill="#38BDF8"/><text x="500" y="442" fill="#090C12" font-weight="700">link.default</text><text x="500" y="464" fill="#090C12">#38BDF8 · 9.14:1</text>
+
+    <rect x="96" y="506" width="136" height="68" rx="4" fill="#090C12" stroke="#34D399"/><text x="108" y="536" fill="#34D399">success</text><text x="108" y="556" fill="#94A3B8">#34D399 10.18:1</text>
+    <rect x="242" y="506" width="136" height="68" rx="4" fill="#090C12" stroke="#FBBF24"/><text x="254" y="536" fill="#FBBF24">warning</text><text x="254" y="556" fill="#94A3B8">#FBBF24 11.72:1</text>
+    <rect x="388" y="506" width="136" height="68" rx="4" fill="#090C12" stroke="#F87171"/><text x="400" y="536" fill="#F87171">error</text><text x="400" y="556" fill="#94A3B8">#F87171 7.08:1</text>
+    <rect x="534" y="506" width="134" height="68" rx="4" fill="#090C12" stroke="#60A5FA"/><text x="546" y="536" fill="#60A5FA">info</text><text x="546" y="556" fill="#94A3B8">#60A5FA 7.70:1</text>
+  </g>
+
+  <rect x="96" y="600" width="572" height="228" rx="6" fill="#090C12" stroke="#222B3D"/>
+  <text x="118" y="632" fill="#22D3EE" font-family="monospace" font-size="12">DARK SAMPLE COMPOSITION &amp; CONTRAST PROOF</text>
+  <text x="118" y="668" fill="#F4F6FA" font-family="sans-serif" font-size="24" font-weight="700">Architecting Decoupled Platforms</text>
+  <text x="118" y="698" fill="#CBD5E1" font-family="sans-serif" font-size="14">Secondary editorial body text clears 13.18:1; muted metadata clears 7.63:1.</text>
+  <rect x="118" y="726" width="170" height="44" rx="4" fill="#22D3EE"/><text x="203" y="753" text-anchor="middle" fill="#090C12" font-family="sans-serif" font-size="14" font-weight="700">View Case Studies</text>
+  <rect x="304" y="726" width="170" height="44" rx="4" fill="none" stroke="#5E7291" stroke-width="1.5"/><text x="389" y="753" text-anchor="middle" fill="#F4F6FA" font-family="sans-serif" font-size="14" font-weight="600">Download CV</text>
+  <text x="118" y="806" fill="#34D399" font-family="monospace" font-size="12">✓ FOCUS RING #22D3EE (10.83:1) · CONTROL BORDER #5E7291 (≥3.2:1)</text>
+
+  <!-- RIGHT PANEL: LIGHT EDITORIAL MODE -->
+  <rect x="740" y="124" width="636" height="736" rx="8" fill="#F7F7F5" stroke="#CBD5E1"/>
+  <text x="772" y="164" fill="#0E7490" font-family="monospace" font-size="12" letter-spacing="1.5">SECONDARY THEME // LIGHT EDITORIAL MODE (INDEPENDENT)</text>
+  <text x="772" y="192" fill="#0F172A" font-family="sans-serif" font-size="20" font-weight="700">Warm Architectural Paper + Deep Cyan &amp; Forest</text>
+
+  <g font-family="monospace" font-size="12">
+    <rect x="772" y="218" width="180" height="76" rx="4" fill="#F7F7F5" stroke="#CBD5E1"/><text x="784" y="250" fill="#0F172A">bg.primary</text><text x="784" y="272" fill="#475569">#F7F7F5</text>
+    <rect x="968" y="218" width="180" height="76" rx="4" fill="#EFEFE9" stroke="#CBD5E1"/><text x="980" y="250" fill="#0F172A">bg.secondary</text><text x="980" y="272" fill="#475569">#EFEFE9</text>
+    <rect x="1164" y="218" width="180" height="76" rx="4" fill="#FFFFFF" stroke="#CBD5E1"/><text x="1176" y="250" fill="#0F172A">surface.default</text><text x="1176" y="272" fill="#475569">#FFFFFF</text>
+
+    <rect x="772" y="314" width="180" height="76" rx="4" fill="#0F172A"/><text x="784" y="346" fill="#FFFFFF" font-weight="700">text.primary</text><text x="784" y="368" fill="#CBD5E1">#0F172A · 16.64:1</text>
+    <rect x="968" y="314" width="180" height="76" rx="4" fill="#334155"/><text x="980" y="346" fill="#FFFFFF" font-weight="700">text.secondary</text><text x="980" y="368" fill="#E2E8F0">#334155 · 9.65:1</text>
+    <rect x="1164" y="314" width="180" height="76" rx="4" fill="#475569"/><text x="1176" y="346" fill="#FFFFFF" font-weight="700">text.muted</text><text x="1176" y="368" fill="#E2E8F0">#475569 · 7.06:1</text>
+
+    <rect x="772" y="410" width="180" height="76" rx="4" fill="#0E7490"/><text x="784" y="442" fill="#FFFFFF" font-weight="700">accent.primary</text><text x="784" y="464" fill="#FFFFFF">#0E7490 · 4.99:1</text>
+    <rect x="968" y="410" width="180" height="76" rx="4" fill="#047857"/><text x="980" y="442" fill="#FFFFFF" font-weight="700">accent.secondary</text><text x="980" y="464" fill="#FFFFFF">#047857 · 5.11:1</text>
+    <rect x="1164" y="410" width="180" height="76" rx="4" fill="#0369A1"/><text x="1176" y="442" fill="#FFFFFF" font-weight="700">link.default</text><text x="1176" y="464" fill="#FFFFFF">#0369A1 · 5.93:1</text>
+
+    <rect x="772" y="506" width="136" height="68" rx="4" fill="#FFFFFF" stroke="#047857"/><text x="784" y="536" fill="#047857">success</text><text x="784" y="556" fill="#475569">#047857 5.11:1</text>
+    <rect x="918" y="506" width="136" height="68" rx="4" fill="#FFFFFF" stroke="#B45309"/><text x="930" y="536" fill="#B45309">warning</text><text x="930" y="556" fill="#475569">#B45309 4.68:1</text>
+    <rect x="1064" y="506" width="136" height="68" rx="4" fill="#FFFFFF" stroke="#B91C1C"/><text x="1076" y="536" fill="#B91C1C">error</text><text x="1076" y="556" fill="#475569">#B91C1C 6.03:1</text>
+    <rect x="1210" y="506" width="134" height="68" rx="4" fill="#FFFFFF" stroke="#1D4ED8"/><text x="1222" y="536" fill="#1D4ED8">info</text><text x="1222" y="556" fill="#475569">#1D4ED8 6.25:1</text>
+  </g>
+
+  <rect x="772" y="600" width="572" height="228" rx="6" fill="#FFFFFF" stroke="#E2E4DE"/>
+  <text x="794" y="632" fill="#0E7490" font-family="monospace" font-size="12">LIGHT SAMPLE COMPOSITION &amp; CONTRAST PROOF</text>
+  <text x="794" y="668" fill="#0F172A" font-family="sans-serif" font-size="24" font-weight="700">Architecting Decoupled Platforms</text>
+  <text x="794" y="698" fill="#334155" font-family="sans-serif" font-size="14">Secondary editorial body text clears 9.65:1; muted metadata clears 7.06:1.</text>
+  <rect x="794" y="726" width="170" height="44" rx="4" fill="#0E7490"/><text x="879" y="753" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="14" font-weight="700">View Case Studies</text>
+  <rect x="980" y="726" width="170" height="44" rx="4" fill="none" stroke="#64748B" stroke-width="1.5"/><text x="1065" y="753" text-anchor="middle" fill="#0F172A" font-family="sans-serif" font-size="14" font-weight="600">Download CV</text>
+  <text x="794" y="806" fill="#047857" font-family="monospace" font-size="12">✓ FOCUS RING #0E7490 (4.99:1) · CONTROL BORDER #64748B (4.76:1)</text>
+</svg>

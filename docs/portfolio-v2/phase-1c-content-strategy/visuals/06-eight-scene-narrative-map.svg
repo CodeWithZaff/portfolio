@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 760" width="1440" height="760">
+  <rect width="1440" height="760" fill="#090C12"/>
+  <text x="64" y="52" fill="#22D3EE" font-family="monospace" font-size="13" letter-spacing="2">PHASE 1C // IA VISUAL 06</text>
+  <text x="64" y="86" fill="#F4F6FA" font-family="sans-serif" font-size="28" font-weight="700">Eight-Scene Narrative Arc &amp; Motion-Supported Content Flow</text>
+
+  <!-- Narrative Arc Line -->
+  <path d="M120,410 C320,260 540,260 720,380 C900,500 1120,280 1320,360" fill="none" stroke="#22D3EE" stroke-opacity="0.35" stroke-width="3" stroke-dasharray="8 6"/>
+
+  <g font-family="sans-serif">
+    <!-- Row 1: Scenes 1-4 -->
+    <rect x="64" y="132" width="310" height="250" rx="6" fill="#101520" stroke="#22D3EE"/>
+    <text x="84" y="166" fill="#22D3EE" font-family="monospace" font-size="12">SCENE 01 // HOOK</text>
+    <text x="84" y="196" fill="#F4F6FA" font-size="17" font-weight="700">Cinematic Introduction</text>
+    <text x="84" y="226" fill="#CBD5E1" font-size="12">Immediate role + 3D Lattice</text>
+    <text x="84" y="248" fill="#94A3B8" font-size="12">Motion: SplitText (≤8 words)</text>
+    <text x="84" y="346" fill="#34D399" font-family="monospace" font-size="11">IMMEDIATE SSR TEXT ACCESS</text>
+
+    <rect x="398" y="132" width="310" height="250" rx="6" fill="#101520" stroke="#273248"/>
+    <text x="418" y="166" fill="#22D3EE" font-family="monospace" font-size="12">SCENE 02 // THESIS</text>
+    <text x="418" y="196" fill="#F4F6FA" font-size="17" font-weight="700">Professional Identity</text>
+    <text x="418" y="226" fill="#CBD5E1" font-size="12">Portrait + 4-Pillar Manifesto</text>
+    <text x="418" y="248" fill="#94A3B8" font-size="12">Motion: Clip-path + Parallax</text>
+    <text x="418" y="346" fill="#94A3B8" font-family="monospace" font-size="11">EDITORIAL MAGAZINE SPREAD</text>
+
+    <rect x="732" y="132" width="310" height="250" rx="6" fill="#101520" stroke="#273248"/>
+    <text x="752" y="166" fill="#22D3EE" font-family="monospace" font-size="12">SCENE 03 // PROOF</text>
+    <text x="752" y="196" fill="#F4F6FA" font-size="17" font-weight="700">Impact &amp; Achievements</text>
+    <text x="752" y="226" fill="#CBD5E1" font-size="12">5 Contextual CV Scale Metrics</text>
+    <text x="752" y="248" fill="#94A3B8" font-size="12">Motion: Tabular Counter</text>
+    <text x="752" y="346" fill="#94A3B8" font-family="monospace" font-size="11">HORIZ. LEDGER · ARIA VALUES</text>
+
+    <rect x="1066" y="132" width="310" height="250" rx="6" fill="#101520" stroke="#273248"/>
+    <text x="1086" y="166" fill="#22D3EE" font-family="monospace" font-size="12">SCENE 04 // CREDIBILITY</text>
+    <text x="1086" y="196" fill="#F4F6FA" font-size="17" font-weight="700">Experience &amp; Leadership</text>
+    <text x="1086" y="226" fill="#CBD5E1" font-size="12">EdTech Organization [NDA Pending] · E-Commerce Brand [Employer Name NDA Pending] · Freelance</text>
+    <text x="1086" y="248" fill="#94A3B8" font-size="12">Motion: Sticky + Spine Scrub</text>
+    <text x="1086" y="346" fill="#FBBF24" font-family="monospace" font-size="11">DATES PENDING CONFIRMATION</text>
+
+    <!-- Row 2: Scenes 5-8 -->
+    <rect x="64" y="424" width="310" height="250" rx="6" fill="#101520" stroke="#34D399"/>
+    <text x="84" y="458" fill="#34D399" font-family="monospace" font-size="12">SCENE 05 // CLIMAX</text>
+    <text x="84" y="488" fill="#F4F6FA" font-size="17" font-weight="700">Selected Engineering Work</text>
+    <text x="84" y="518" fill="#CBD5E1" font-size="12">4–6 Flagship Case Studies</text>
+    <text x="84" y="540" fill="#94A3B8" font-size="12">Motion: Pinned Rail (1 max)</text>
+    <text x="84" y="638" fill="#34D399" font-family="monospace" font-size="11">MOBILE VERTICAL ALTERNATIVE</text>
+
+    <rect x="398" y="424" width="310" height="250" rx="6" fill="#101520" stroke="#34D399"/>
+    <text x="418" y="458" fill="#34D399" font-family="monospace" font-size="12">SCENE 06 // DEPTH</text>
+    <text x="418" y="488" fill="#F4F6FA" font-size="17" font-weight="700">Technology Ecosystem</text>
+    <text x="418" y="518" fill="#CBD5E1" font-size="12">6 Verified Capability Categories</text>
+    <text x="418" y="540" fill="#94A3B8" font-size="12">Motion: Layout Filter + Highlight</text>
+    <text x="418" y="638" fill="#34D399" font-family="monospace" font-size="11">CONNECTED TO REAL PROJECTS</text>
+
+    <rect x="732" y="424" width="310" height="250" rx="6" fill="#101520" stroke="#34D399"/>
+    <text x="752" y="458" fill="#34D399" font-family="monospace" font-size="12">SCENE 07 // DIFFERENTIATOR</text>
+    <text x="752" y="488" fill="#F4F6FA" font-size="17" font-weight="700">AI &amp; Automation</text>
+    <text x="752" y="518" fill="#CBD5E1" font-size="12">Sanitized SVG Pipeline Canvas</text>
+    <text x="752" y="540" fill="#94A3B8" font-size="12">Motion: Flow Pulse + Pause</text>
+    <text x="752" y="638" fill="#34D399" font-family="monospace" font-size="11">PAUSE/PLAY &amp; KEYBOARD NODES</text>
+
+    <rect x="1066" y="424" width="310" height="250" rx="6" fill="#171E2E" stroke="#22D3EE"/>
+    <text x="1086" y="458" fill="#22D3EE" font-family="monospace" font-size="12">SCENE 08 // RESOLUTION</text>
+    <text x="1086" y="488" fill="#F4F6FA" font-size="17" font-weight="700">Contact &amp; Closing</text>
+    <text x="1086" y="518" fill="#CBD5E1" font-size="12">Practices, Edu, Email/GH/LI</text>
+    <text x="1086" y="540" fill="#94A3B8" font-size="12">Motion: Curtain Reveal (≥1024)</text>
+    <text x="1086" y="638" fill="#22D3EE" font-family="monospace" font-size="11">FOCUS-SAFE STATIC FALLBACK</text>
+  </g>
+</svg>

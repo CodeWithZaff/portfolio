@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 820" width="1440" height="820">
+  <rect width="1440" height="820" fill="#090C12"/>
+  <text x="56" y="48" fill="#22D3EE" font-family="monospace" font-size="13" letter-spacing="2">PHASE 1D // HERO COMPOSITION EXPLORATIONS</text>
+  <text x="56" y="82" fill="#F4F6FA" font-family="sans-serif" font-size="26" font-weight="700">Scene 01 Hero Alternatives — A (Recommended) vs. B vs. C</text>
+
+  <!-- Comp A -->
+  <rect x="56" y="114" width="424" height="646" rx="8" fill="#101520" stroke="#22D3EE" stroke-width="2"/>
+  <text x="80" y="150" fill="#22D3EE" font-family="monospace" font-size="12">COMPOSITION A // RECOMMENDED (9.35/10)</text>
+  <text x="80" y="180" fill="#F4F6FA" font-family="sans-serif" font-size="20" font-weight="700">Architectural Split (7 / 5)</text>
+  <rect x="80" y="204" width="376" height="240" rx="4" fill="#090C12" stroke="#273248"/>
+  <text x="98" y="236" fill="#22D3EE" font-family="monospace" font-size="10">MD ZAFAR ANSARI // SENIOR WEB DEV</text>
+  <text x="98" y="272" fill="#F4F6FA" font-family="sans-serif" font-size="24" font-weight="700">ENGINEER.</text>
+  <text x="98" y="298" fill="#F4F6FA" font-family="sans-serif" font-size="24" font-weight="700">ARCHITECT.</text>
+  <text x="98" y="324" fill="#F4F6FA" font-family="sans-serif" font-size="24" font-weight="700">BUILDER.</text>
+  <rect x="98" y="352" width="96" height="28" rx="3" fill="#22D3EE"/><text x="146" y="370" text-anchor="middle" fill="#090C12" font-family="sans-serif" font-size="10" font-weight="700">Explore Work</text>
+  <rect x="202" y="352" width="84" height="28" rx="3" fill="none" stroke="#5E7291"/><text x="244" y="370" text-anchor="middle" fill="#F4F6FA" font-family="sans-serif" font-size="10">Resume ↓</text>
+  <g transform="translate(370,320)" fill="none" stroke-width="1.5">
+    <polygon points="0,-54 48,-27 0,0 -48,-27" stroke="#5E7291"/>
+    <polygon points="-48,-27 0,0 0,54 -48,27" stroke="#334155"/>
+    <polygon points="48,-27 0,0 0,54 48,27" stroke="#22D3EE"/>
+    <polygon points="0,-24 22,-12 0,0 -22,-12" stroke="#34D399"/>
+  </g>
+  <text x="80" y="482" fill="#CBD5E1" font-family="sans-serif" font-size="13" font-weight="600">Why Composition A Wins</text>
+  <text x="80" y="510" fill="#94A3B8" font-family="sans-serif" font-size="12">• Highest typography legibility &amp; zero 3D overlap on text</text>
+  <text x="80" y="534" fill="#94A3B8" font-family="sans-serif" font-size="12">• Immediate 5-second recruiter scan of Name, Title &amp; CTAs</text>
+  <text x="80" y="558" fill="#94A3B8" font-family="sans-serif" font-size="12">• Cleanest mobile stack (text first, SVG lattice second)</text>
+  <text x="80" y="582" fill="#94A3B8" font-family="sans-serif" font-size="12">• WebGL canvas stays non-blocking on SSR LCP</text>
+
+  <!-- Comp B -->
+  <rect x="508" y="114" width="424" height="646" rx="8" fill="#101520" stroke="#273248"/>
+  <text x="532" y="150" fill="#94A3B8" font-family="monospace" font-size="12">COMPOSITION B // RUNNER-UP (8.65/10)</text>
+  <text x="532" y="180" fill="#F4F6FA" font-family="sans-serif" font-size="20" font-weight="700">Immersive Editorial (Full-Width)</text>
+  <rect x="532" y="204" width="376" height="240" rx="4" fill="#090C12" stroke="#273248"/>
+  <g transform="translate(720,320)" opacity="0.28" fill="none" stroke="#22D3EE" stroke-width="1.5">
+    <polygon points="0,-84 74,-42 0,0 -74,-42"/><polygon points="-74,-42 0,0 0,84 -74,42"/><polygon points="74,-42 0,0 0,84 74,42"/>
+  </g>
+  <text x="720" y="294" text-anchor="middle" fill="#F4F6FA" font-family="sans-serif" font-size="28" font-weight="700">ENGINEER. ARCHITECT.</text>
+  <text x="720" y="330" text-anchor="middle" fill="#F4F6FA" font-family="sans-serif" font-size="28" font-weight="700">BUILDER.</text>
+  <rect x="646" y="366" width="148" height="28" rx="3" fill="#22D3EE"/><text x="720" y="384" text-anchor="middle" fill="#090C12" font-family="sans-serif" font-size="10" font-weight="700">Explore Work →</text>
+  <text x="532" y="482" fill="#CBD5E1" font-family="sans-serif" font-size="13" font-weight="600">Trade-Offs</text>
+  <text x="532" y="510" fill="#94A3B8" font-family="sans-serif" font-size="12">• Dramatic typographic scale across full viewport</text>
+  <text x="532" y="534" fill="#94A3B8" font-family="sans-serif" font-size="12">• Background lattice lowers contrast behind body copy</text>
+  <text x="532" y="558" fill="#94A3B8" font-family="sans-serif" font-size="12">• Larger WebGL canvas increases mobile/laptop GPU draw area</text>
+
+  <!-- Comp C -->
+  <rect x="960" y="114" width="424" height="646" rx="8" fill="#101520" stroke="#273248"/>
+  <text x="984" y="150" fill="#94A3B8" font-family="monospace" font-size="12">COMPOSITION C // TECHNICAL (8.45/10)</text>
+  <text x="984" y="180" fill="#F4F6FA" font-family="sans-serif" font-size="20" font-weight="700">Spatial Engineering Canvas</text>
+  <rect x="984" y="204" width="376" height="240" rx="4" fill="#090C12" stroke="#273248"/>
+  <g stroke="#1E2738"><line x1="1060" y1="204" x2="1060" y2="444"/><line x1="1260" y1="204" x2="1260" y2="444"/><line x1="984" y1="300" x2="1360" y2="300"/></g>
+  <text x="1002" y="242" fill="#34D399" font-family="monospace" font-size="10">SYS.01 // BENGALURU // READY</text>
+  <text x="1002" y="286" fill="#F4F6FA" font-family="sans-serif" font-size="22" font-weight="700">ENGINEER. ARCHITECT.</text>
+  <rect x="1002" y="346" width="130" height="72" rx="4" fill="#171E2E" stroke="#334155"/><text x="1014" y="378" fill="#CBD5E1" font-family="monospace" font-size="10">3.5+ YRS · NEXT 15</text>
+  <g transform="translate(1264,344)" fill="none" stroke="#22D3EE" stroke-width="1.5">
+    <polygon points="0,-40 36,-20 0,0 -36,-20"/><polygon points="-36,-20 0,0 0,40 -36,20"/><polygon points="36,-20 0,0 0,40 36,20"/>
+  </g>
+  <text x="984" y="482" fill="#CBD5E1" font-family="sans-serif" font-size="13" font-weight="600">Trade-Offs</text>
+  <text x="984" y="510" fill="#94A3B8" font-family="sans-serif" font-size="12">• Rich technical framing, but extra spec boxes risk</text>
+  <text x="984" y="534" fill="#94A3B8" font-family="sans-serif" font-size="12">  resembling a dashboard above the fold (prohibited pattern)</text>
+</svg>

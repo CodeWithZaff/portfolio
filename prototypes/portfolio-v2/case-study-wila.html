@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WILA Case Study Prototype — MD Zafar Ansari</title>
+  <script>(function(){var t=new URLSearchParams(location.search).get('theme');if(t==='light'||t==='dark'){document.documentElement.setAttribute('data-theme',t);}})();</script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <div class="prototype-banner font-mono"><span>PHASE 1D PROTOTYPE // /work/wila-headless-cms/</span><a href="work.html">← All Projects</a></div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-lockup"><span class="brand-name font-display">ZAFAR ANSARI</span></a>
+      <div class="header-actions"><button id="theme-toggle" class="icon-btn font-mono" type="button" aria-pressed="false">☀ Light</button></div>
+    </div>
+  </header>
+  <main id="main-content" class="scene">
+    <div class="container prose-container">
+      <p class="eyebrow font-mono">CASE STUDY 01 // HEADLESS CMS ARCHITECTURE</p>
+      <h1 class="h2 font-display">WILA — Next.js 15 Headless CMS Architecture &amp; Development</h1>
+      <p class="lead">Decoupling WordPress editorial authoring from a typed Next.js 15 + React 19 + Tailwind CSS v4 presentation layer governed by ADRs.</p>
+      <div class="stack-row"><span class="tag font-mono">Next.js 15</span><span class="tag font-mono">React 19</span><span class="tag font-mono">TypeScript 5.8</span><span class="tag font-mono">Tailwind CSS v4</span><span class="tag font-mono">WordPress REST API</span><span class="tag font-mono">PHP / MySQL</span></div>
+
+      <section class="cs-section"><h2 class="h3 font-display">A. Overview &amp; B. Business Context</h2><p style="color:var(--text-secondary);">Author content smoothly inside WordPress while delivering fast static/decoupled frontend performance, strong SEO readiness, and maintainable component architecture. <span class="provisional-tag font-mono">TIMELINE &amp; LIVE URL PENDING</span></p></section>
+      <section class="cs-section"><h2 class="h3 font-display">C. Engineering Challenges</h2><p style="color:var(--text-secondary);">Enforcing strict TypeScript content contracts over WordPress REST JSON payloads, preserving SEO metadata parity, and establishing phased ADR documentation.</p></section>
+      <section class="cs-section">
+        <h2 class="h3 font-display">D. Architecture &amp; Solution</h2>
+        <pre class="code-block font-mono">WordPress CMS (PHP + MySQL) ──[WP REST API]──▶ Typed Content Models ──▶ Next.js 15 + React 19 UI</pre>
+      </section>
+      <section class="cs-section"><h2 class="h3 font-display">E. Individual Contributions</h2><p style="color:var(--text-secondary);">Architected decoupled boundaries, reusable React components, Tailwind design system, and ADRs (exact team vs. solo breakdown pending confirmation).</p></section>
+      <section class="cs-section"><h2 class="h3 font-display">F. Results &amp; G. Reflection</h2><p style="color:var(--text-secondary);">Delivered structured ADR governance and SEO-ready foundation; live traffic/Lighthouse metrics omitted until verified.</p></section>
+      <section class="cs-section"><h2 class="h3 font-display">H. Supporting Evidence</h2><a href="https://github.com/CodeWithZaff/wilacms" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Inspect GitHub Repository ↗</a> <a href="case-study-admission.html" class="btn btn-secondary btn-sm">Next: Admission &amp; PDF Service →</a></section>
+    </div>
+  </main>
+  <script src="prototype.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "version": "1.0.0-phase1d",
+  "scenes": [
+    { "id": "scene-01", "anchor": "#hero", "composition": "Hero Composition A (7/5 Architectural Split)", "desktopLayout": "7/5 asymmetric grid", "mobileLayout": "single-column stack", "pinning": false },
+    { "id": "scene-02", "anchor": "#identity", "composition": "Editorial Portrait + 4 Indexed Pillars", "desktopLayout": "4/8 spread", "mobileLayout": "portrait above text", "pinning": false },
+    { "id": "scene-03", "anchor": "#impact", "composition": "Alternative A Numerical Editorial Ledger", "desktopLayout": "5-col hairline ledger", "mobileLayout": "stacked rows", "pinning": false },
+    { "id": "scene-04", "anchor": "#experience", "composition": "Sticky-Left / Scrolling-Right Timeline", "desktopLayout": "4/8 sticky + <ol>", "mobileLayout": "unstuck vertical <ol>", "pinning": false },
+    { "id": "scene-05", "anchor": "#work", "composition": "Horizontal Flagship Case-Study Rail", "desktopLayout": "pinned horizontal track (max 1)", "mobileLayout": "vertical panels", "pinning": true, "pinMinWidth": 1024 },
+    { "id": "scene-06", "anchor": "#systems", "composition": "Alternative A Capability Matrix + Tabular Links", "desktopLayout": "3x2 category grid", "mobileLayout": "1-col stacked groups", "pinning": false },
+    { "id": "scene-07", "anchor": "#automation", "composition": "Interactive Sanitized Pipeline Canvas", "desktopLayout": "4-node row + Pause/Play + inspector", "mobileLayout": "vertical 4-node flow", "pinning": false },
+    { "id": "scene-08", "anchor": "#contact", "composition": "Practices/Education + Email-Only Closing & Curtain Footer", "desktopLayout": "5/7 split + curtain footer", "mobileLayout": "stacked + static footer", "pinning": false }
+  ]
+}

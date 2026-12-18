@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 940" width="1440" height="940">
+  <rect width="1440" height="940" fill="#090C12"/>
+  <text x="64" y="52" fill="#22D3EE" font-family="monospace" font-size="13" letter-spacing="2">PHASE 1B // VISUAL ARTIFACT 06</text>
+  <text x="64" y="86" fill="#F4F6FA" font-family="sans-serif" font-size="28" font-weight="700">Component Design System — Reference Sheet &amp; States</text>
+
+  <!-- Navigation Header Bar -->
+  <rect x="64" y="116" width="1312" height="76" rx="6" fill="#101520" stroke="#273248"/>
+  <text x="92" y="138" fill="#64748B" font-family="monospace" font-size="10">COMPONENT // HEADER NAVIGATION + PROGRESS LINE + RESUME CTA + THEME TOGGLE</text>
+  <g transform="translate(92,150)">
+    <path d="M0,0 H18 L4,22 H20" fill="none" stroke="#F4F6FA" stroke-width="3"/>
+    <path d="M10,22 L18,4 L26,22" fill="none" stroke="#22D3EE" stroke-width="3"/>
+  </g>
+  <text x="132" y="167" fill="#F4F6FA" font-family="sans-serif" font-size="15" font-weight="700">ZAFAR ANSARI</text>
+  <text x="540" y="167" fill="#22D3EE" font-family="monospace" font-size="12">01.WORK</text>
+  <text x="630" y="167" fill="#CBD5E1" font-family="monospace" font-size="12">02.EXPERIENCE</text>
+  <text x="760" y="167" fill="#CBD5E1" font-family="monospace" font-size="12">03.SYSTEMS</text>
+  <text x="875" y="167" fill="#CBD5E1" font-family="monospace" font-size="12">04.CONTACT</text>
+  <rect x="1110" y="144" width="128" height="34" rx="4" fill="#171E2E" stroke="#5E7291"/><text x="1174" y="166" text-anchor="middle" fill="#F4F6FA" font-family="monospace" font-size="11">RESUME.PDF ↓</text>
+  <rect x="1254" y="144" width="90" height="34" rx="4" fill="#171E2E" stroke="#22D3EE"/><text x="1299" y="166" text-anchor="middle" fill="#22D3EE" font-family="monospace" font-size="11">☀ LIGHT</text>
+  <line x1="64" y1="191" x2="720" y2="191" stroke="#22D3EE" stroke-width="2"/>
+
+  <!-- Buttons & States -->
+  <rect x="64" y="218" width="640" height="320" rx="8" fill="#101520" stroke="#273248"/>
+  <text x="92" y="252" fill="#22D3EE" font-family="monospace" font-size="12">ACTIONS // PRIMARY, SECONDARY, MAGNETIC, FOCUS-VISIBLE, DISABLED</text>
+
+  <rect x="92" y="280" width="176" height="44" rx="4" fill="#22D3EE"/><text x="180" y="307" text-anchor="middle" fill="#090C12" font-family="sans-serif" font-size="13" font-weight="700">Default Primary</text>
+  <rect x="292" y="280" width="176" height="44" rx="4" fill="#67E8F9"/><text x="380" y="307" text-anchor="middle" fill="#090C12" font-family="sans-serif" font-size="13" font-weight="700">Hover (+ Magnetic)</text>
+  <!-- Focus-visible ring -->
+  <rect x="488" y="276" width="184" height="52" rx="6" fill="none" stroke="#22D3EE" stroke-width="2"/>
+  <rect x="492" y="280" width="176" height="44" rx="4" fill="#22D3EE"/><text x="580" y="307" text-anchor="middle" fill="#090C12" font-family="sans-serif" font-size="13" font-weight="700">Focus-Visible (2px)</text>
+
+  <rect x="92" y="352" width="176" height="44" rx="4" fill="none" stroke="#5E7291" stroke-width="1.5"/><text x="180" y="379" text-anchor="middle" fill="#F4F6FA" font-family="sans-serif" font-size="13" font-weight="600">Secondary Outline</text>
+  <rect x="292" y="352" width="176" height="44" rx="4" fill="#171E2E" stroke="#22D3EE" stroke-width="1.5"/><text x="380" y="379" text-anchor="middle" fill="#22D3EE" font-family="sans-serif" font-size="13" font-weight="600">Secondary Hover</text>
+  <rect x="492" y="352" width="176" height="44" rx="4" fill="#171E2E" stroke="#273248" opacity="0.55"/><text x="580" y="379" text-anchor="middle" fill="#64748B" font-family="sans-serif" font-size="13">Disabled State</text>
+
+  <text x="92" y="440" fill="#38BDF8" font-family="monospace" font-size="13" text-decoration="underline">View Architecture ADR ↗</text>
+  <rect x="330" y="416" width="44" height="44" rx="4" fill="#171E2E" stroke="#5E7291"/><text x="352" y="444" text-anchor="middle" fill="#F4F6FA" font-family="monospace" font-size="14">GH</text>
+  <rect x="390" y="416" width="44" height="44" rx="4" fill="#171E2E" stroke="#5E7291"/><text x="412" y="444" text-anchor="middle" fill="#F4F6FA" font-family="monospace" font-size="14">IN</text>
+  <text x="92" y="508" fill="#94A3B8" font-family="monospace" font-size="11">MIN TOUCH TARGET: 44x44px · TRANSITION: 200ms cubic-bezier(0.22,1,0.36,1)</text>
+
+  <!-- Project Card & Timeline Item -->
+  <rect x="736" y="218" width="640" height="320" rx="8" fill="#101520" stroke="#273248"/>
+  <text x="764" y="252" fill="#22D3EE" font-family="monospace" font-size="12">CONTENT // CASE STUDY PANEL &amp; METRIC LEDGER</text>
+  <rect x="764" y="274" width="584" height="236" rx="6" fill="#090C12" stroke="#273248"/>
+  <text x="788" y="306" fill="#22D3EE" font-family="monospace" font-size="12">01 // HEADLESS CMS · ARCHITECTURE</text>
+  <text x="788" y="340" fill="#F4F6FA" font-family="sans-serif" font-size="22" font-weight="700">WILA — Next.js 15 Headless Platform</text>
+  <text x="788" y="368" fill="#94A3B8" font-family="sans-serif" font-size="13">Decoupled WordPress REST API backend paired with React 19 &amp; ADRs.</text>
+  <rect x="788" y="394" width="84" height="26" rx="3" fill="#171E2E" stroke="#273248"/><text x="830" y="411" text-anchor="middle" fill="#CBD5E1" font-family="monospace" font-size="11">Next.js 15</text>
+  <rect x="882" y="394" width="90" height="26" rx="3" fill="#171E2E" stroke="#273248"/><text x="927" y="411" text-anchor="middle" fill="#CBD5E1" font-family="monospace" font-size="11">TypeScript</text>
+  <rect x="982" y="394" width="96" height="26" rx="3" fill="#171E2E" stroke="#273248"/><text x="1030" y="411" text-anchor="middle" fill="#CBD5E1" font-family="monospace" font-size="11">Tailwind v4</text>
+  <rect x="788" y="446" width="160" height="36" rx="4" fill="#22D3EE"/><text x="868" y="469" text-anchor="middle" fill="#090C12" font-family="sans-serif" font-size="12" font-weight="700">Read Case Study →</text>
+  <text x="974" y="469" fill="#34D399" font-family="monospace" font-size="12">● PUBLIC REPO VERIFIED</text>
+
+  <!-- Contact Form States -->
+  <rect x="64" y="564" width="1312" height="316" rx="8" fill="#101520" stroke="#273248"/>
+  <text x="92" y="600" fill="#22D3EE" font-family="monospace" font-size="12">CONTACT CONTROLS // DEFAULT · FOCUS · ERROR · SUCCESS (NO COLOR-ONLY STATE)</text>
+
+  <text x="92" y="636" fill="#CBD5E1" font-family="sans-serif" font-size="13" font-weight="600">Full Name (Default)</text>
+  <rect x="92" y="648" width="380" height="46" rx="4" fill="#090C12" stroke="#5E7291"/>
+  <text x="108" y="676" fill="#94A3B8" font-family="sans-serif" font-size="13">Enter your name</text>
+
+  <text x="520" y="636" fill="#22D3EE" font-family="sans-serif" font-size="13" font-weight="600">Work Email (Focus-Visible)</text>
+  <rect x="516" y="644" width="388" height="54" rx="6" fill="none" stroke="#22D3EE" stroke-width="2"/>
+  <rect x="520" y="648" width="380" height="46" rx="4" fill="#090C12" stroke="#22D3EE"/>
+  <text x="536" y="676" fill="#F4F6FA" font-family="sans-serif" font-size="13">hiring@company.com</text>
+
+  <text x="948" y="636" fill="#F87171" font-family="sans-serif" font-size="13" font-weight="600">Message (Error State)</text>
+  <rect x="948" y="648" width="380" height="46" rx="4" fill="#090C12" stroke="#F87171" stroke-width="1.5"/>
+  <text x="964" y="676" fill="#F4F6FA" font-family="sans-serif" font-size="13">Hi...</text>
+  <text x="948" y="714" fill="#F87171" font-family="sans-serif" font-size="12">✕ Please provide at least 20 characters describing your inquiry.</text>
+
+  <rect x="92" y="758" width="1236" height="54" rx="4" fill="#090C12" stroke="#34D399"/>
+  <text x="116" y="790" fill="#34D399" font-family="sans-serif" font-size="14" font-weight="600">✓ Submission Feedback Banner (role="status"): Message received — thank you for reaching out.</text>
+  <text x="92" y="848" fill="#64748B" font-family="monospace" font-size="11">NOTE: FORM ENDPOINT PROVIDER PENDING PHASE 1C/2 CONFIRMATION — VISUAL &amp; A11Y CONTRACT ONLY</text>
+</svg>

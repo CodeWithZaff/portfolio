@@ -1,0 +1,54 @@
+{
+  "version": "1.0.0-phase1c",
+  "productionOrigin": "https://codewithzaff.github.io",
+  "basePath": "/portfolio",
+  "trailingSlash": true,
+  "logicalRoutes": [
+    {
+      "path": "/",
+      "navLabel": "Home",
+      "purpose": "8-scene executive, engineering & automation flagship narrative",
+      "sections": ["hero", "identity", "impact", "experience", "selected-work", "ecosystem", "ai-automation", "contact-footer"],
+      "primaryCta": { "label": "Explore My Work", "target": "#work" },
+      "secondaryCta": { "label": "Download Resume", "target": "/MD-Zafar-Ansari-Resume.pdf" },
+      "staticExportNotes": "Pre-rendered HTML root; 3D lattice lazy-loaded client-side"
+    },
+    {
+      "path": "/work/",
+      "navLabel": "Work",
+      "purpose": "Filterable archive of approved engineering case studies and supporting builds",
+      "primaryCta": { "label": "Read Case Study", "target": "/work/[slug]/" },
+      "secondaryCta": { "label": "Contact Me", "target": "/#contact" },
+      "staticExportNotes": "Static route reading approved MDX/JSON catalog"
+    },
+    {
+      "path": "/work/[slug]/",
+      "navLabel": "Case Study",
+      "purpose": "Deep-dive 8-part architectural case study (Problem, Constraints, Architecture, Contributions, Outcomes, Reflection, Evidence)",
+      "plannedSlugs": ["wila-headless-cms", "unified-edtech-platform", "ai-driven-business-operations", "student-admission-and-pdf-service", "custom-gutenberg-block-engineering"],
+      "primaryCta": { "label": "Next Case Study", "target": "/work/[next-slug]/" },
+      "secondaryCta": { "label": "Discuss Architecture", "target": "/#contact" },
+      "staticExportNotes": "Requires generateStaticParams() for all approved slugs"
+    },
+    {
+      "path": "/privacy/",
+      "navLabel": "Privacy",
+      "purpose": "Minimal transparency notice if external contact form service or privacy-safe analytics is active",
+      "conditional": true,
+      "staticExportNotes": "Static route; excluded from top navbar, linked from footer/contact"
+    },
+    {
+      "path": "/404",
+      "navLabel": "Not Found",
+      "purpose": "Branded recovery page directing back to / and /work/",
+      "staticExportNotes": "Exports 404.html for GitHub Pages subpath fallback"
+    }
+  ],
+  "staticAssets": [
+    {
+      "logicalPath": "/MD-Zafar-Ansari-Resume.pdf",
+      "deploymentUrl": "https://codewithzaff.github.io/portfolio/MD-Zafar-Ansari-Resume.pdf",
+      "status": "pending-redaction-and-approval"
+    }
+  ]
+}

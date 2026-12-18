@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 760" width="1440" height="760">
+  <rect width="1440" height="760" fill="#090C12"/>
+  <text x="56" y="48" fill="#22D3EE" font-family="monospace" font-size="13" letter-spacing="2">PHASE 1D // NAVIGATION &amp; MOBILE MENU STATES</text>
+  <text x="56" y="82" fill="#F4F6FA" font-family="sans-serif" font-size="26" font-weight="700">Desktop Initial · Scrolled Sticky · Mobile Closed · Mobile Drawer Open</text>
+
+  <!-- Desktop Initial + Scrolled -->
+  <rect x="56" y="114" width="1328" height="76" rx="6" fill="#090C12" stroke="#273248"/>
+  <text x="80" y="140" fill="#94A3B8" font-family="monospace" font-size="11">DESKTOP INITIAL HEADER (76px · Transparent Canvas)</text>
+  <text x="80" y="168" fill="#F4F6FA" font-family="sans-serif" font-size="15" font-weight="700">[ZA] ZAFAR ANSARI</text>
+  <text x="540" y="168" fill="#22D3EE" font-family="monospace" font-size="12">HOME</text><text x="610" y="168" fill="#CBD5E1" font-family="monospace" font-size="12">ABOUT</text><text x="685" y="168" fill="#CBD5E1" font-family="monospace" font-size="12">EXPERIENCE</text><text x="795" y="168" fill="#CBD5E1" font-family="monospace" font-size="12">WORK</text><text x="865" y="168" fill="#CBD5E1" font-family="monospace" font-size="12">CONTACT</text>
+  <rect x="1130" y="144" width="110" height="34" rx="4" fill="none" stroke="#5E7291"/><text x="1185" y="166" text-anchor="middle" fill="#F4F6FA" font-family="monospace" font-size="11">RESUME ↓</text>
+  <rect x="1256" y="144" width="96" height="34" rx="4" fill="#171E2E" stroke="#22D3EE"/><text x="1304" y="166" text-anchor="middle" fill="#22D3EE" font-family="monospace" font-size="11">☀ LIGHT</text>
+
+  <rect x="56" y="210" width="1328" height="76" rx="6" fill="#101520" stroke="#22D3EE"/>
+  <text x="80" y="236" fill="#22D3EE" font-family="monospace" font-size="11">DESKTOP SCROLLED STICKY STATE (Backdrop + Active Section + 2px Scroll Progress)</text>
+  <text x="80" y="264" fill="#F4F6FA" font-family="sans-serif" font-size="15" font-weight="700">[ZA] ZAFAR ANSARI</text>
+  <text x="795" y="264" fill="#22D3EE" font-family="monospace" font-size="12" text-decoration="underline">● WORK</text>
+  <line x1="56" y1="284" x2="780" y2="284" stroke="#22D3EE" stroke-width="3"/>
+
+  <!-- Mobile Closed vs Open -->
+  <rect x="56" y="320" width="390" height="390" rx="8" fill="#101520" stroke="#5E7291"/>
+  <text x="80" y="352" fill="#94A3B8" font-family="monospace" font-size="11">MOBILE CLOSED (390px)</text>
+  <rect x="76" y="370" width="350" height="58" rx="4" fill="#090C12" stroke="#273248"/>
+  <text x="94" y="404" fill="#F4F6FA" font-family="sans-serif" font-size="14" font-weight="700">[ZA] ZAFAR</text>
+  <rect x="256" y="377" width="76" height="44" rx="4" fill="none" stroke="#5E7291"/><text x="294" y="404" text-anchor="middle" fill="#F4F6FA" font-family="monospace" font-size="11">CV ↓</text>
+  <rect x="340" y="377" width="44" height="44" rx="4" fill="#171E2E" stroke="#22D3EE"/><text x="362" y="404" text-anchor="middle" fill="#22D3EE" font-family="monospace" font-size="12">☀</text>
+  <rect x="392" y="377" width="44" height="44" rx="4" fill="#171E2E" stroke="#5E7291"/><text x="414" y="404" text-anchor="middle" fill="#F4F6FA" font-family="monospace" font-size="14">☰</text>
+  <text x="80" y="474" fill="#CBD5E1" font-family="sans-serif" font-size="13">• All controls ≥ 44×44px</text>
+  <text x="80" y="500" fill="#CBD5E1" font-family="sans-serif" font-size="13">• aria-expanded="false"</text>
+
+  <rect x="486" y="320" width="898" height="390" rx="8" fill="#101520" stroke="#34D399"/>
+  <text x="514" y="352" fill="#34D399" font-family="monospace" font-size="11">MOBILE DRAWER OPEN (Focus Trapped · Esc Closes · Body Scroll Locked)</text>
+  <rect x="514" y="372" width="320" height="314" rx="6" fill="#171E2E" stroke="#22D3EE"/>
+  <text x="538" y="406" fill="#22D3EE" font-family="monospace" font-size="12">NAVIGATION</text>
+  <rect x="772" y="382" width="44" height="44" rx="4" fill="#090C12" stroke="#22D3EE"/><text x="794" y="410" text-anchor="middle" fill="#F4F6FA" font-family="monospace" font-size="14">✕</text>
+  <text x="538" y="454" fill="#F4F6FA" font-family="monospace" font-size="14">01. Home</text>
+  <text x="538" y="492" fill="#CBD5E1" font-family="monospace" font-size="14">02. About · 03. Experience</text>
+  <text x="538" y="530" fill="#22D3EE" font-family="monospace" font-size="14">04. Work Archive (/work/)</text>
+  <text x="538" y="568" fill="#CBD5E1" font-family="monospace" font-size="14">05. Systems &amp; AI · 06. Contact</text>
+  <rect x="538" y="616" width="272" height="46" rx="4" fill="#22D3EE"/><text x="674" y="644" text-anchor="middle" fill="#090C12" font-family="sans-serif" font-size="13" font-weight="700">Download Resume ↓</text>
+  <text x="868" y="424" fill="#CBD5E1" font-family="sans-serif" font-size="13">• Focus moves automatically to Close button (✕)</text>
+  <text x="868" y="454" fill="#CBD5E1" font-family="sans-serif" font-size="13">• Pressing Esc restores focus to Hamburger (☰)</text>
+  <text x="868" y="484" fill="#CBD5E1" font-family="sans-serif" font-size="13">• Reduced motion opens drawer instantaneously (0ms)</text>
+</svg>

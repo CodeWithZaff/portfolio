@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="1440" height="900">
+  <rect width="1440" height="900" fill="#090C12"/>
+  <g stroke="#1E2738" stroke-width="1">
+    <line x1="72" y1="0" x2="72" y2="900"/><line x1="504" y1="0" x2="504" y2="900"/>
+    <line x1="936" y1="0" x2="936" y2="900"/><line x1="1368" y1="0" x2="1368" y2="900"/>
+    <line x1="0" y1="120" x2="1440" y2="120"/><line x1="0" y1="820" x2="1440" y2="820"/>
+  </g>
+  <text x="72" y="64" fill="#22D3EE" font-family="monospace" font-size="13" letter-spacing="2">PHASE 1B // VISUAL ARTIFACT 01</text>
+  <text x="72" y="98" fill="#F4F6FA" font-family="sans-serif" font-size="28" font-weight="700">Monogram &amp; Identity Mark Explorations (For Selection)</text>
+  <text x="1368" y="98" text-anchor="end" fill="#94A3B8" font-family="monospace" font-size="13">MD ZAFAR ANSARI // ZA · MZA · ARCHITECTURAL NODE</text>
+
+  <!-- CARD 1: CONCEPT 1 - ZA ARCHITECTURAL INTERLOCK -->
+  <rect x="72" y="150" width="408" height="630" rx="8" fill="#101520" stroke="#273248"/>
+  <text x="100" y="188" fill="#22D3EE" font-family="monospace" font-size="12" letter-spacing="1.5">OPTION 01 // RECOMMENDED CANDIDATE</text>
+  <text x="100" y="218" fill="#F4F6FA" font-family="sans-serif" font-size="22" font-weight="700">ZA Architectural Interlock</text>
+  <text x="100" y="242" fill="#94A3B8" font-family="sans-serif" font-size="13">Geometric precision bridge linking Z and A with shared diagonal axis</text>
+
+  <!-- Dark Showcase -->
+  <rect x="100" y="268" width="352" height="196" rx="4" fill="#090C12" stroke="#222B3D"/>
+  <g transform="translate(226,316)">
+    <!-- Z + A interlock -->
+    <path d="M0,0 H68 L14,88 H74" fill="none" stroke="#F4F6FA" stroke-width="10" stroke-linecap="square" stroke-linejoin="miter"/>
+    <path d="M36,88 L68,14 L100,88" fill="none" stroke="#22D3EE" stroke-width="10" stroke-linecap="square" stroke-linejoin="miter"/>
+    <line x1="48" y1="62" x2="88" y2="62" stroke="#34D399" stroke-width="8" stroke-linecap="square"/>
+    <circle cx="0" cy="0" r="3" fill="#22D3EE"/><circle cx="100" cy="88" r="3" fill="#34D399"/>
+  </g>
+  <text x="116" y="450" fill="#64748B" font-family="monospace" font-size="11">DARK ARCHITECTURAL</text>
+
+  <!-- Light + Favicon + Monochrome Strip -->
+  <rect x="100" y="482" width="168" height="120" rx="4" fill="#F7F7F5" stroke="#CBD5E1"/>
+  <g transform="translate(148,510) scale(0.65)">
+    <path d="M0,0 H68 L14,88 H74" fill="none" stroke="#0F172A" stroke-width="12" stroke-linecap="square"/>
+    <path d="M36,88 L68,14 L100,88" fill="none" stroke="#0E7490" stroke-width="12" stroke-linecap="square"/>
+    <line x1="48" y1="62" x2="88" y2="62" stroke="#047857" stroke-width="10" stroke-linecap="square"/>
+  </g>
+  <text x="112" y="590" fill="#475569" font-family="monospace" font-size="10">LIGHT EDITORIAL</text>
+
+  <rect x="284" y="482" width="168" height="120" rx="4" fill="#171E2E" stroke="#273248"/>
+  <!-- 32px & 16px Favicon simulation -->
+  <rect x="308" y="514" width="32" height="32" rx="6" fill="#090C12" stroke="#334155"/>
+  <g transform="translate(314,520) scale(0.19)">
+    <path d="M0,0 H68 L14,88 H74" fill="none" stroke="#F4F6FA" stroke-width="14"/>
+    <path d="M36,88 L68,14 L100,88" fill="none" stroke="#22D3EE" stroke-width="14"/>
+  </g>
+  <rect x="364" y="522" width="16" height="16" rx="3" fill="#090C12" stroke="#334155"/>
+  <g transform="translate(367,525) scale(0.095)">
+    <path d="M0,0 H68 L14,88 H74" fill="none" stroke="#F4F6FA" stroke-width="18"/>
+    <path d="M36,88 L68,14 L100,88" fill="none" stroke="#22D3EE" stroke-width="18"/>
+  </g>
+  <text x="298" y="590" fill="#94A3B8" font-family="monospace" font-size="10">32px / 16px FAVICON</text>
+
+  <text x="100" y="640" fill="#CBD5E1" font-family="sans-serif" font-size="13" font-weight="600">Evaluation Notes</text>
+  <text x="100" y="664" fill="#94A3B8" font-family="sans-serif" font-size="12">• Highest 16px favicon legibility (3 primary strokes)</text>
+  <text x="100" y="686" fill="#94A3B8" font-family="sans-serif" font-size="12">• Clean SVG path stroke-dashoffset reveal potential</text>
+  <text x="100" y="708" fill="#94A3B8" font-family="sans-serif" font-size="12">• Instantly readable as ZA alongside full wordmark</text>
+  <text x="100" y="748" fill="#22D3EE" font-family="monospace" font-size="12">SCORE: LEGIBILITY 9.5 · SCALABILITY 9.5 · MOTION 9.0</text>
+
+  <!-- CARD 2: CONCEPT 2 - MZA ISOMETRIC LATTICE -->
+  <rect x="516" y="150" width="408" height="630" rx="8" fill="#101520" stroke="#273248"/>
+  <text x="544" y="188" fill="#94A3B8" font-family="monospace" font-size="12" letter-spacing="1.5">OPTION 02 // MONOGRAM EXPLORATION</text>
+  <text x="544" y="218" fill="#F4F6FA" font-family="sans-serif" font-size="22" font-weight="700">MZA Isometric Lattice</text>
+  <text x="544" y="242" fill="#94A3B8" font-family="sans-serif" font-size="13">Hexagonal architectural frame encoding M, Z, and A facets</text>
+
+  <rect x="544" y="268" width="352" height="196" rx="4" fill="#090C12" stroke="#222B3D"/>
+  <g transform="translate(672,306)">
+    <!-- Hexagonal container + MZA structural paths -->
+    <polygon points="48,0 96,28 96,84 48,112 0,84 0,28" fill="none" stroke="#334155" stroke-width="2"/>
+    <!-- M peaks -->
+    <polyline points="12,78 12,32 32,56 48,32 48,78" fill="none" stroke="#F4F6FA" stroke-width="6" stroke-linejoin="miter"/>
+    <!-- Z diagonal -->
+    <polyline points="48,32 84,32 48,78 84,78" fill="none" stroke="#22D3EE" stroke-width="5" stroke-linejoin="miter"/>
+    <!-- A crossbar accent -->
+    <line x1="60" y1="56" x2="84" y2="56" stroke="#34D399" stroke-width="5"/>
+  </g>
+  <text x="560" y="450" fill="#64748B" font-family="monospace" font-size="11">DARK ARCHITECTURAL</text>
+
+  <rect x="544" y="482" width="168" height="120" rx="4" fill="#F7F7F5" stroke="#CBD5E1"/>
+  <g transform="translate(596,506) scale(0.62)">
+    <polygon points="48,0 96,28 96,84 48,112 0,84 0,28" fill="none" stroke="#94A3B8" stroke-width="3"/>
+    <polyline points="12,78 12,32 32,56 48,32 48,78" fill="none" stroke="#0F172A" stroke-width="7"/>
+    <polyline points="48,32 84,32 48,78 84,78" fill="none" stroke="#0E7490" stroke-width="6"/>
+    <line x1="60" y1="56" x2="84" y2="56" stroke="#047857" stroke-width="6"/>
+  </g>
+  <text x="556" y="590" fill="#475569" font-family="monospace" font-size="10">LIGHT EDITORIAL</text>
+
+  <rect x="728" y="482" width="168" height="120" rx="4" fill="#171E2E" stroke="#273248"/>
+  <rect x="752" y="514" width="32" height="32" rx="6" fill="#090C12" stroke="#334155"/>
+  <g transform="translate(758,518) scale(0.21)">
+    <polygon points="48,0 96,28 96,84 48,112 0,84 0,28" fill="none" stroke="#475569" stroke-width="5"/>
+    <polyline points="12,78 12,32 32,56 48,32 48,78" fill="none" stroke="#F4F6FA" stroke-width="10"/>
+    <polyline points="48,32 84,32 48,78 84,78" fill="none" stroke="#22D3EE" stroke-width="10"/>
+  </g>
+  <rect x="808" y="522" width="16" height="16" rx="3" fill="#090C12" stroke="#334155"/>
+  <g transform="translate(811,524) scale(0.105)">
+    <polyline points="12,78 12,32 32,56 48,32 48,78" fill="none" stroke="#F4F6FA" stroke-width="16"/>
+    <polyline points="48,32 84,32 48,78 84,78" fill="none" stroke="#22D3EE" stroke-width="16"/>
+  </g>
+  <text x="742" y="590" fill="#94A3B8" font-family="monospace" font-size="10">32px / 16px FAVICON</text>
+
+  <text x="544" y="640" fill="#CBD5E1" font-family="sans-serif" font-size="13" font-weight="600">Evaluation Notes</text>
+  <text x="544" y="664" fill="#94A3B8" font-family="sans-serif" font-size="12">• Captures full initials (MD Zafar Ansari) cleanly</text>
+  <text x="544" y="686" fill="#94A3B8" font-family="sans-serif" font-size="12">• Strong geometric tie-in to 3D wireframe hero</text>
+  <text x="544" y="708" fill="#94A3B8" font-family="sans-serif" font-size="12">• Tighter stroke density at 16px requires simplified favicon</text>
+  <text x="544" y="748" fill="#94A3B8" font-family="monospace" font-size="12">SCORE: LEGIBILITY 7.8 · SCALABILITY 8.2 · MOTION 9.2</text>
+
+  <!-- CARD 3: CONCEPT 3 - ABSTRACT NODE-GRID SYMBOL -->
+  <rect x="960" y="150" width="408" height="630" rx="8" fill="#101520" stroke="#273248"/>
+  <text x="988" y="188" fill="#94A3B8" font-family="monospace" font-size="12" letter-spacing="1.5">OPTION 03 // SYMBOLIC EXPLORATION</text>
+  <text x="988" y="218" fill="#F4F6FA" font-family="sans-serif" font-size="22" font-weight="700">Architectural Node Matrix</text>
+  <text x="988" y="242" fill="#94A3B8" font-family="sans-serif" font-size="13">3x3 modular grid forming Z-path flow and apex A-keystone</text>
+
+  <rect x="988" y="268" width="352" height="196" rx="4" fill="#090C12" stroke="#222B3D"/>
+  <g transform="translate(1118,316)">
+    <!-- Subtle grid matrix -->
+    <rect x="0" y="0" width="96" height="96" fill="none" stroke="#273248" stroke-width="1.5"/>
+    <line x1="48" y1="0" x2="48" y2="96" stroke="#1E2738" stroke-width="1"/>
+    <line x1="0" y1="48" x2="96" y2="48" stroke="#1E2738" stroke-width="1"/>
+    <!-- Z-A abstract architectural flow -->
+    <polyline points="16,16 80,16 16,80 80,80" fill="none" stroke="#F4F6FA" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="48,16 80,80" fill="none" stroke="#22D3EE" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="16" cy="16" r="6" fill="#22D3EE"/>
+    <circle cx="80" cy="16" r="6" fill="#F4F6FA"/>
+    <circle cx="16" cy="80" r="6" fill="#F4F6FA"/>
+    <circle cx="80" cy="80" r="6" fill="#34D399"/>
+  </g>
+  <text x="1004" y="450" fill="#64748B" font-family="monospace" font-size="11">DARK ARCHITECTURAL</text>
+
+  <rect x="988" y="482" width="168" height="120" rx="4" fill="#F7F7F5" stroke="#CBD5E1"/>
+  <g transform="translate(1042,512) scale(0.62)">
+    <rect x="0" y="0" width="96" height="96" fill="none" stroke="#CBD5E1" stroke-width="2"/>
+    <polyline points="16,16 80,16 16,80 80,80" fill="none" stroke="#0F172A" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="48,16 80,80" fill="none" stroke="#0E7490" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="16" cy="16" r="7" fill="#0E7490"/>
+    <circle cx="80" cy="80" r="7" fill="#047857"/>
+  </g>
+  <text x="1000" y="590" fill="#475569" font-family="monospace" font-size="10">LIGHT EDITORIAL</text>
+
+  <rect x="1172" y="482" width="168" height="120" rx="4" fill="#171E2E" stroke="#273248"/>
+  <rect x="1196" y="514" width="32" height="32" rx="6" fill="#090C12" stroke="#334155"/>
+  <g transform="translate(1202,520) scale(0.21)">
+    <polyline points="16,16 80,16 16,80 80,80" fill="none" stroke="#F4F6FA" stroke-width="12"/>
+    <circle cx="16" cy="16" r="9" fill="#22D3EE"/>
+    <circle cx="80" cy="80" r="9" fill="#34D399"/>
+  </g>
+  <rect x="1252" y="522" width="16" height="16" rx="3" fill="#090C12" stroke="#334155"/>
+  <g transform="translate(1255,525) scale(0.1)">
+    <polyline points="16,16 80,16 16,80 80,80" fill="none" stroke="#22D3EE" stroke-width="20"/>
+  </g>
+  <text x="1186" y="590" fill="#94A3B8" font-family="monospace" font-size="10">32px / 16px FAVICON</text>
+
+  <text x="988" y="640" fill="#CBD5E1" font-family="sans-serif" font-size="13" font-weight="600">Evaluation Notes</text>
+  <text x="988" y="664" fill="#94A3B8" font-family="sans-serif" font-size="12">• Directly expresses connected automation nodes</text>
+  <text x="988" y="686" fill="#94A3B8" font-family="sans-serif" font-size="12">• Animated node-pulse on hover or loader possible</text>
+  <text x="988" y="708" fill="#94A3B8" font-family="sans-serif" font-size="12">• More abstract — less immediately read as "ZA"</text>
+  <text x="988" y="748" fill="#94A3B8" font-family="monospace" font-size="12">SCORE: LEGIBILITY 8.6 · SCALABILITY 9.0 · MOTION 9.5</text>
+
+  <text x="72" y="860" fill="#64748B" font-family="monospace" font-size="12">STATUS: EXPLORATORY ONLY — AWAITING USER SELECTION BEFORE FINAL BRAND LOCK</text>
+</svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 860" width="1440" height="860">
+  <rect width="1440" height="860" fill="#090C12"/>
+  <text x="64" y="56" fill="#22D3EE" font-family="monospace" font-size="13" letter-spacing="2">PHASE 1B // VISUAL ARTIFACT 03</text>
+  <text x="64" y="92" fill="#F4F6FA" font-family="sans-serif" font-size="28" font-weight="700">Three Typography Pairing Explorations (Swiss Editorial + Technical)</text>
+
+  <!-- Pairing 1 -->
+  <rect x="64" y="130" width="420" height="670" rx="8" fill="#101520" stroke="#22D3EE" stroke-width="1.5"/>
+  <text x="92" y="170" fill="#22D3EE" font-family="monospace" font-size="12">PAIRING 01 // RECOMMENDED</text>
+  <text x="92" y="202" fill="#F4F6FA" font-family="sans-serif" font-size="20" font-weight="700">Instrument Sans + Inter + JetBrains Mono</text>
+  <line x1="92" y1="224" x2="456" y2="224" stroke="#273248"/>
+  <text x="92" y="264" fill="#94A3B8" font-family="monospace" font-size="11">DISPLAY (VARIABLE WDTH 75..100, WGHT 400..700)</text>
+  <text x="92" y="324" fill="#F4F6FA" font-family="sans-serif" font-size="44" font-weight="700" letter-spacing="-1.5">SYSTEMS</text>
+  <text x="92" y="370" fill="#F4F6FA" font-family="sans-serif" font-size="44" font-weight="700" letter-spacing="-1.5">AT SCALE.</text>
+  <text x="92" y="422" fill="#94A3B8" font-family="monospace" font-size="11">BODY (INTER VARIABLE · 16–18px · LH 1.65)</text>
+  <text x="92" y="452" fill="#CBD5E1" font-family="sans-serif" font-size="15">Architecting decoupled Next.js 15 platforms,</text>
+  <text x="92" y="476" fill="#CBD5E1" font-family="sans-serif" font-size="15">Node.js microservices, and n8n AI agents with</text>
+  <text x="92" y="500" fill="#CBD5E1" font-family="sans-serif" font-size="15">measurable operational precision.</text>
+  <text x="92" y="550" fill="#94A3B8" font-family="monospace" font-size="11">TECHNICAL MONO (JETBRAINS MONO · TABULAR)</text>
+  <rect x="92" y="568" width="364" height="84" rx="4" fill="#090C12" stroke="#273248"/>
+  <text x="108" y="598" fill="#22D3EE" font-family="monospace" font-size="13">01 // WILA HEADLESS CMS</text>
+  <text x="108" y="626" fill="#34D399" font-family="monospace" font-size="13">99.9% UPTIME · 50+ LANDING PAGES</text>
+  <text x="92" y="694" fill="#CBD5E1" font-family="sans-serif" font-size="13" font-weight="600">Strengths</text>
+  <text x="92" y="718" fill="#94A3B8" font-family="sans-serif" font-size="12">• Variable width+weight axes for kinetic hero</text>
+  <text x="92" y="740" fill="#94A3B8" font-family="sans-serif" font-size="12">• Inter body maximizes long-form MDX readability</text>
+  <text x="92" y="762" fill="#94A3B8" font-family="sans-serif" font-size="12">• Self-hosted WOFF2 via next/font (OFL)</text>
+
+  <!-- Pairing 2 -->
+  <rect x="510" y="130" width="420" height="670" rx="8" fill="#101520" stroke="#273248"/>
+  <text x="538" y="170" fill="#94A3B8" font-family="monospace" font-size="12">PAIRING 02 // SWISS KINETIC</text>
+  <text x="538" y="202" fill="#F4F6FA" font-family="sans-serif" font-size="20" font-weight="700">Archivo + Space Grotesk + JetBrains Mono</text>
+  <line x1="538" y1="224" x2="898" y2="224" stroke="#273248"/>
+  <text x="538" y="264" fill="#94A3B8" font-family="monospace" font-size="11">DISPLAY (ARCHIVO CONDENSED / BLACK)</text>
+  <text x="538" y="324" fill="#F4F6FA" font-family="sans-serif" font-size="44" font-weight="800" letter-spacing="-2">ENGINEER</text>
+  <text x="538" y="370" fill="#F4F6FA" font-family="sans-serif" font-size="44" font-weight="800" letter-spacing="-2">IN MOTION.</text>
+  <text x="538" y="422" fill="#94A3B8" font-family="monospace" font-size="11">BODY (SPACE GROTESK · 16–18px · LH 1.6)</text>
+  <text x="538" y="452" fill="#CBD5E1" font-family="sans-serif" font-size="15">Sharp geometric personality for headings and</text>
+  <text x="538" y="476" fill="#CBD5E1" font-family="sans-serif" font-size="15">case-study summaries, directly suggested by</text>
+  <text x="538" y="500" fill="#CBD5E1" font-family="sans-serif" font-size="15">UI UX Pro Max Concept B.</text>
+  <text x="538" y="550" fill="#94A3B8" font-family="monospace" font-size="11">TECHNICAL MONO (JETBRAINS MONO)</text>
+  <rect x="538" y="568" width="364" height="84" rx="4" fill="#090C12" stroke="#273248"/>
+  <text x="554" y="598" fill="#38BDF8" font-family="monospace" font-size="13">02 // UNIFIED EDTECH</text>
+  <text x="554" y="626" fill="#CBD5E1" font-family="monospace" font-size="13">69 FORMS · 32 PAGES · SALESFORCE</text>
+  <text x="538" y="694" fill="#CBD5E1" font-family="sans-serif" font-size="13" font-weight="600">Trade-Offs</text>
+  <text x="538" y="718" fill="#94A3B8" font-family="sans-serif" font-size="12">• High editorial character in display headings</text>
+  <text x="538" y="740" fill="#94A3B8" font-family="sans-serif" font-size="12">• Space Grotesk slightly less neutral in dense prose</text>
+  <text x="538" y="762" fill="#94A3B8" font-family="sans-serif" font-size="12">• Best suited if keeping body copy concise</text>
+
+  <!-- Pairing 3 -->
+  <rect x="956" y="130" width="420" height="670" rx="8" fill="#101520" stroke="#273248"/>
+  <text x="984" y="170" fill="#94A3B8" font-family="monospace" font-size="12">PAIRING 03 // TECHNICAL SYSTEMS</text>
+  <text x="984" y="202" fill="#F4F6FA" font-family="sans-serif" font-size="20" font-weight="700">Manrope + IBM Plex Sans + IBM Plex Mono</text>
+  <line x1="984" y1="224" x2="1344" y2="224" stroke="#273248"/>
+  <text x="984" y="264" fill="#94A3B8" font-family="monospace" font-size="11">DISPLAY (MANROPE VARIABLE 200..800)</text>
+  <text x="984" y="324" fill="#F4F6FA" font-family="sans-serif" font-size="42" font-weight="700" letter-spacing="-1">SYSTEMS</text>
+  <text x="984" y="370" fill="#F4F6FA" font-family="sans-serif" font-size="42" font-weight="700" letter-spacing="-1">ARCHITECT.</text>
+  <text x="984" y="422" fill="#94A3B8" font-family="monospace" font-size="11">BODY (IBM PLEX SANS · 16–18px · LH 1.65)</text>
+  <text x="984" y="452" fill="#CBD5E1" font-family="sans-serif" font-size="15">Enterprise engineering clarity and neutral</text>
+  <text x="984" y="476" fill="#CBD5E1" font-family="sans-serif" font-size="15">technical poise for long-form ADRs and</text>
+  <text x="984" y="500" fill="#CBD5E1" font-family="sans-serif" font-size="15">architecture deep dives.</text>
+  <text x="984" y="550" fill="#94A3B8" font-family="monospace" font-size="11">TECHNICAL MONO (IBM PLEX MONO)</text>
+  <rect x="984" y="568" width="364" height="84" rx="4" fill="#090C12" stroke="#273248"/>
+  <text x="1000" y="598" fill="#34D399" font-family="monospace" font-size="13">03 // N8N + AI AGENTS</text>
+  <text x="1000" y="626" fill="#CBD5E1" font-family="monospace" font-size="13">PLAYWRIGHT E2E · JEST · DOCKER</text>
+  <text x="984" y="694" fill="#CBD5E1" font-family="sans-serif" font-size="13" font-weight="600">Trade-Offs</text>
+  <text x="984" y="718" fill="#94A3B8" font-family="sans-serif" font-size="12">• Exceptional technical/enterprise legibility</text>
+  <text x="984" y="740" fill="#94A3B8" font-family="sans-serif" font-size="12">• IBM Plex Mono lacks variable font axis</text>
+  <text x="984" y="762" fill="#94A3B8" font-family="sans-serif" font-size="12">• Less kinetic editorial drama than Pairing 01/02</text>
+</svg>

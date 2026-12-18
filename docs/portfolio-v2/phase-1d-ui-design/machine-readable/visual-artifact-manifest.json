@@ -1,0 +1,32 @@
+{
+  "version": "1.0.0-phase1d",
+  "artifacts": [
+    { "name": "Desktop Dark Hero (1440px)", "theme": "dark", "viewport": "1440x900", "preview": "design/high-fidelity/screenshots/desktop-1440-dark-hero.png", "status": "rendered-verified" },
+    { "name": "Desktop Light Hero (1440px)", "theme": "light", "viewport": "1440x900", "preview": "design/high-fidelity/screenshots/desktop-1440-light-hero.png", "status": "rendered-verified" },
+    { "name": "Desktop Dark Full 8-Scene (1440px)", "theme": "dark", "viewport": "1440x6200", "preview": "design/high-fidelity/screenshots/desktop-1440-dark-full.png", "status": "rendered-verified" },
+    { "name": "Desktop Light Full 8-Scene (1440px)", "theme": "light", "viewport": "1440x6200", "preview": "design/high-fidelity/screenshots/desktop-1440-light-full.png", "status": "rendered-verified" },
+    { "name": "Scene 02-03 Editorial Study (1440px)", "theme": "dark", "viewport": "1440x1200", "preview": "design/high-fidelity/screenshots/scene-02-03-desktop.png", "status": "rendered-verified" },
+    { "name": "Scene 02 Professional Identity Detail", "theme": "dark", "viewport": "1440x900", "preview": "design/high-fidelity/screenshots/scene-02-identity.png", "status": "rendered-verified" },
+    { "name": "Scene 04 Experience Timeline Detail", "theme": "dark", "viewport": "1440x900", "preview": "design/high-fidelity/screenshots/scene-04-experience.png", "status": "rendered-verified" },
+    { "name": "Scene 05 Selected Engineering Work Detail", "theme": "dark", "viewport": "1440x900", "preview": "design/high-fidelity/screenshots/scene-05-work.png", "status": "rendered-verified" },
+    { "name": "Scene 06 Technology Ecosystem Detail", "theme": "dark", "viewport": "1440x900", "preview": "design/high-fidelity/screenshots/scene-06-ecosystem.png", "status": "rendered-verified" },
+    { "name": "Scene 07 AI & Automation Detail", "theme": "dark", "viewport": "1440x900", "preview": "design/high-fidelity/screenshots/scene-07-automation.png", "status": "rendered-verified" },
+    { "name": "Scene 08 Contact & Closing Detail", "theme": "dark", "viewport": "1440x900", "preview": "design/high-fidelity/screenshots/scene-08-contact.png", "status": "rendered-verified" },
+    { "name": "Hero Compositions A/B/C Rendered Sheet", "theme": "dark", "viewport": "1440x820", "preview": "design/high-fidelity/screenshots/hero-compositions-abc.png", "status": "rendered-verified" },
+    { "name": "Tablet Dark Full (768px)", "theme": "dark", "viewport": "768x5800", "preview": "design/high-fidelity/screenshots/tablet-768-dark-full.png", "status": "rendered-verified" },
+    { "name": "Tablet Light Full (768px)", "theme": "light", "viewport": "768x5800", "preview": "design/high-fidelity/screenshots/tablet-768-light-full.png", "status": "rendered-verified" },
+    { "name": "Mobile Dark Hero (390px)", "theme": "dark", "viewport": "390x844", "preview": "design/high-fidelity/screenshots/mobile-390-dark-hero.png", "status": "rendered-verified-0px-overflow" },
+    { "name": "Mobile Dark Full (390px)", "theme": "dark", "viewport": "390x9000", "preview": "design/high-fidelity/screenshots/mobile-390-dark-full.png", "status": "rendered-verified" },
+    { "name": "Mobile Light Full (390px)", "theme": "light", "viewport": "390x9000", "preview": "design/high-fidelity/screenshots/mobile-390-light-full.png", "status": "rendered-verified" },
+    { "name": "Mobile Min-Width Study (320px)", "theme": "dark", "viewport": "320x844", "preview": "design/high-fidelity/screenshots/mobile-320-dark-hero.png", "status": "rendered-verified-0px-overflow" },
+    { "name": "Work Archive Dark & Light", "theme": "both", "viewport": "1440x1350 / 390px", "preview": "design/high-fidelity/screenshots/work-1440-dark.png", "status": "rendered-verified" },
+    { "name": "Case Study WILA & Admission", "theme": "both", "viewport": "1440x1350", "preview": "design/high-fidelity/screenshots/case-study-wila-1440-dark.png", "status": "rendered-verified" },
+    { "name": "Custom 404 Dark & Light", "theme": "both", "viewport": "1440x900", "preview": "design/high-fidelity/screenshots/404-1440-dark.png", "status": "rendered-verified" },
+    { "name": "Low-Fidelity Wireframes Sheet", "theme": "dark", "viewport": "1440x980", "preview": "design/wireframes/wireframes-responsive.svg", "status": "created-xml-valid" },
+    { "name": "Hero Compositions A/B/C Sheet", "theme": "dark", "viewport": "1440x820", "preview": "design/wireframes/hero-compositions-abc.svg", "status": "created-xml-valid" },
+    { "name": "Navigation & Mobile States Sheet", "theme": "dark", "viewport": "1440x760", "preview": "design/high-fidelity/navigation-and-mobile-states.svg", "status": "created-xml-valid" },
+    { "name": "System Fallbacks & Edge States Sheet", "theme": "dark", "viewport": "1440x760", "preview": "design/high-fidelity/system-states-and-fallbacks.svg", "status": "created-xml-valid" },
+    { "name": "Motion Preparation Storyboards", "theme": "dark", "viewport": "1440x860", "preview": "design/motion-storyboards/motion-preparation-storyboards.svg", "status": "created-xml-valid" },
+    { "name": "Responsive Viewport Matrix", "theme": "dark", "viewport": "1440x760", "preview": "design/responsive-studies/responsive-viewport-study.svg", "status": "created-xml-valid" }
+  ]
+}

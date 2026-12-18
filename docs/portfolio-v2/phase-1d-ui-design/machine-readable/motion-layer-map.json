@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0-phase1d",
+  "tokenSource": "../../design-tokens.json",
+  "layers": [
+    { "scene": "scene-01", "primaryLayers": ["hero-h1-lines", "hero-lattice"], "maskBoundary": "line-overflow-clip", "reducedMotion": "instant-visible-static-svg" },
+    { "scene": "scene-02", "primaryLayers": ["portrait-frame", "pillars-list"], "maskBoundary": "clip-path-inset", "reducedMotion": "unclipped-instant" },
+    { "scene": "scene-03", "primaryLayers": ["impact-numerals", "ledger-rules"], "maskBoundary": "scaleX-rule", "reducedMotion": "static-dom-values" },
+    { "scene": "scene-04", "primaryLayers": ["timeline-spine", "role-items"], "maskBoundary": "scaleY-spine", "reducedMotion": "full-spine-static" },
+    { "scene": "scene-05", "primaryLayers": ["horizontal-rail-track"], "maskBoundary": "overflow-x-clip-section", "reducedMotion": "vertical-unpinned-stack" },
+    { "scene": "scene-06", "primaryLayers": ["capability-groups"], "maskBoundary": "none", "reducedMotion": "static-grid" },
+    { "scene": "scene-07", "primaryLayers": ["pipeline-edge-pulses"], "maskBoundary": "svg-viewport", "reducedMotion": "paused-static-arrows" },
+    { "scene": "scene-08", "primaryLayers": ["closing-cta", "curtain-footer"], "maskBoundary": "footer-z-layer", "reducedMotion": "static-flow-footer" }
+  ]
+}

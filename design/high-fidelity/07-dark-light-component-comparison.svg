@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 820" width="1440" height="820">
+  <rect width="1440" height="820" fill="#090C12"/>
+  <text x="64" y="52" fill="#22D3EE" font-family="monospace" font-size="13" letter-spacing="2">PHASE 1B // VISUAL ARTIFACT 07</text>
+  <text x="64" y="86" fill="#F4F6FA" font-family="sans-serif" font-size="28" font-weight="700">Dark Architectural vs. Light Editorial Component Parity</text>
+
+  <!-- DARK SIDE -->
+  <rect x="64" y="120" width="644" height="640" rx="8" fill="#090C12" stroke="#273248"/>
+  <text x="92" y="156" fill="#22D3EE" font-family="monospace" font-size="12">THEME 01 // DARK ARCHITECTURAL (DEFAULT)</text>
+  <rect x="92" y="178" width="588" height="54" rx="4" fill="#101520" stroke="#222B3D"/>
+  <text x="114" y="210" fill="#F4F6FA" font-family="sans-serif" font-size="14" font-weight="700">ZA · MD ZAFAR ANSARI</text>
+  <rect x="570" y="191" width="90" height="28" rx="4" fill="#171E2E" stroke="#22D3EE"/><text x="615" y="209" text-anchor="middle" fill="#22D3EE" font-family="monospace" font-size="10">☀ LIGHT</text>
+
+  <rect x="92" y="256" width="588" height="230" rx="6" fill="#101520" stroke="#273248"/>
+  <text x="116" y="290" fill="#34D399" font-family="monospace" font-size="12">CASE STUDY // 02</text>
+  <text x="116" y="324" fill="#F4F6FA" font-family="sans-serif" font-size="22" font-weight="700">Unified EdTech Platform</text>
+  <text x="116" y="354" fill="#CBD5E1" font-family="sans-serif" font-size="13">WordPress marketing funnels merged with React/Node.js LMS &amp; Salesforce.</text>
+  <rect x="116" y="380" width="136" height="38" rx="4" fill="#22D3EE"/><text x="184" y="404" text-anchor="middle" fill="#090C12" font-family="sans-serif" font-size="12" font-weight="700">Explore System</text>
+  <rect x="266" y="380" width="136" height="38" rx="4" fill="none" stroke="#5E7291"/><text x="334" y="404" text-anchor="middle" fill="#F4F6FA" font-family="sans-serif" font-size="12" font-weight="600">Architecture</text>
+  <text x="116" y="458" fill="#94A3B8" font-family="monospace" font-size="11">SURFACE SHADOW: 0 12px 32px rgba(2,6,23,0.6) + 1px BORDER</text>
+
+  <rect x="92" y="510" width="588" height="218" rx="6" fill="#101520" stroke="#273248"/>
+  <text x="116" y="544" fill="#22D3EE" font-family="monospace" font-size="12">PIPELINE NODE &amp; TIMELINE ITEM (DARK)</text>
+  <rect x="116" y="566" width="210" height="84" rx="4" fill="#171E2E" stroke="#22D3EE"/>
+  <text x="134" y="596" fill="#F4F6FA" font-family="monospace" font-size="13" font-weight="700">n8n / AI Agents</text>
+  <text x="134" y="622" fill="#34D399" font-family="monospace" font-size="11">● ACTIVE ORCHESTRATION</text>
+  <line x1="326" y1="608" x2="416" y2="608" stroke="#22D3EE" stroke-width="2" stroke-dasharray="6 4"/>
+  <rect x="416" y="566" width="236" height="84" rx="4" fill="#171E2E" stroke="#34D399"/>
+  <text x="434" y="596" fill="#F4F6FA" font-family="monospace" font-size="13" font-weight="700">Salesforce CRM</text>
+  <text x="434" y="622" fill="#94A3B8" font-family="monospace" font-size="11">69 FORMS / 32 PAGES</text>
+  <text x="116" y="694" fill="#94A3B8" font-family="monospace" font-size="11">IMAGE FILTER: natural tone + subtle 1px border · NO HARSH WHITE GLOW</text>
+
+  <!-- LIGHT SIDE -->
+  <rect x="732" y="120" width="644" height="640" rx="8" fill="#F7F7F5" stroke="#CBD5E1"/>
+  <text x="760" y="156" fill="#0E7490" font-family="monospace" font-size="12">THEME 02 // LIGHT EDITORIAL (INDEPENDENTLY TUNED)</text>
+  <rect x="760" y="178" width="588" height="54" rx="4" fill="#FFFFFF" stroke="#E2E4DE"/>
+  <text x="782" y="210" fill="#0F172A" font-family="sans-serif" font-size="14" font-weight="700">ZA · MD ZAFAR ANSARI</text>
+  <rect x="1238" y="191" width="90" height="28" rx="4" fill="#EFEFE9" stroke="#0E7490"/><text x="1283" y="209" text-anchor="middle" fill="#0E7490" font-family="monospace" font-size="10">☾ DARK</text>
+
+  <rect x="760" y="256" width="588" height="230" rx="6" fill="#FFFFFF" stroke="#E2E4DE"/>
+  <text x="784" y="290" fill="#047857" font-family="monospace" font-size="12">CASE STUDY // 02</text>
+  <text x="784" y="324" fill="#0F172A" font-family="sans-serif" font-size="22" font-weight="700">Unified EdTech Platform</text>
+  <text x="784" y="354" fill="#334155" font-family="sans-serif" font-size="13">WordPress marketing funnels merged with React/Node.js LMS &amp; Salesforce.</text>
+  <rect x="784" y="380" width="136" height="38" rx="4" fill="#0E7490"/><text x="852" y="404" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="12" font-weight="700">Explore System</text>
+  <rect x="934" y="380" width="136" height="38" rx="4" fill="none" stroke="#64748B"/><text x="1002" y="404" text-anchor="middle" fill="#0F172A" font-family="sans-serif" font-size="12" font-weight="600">Architecture</text>
+  <text x="784" y="458" fill="#475569" font-family="monospace" font-size="11">SURFACE SHADOW: 0 8px 24px rgba(15,23,42,0.06) + 1px BORDER</text>
+
+  <rect x="760" y="510" width="588" height="218" rx="6" fill="#FFFFFF" stroke="#E2E4DE"/>
+  <text x="784" y="544" fill="#0E7490" font-family="monospace" font-size="12">PIPELINE NODE &amp; TIMELINE ITEM (LIGHT)</text>
+  <rect x="784" y="566" width="210" height="84" rx="4" fill="#EFEFE9" stroke="#0E7490" stroke-width="1.5"/>
+  <text x="802" y="596" fill="#0F172A" font-family="monospace" font-size="13" font-weight="700">n8n / AI Agents</text>
+  <text x="802" y="622" fill="#047857" font-family="monospace" font-size="11">● ACTIVE ORCHESTRATION</text>
+  <line x1="994" y1="608" x2="1084" y2="608" stroke="#0E7490" stroke-width="2" stroke-dasharray="6 4"/>
+  <rect x="1084" y="566" width="236" height="84" rx="4" fill="#EFEFE9" stroke="#047857" stroke-width="1.5"/>
+  <text x="1102" y="596" fill="#0F172A" font-family="monospace" font-size="13" font-weight="700">Salesforce CRM</text>
+  <text x="1102" y="622" fill="#334155" font-family="monospace" font-size="11">69 FORMS / 32 PAGES</text>
+  <text x="784" y="694" fill="#475569" font-family="monospace" font-size="11">DEEPENED ACCENTS (#0E7490 / #047857) GUARANTEE ≥4.99:1 CONTRAST</text>
+</svg>

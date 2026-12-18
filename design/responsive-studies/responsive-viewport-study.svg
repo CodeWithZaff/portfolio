@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 760" width="1440" height="760">
+  <rect width="1440" height="760" fill="#090C12"/>
+  <text x="56" y="48" fill="#22D3EE" font-family="monospace" font-size="13" letter-spacing="2">PHASE 1D // RESPONSIVE VIEWPORT VALIDATION STUDY</text>
+  <text x="56" y="82" fill="#F4F6FA" font-family="sans-serif" font-size="26" font-weight="700">320px Minimum Width Through 1920px Ultrawide Reflow Matrix</text>
+
+  <g font-family="monospace" font-size="12">
+    <rect x="56" y="118" width="1328" height="580" rx="8" fill="#101520" stroke="#273248"/>
+    <text x="84" y="156" fill="#22D3EE">VIEWPORT     GRID     HERO / 3D LATTICE          WORK SHOWCASE           PIPELINE       NAV</text>
+    <line x1="84" y1="174" x2="1356" y2="174" stroke="#273248"/>
+    <text x="84" y="214" fill="#F4F6FA">1920px       12 col   1440px Centered + Hairline  Pinned Rail (620px)     4-Node Row     Full Bar</text>
+    <text x="84" y="264" fill="#22D3EE">1440px (Pri) 12 col   7/5 Split + R3F Lattice     Pinned Rail (620px)     4-Node Row     Full Bar</text>
+    <text x="84" y="314" fill="#F4F6FA">1280px       12 col   7/5 Split + R3F Lattice     Pinned Rail (580px)     4-Node Row     Full Bar</text>
+    <line x1="84" y1="340" x2="1356" y2="340" stroke="#222B3D"/>
+    <text x="84" y="380" fill="#CBD5E1">1024px       8/12     7/5 Compact + R3F Lattice   Pinned Rail Threshold   4-Node Row     Full Bar</text>
+    <text x="84" y="430" fill="#22D3EE">768px (Tab)  8 col    Stacked + SVG Lattice       Unpinned Vertical Cards 4-Node Row     Drawer ☰</text>
+    <line x1="84" y1="456" x2="1356" y2="456" stroke="#222B3D"/>
+    <text x="84" y="496" fill="#CBD5E1">430px        4 col    Stacked + SVG Lattice       Vertical Panels         Vertical Stack Drawer ☰</text>
+    <text x="84" y="546" fill="#34D399">390px (Pri)  4 col    Stacked + SVG Lattice       Vertical Panels         Vertical Stack Drawer ☰</text>
+    <text x="84" y="596" fill="#CBD5E1">360px        4 col    Stacked + SVG Lattice       Vertical Panels         Vertical Stack Drawer ☰</text>
+    <text x="84" y="646" fill="#34D399">320px (Min)  4 col    44px H1 clamp, 0px overflow Vertical Panels         Vertical Stack Compact</text>
+  </g>
+</svg>

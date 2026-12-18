@@ -1,0 +1,60 @@
+{
+  "version": "1.0.0-phase1c",
+  "status": "draft-pending-content-approval",
+  "baseUrl": "https://codewithzaff.github.io/portfolio",
+  "titleTemplate": "%s | MD Zafar Ansari — Senior Web Developer & Automation Architect",
+  "routes": {
+    "/": {
+      "title": "MD Zafar Ansari — Senior Web Developer & Automation Architect",
+      "description": "Senior Web Developer and Automation Architect specializing in Next.js 15, React 19, TypeScript, Headless WordPress CMS, Node.js microservices, and n8n AI workflows.",
+      "canonical": "https://codewithzaff.github.io/portfolio/",
+      "robots": "index, follow",
+      "ogType": "website",
+      "ogImage": "https://codewithzaff.github.io/portfolio/og-cover.png"
+    },
+    "/work/": {
+      "title": "Engineering Case Studies | MD Zafar Ansari",
+      "description": "Selected architecture case studies across Headless WordPress CMS, decoupled Next.js platforms, Node.js document microservices, and n8n AI business automation.",
+      "canonical": "https://codewithzaff.github.io/portfolio/work/",
+      "robots": "index, follow"
+    },
+    "/work/[slug]/": {
+      "titleTemplate": "{projectTitle} — Architecture Case Study | MD Zafar Ansari",
+      "descriptionTemplate": "{projectSummary}",
+      "canonicalTemplate": "https://codewithzaff.github.io/portfolio/work/{slug}/",
+      "robots": "index, follow"
+    },
+    "/privacy/": {
+      "title": "Privacy Notice | MD Zafar Ansari",
+      "description": "Privacy and data-handling notice for contact inquiries on codewithzaff.github.io/portfolio.",
+      "canonical": "https://codewithzaff.github.io/portfolio/privacy/",
+      "robots": "noindex, follow"
+    }
+  },
+  "structuredData": {
+    "recommendedTypes": ["Person", "WebSite", "ProfilePage", "BreadcrumbList", "CreativeWork"],
+    "excludedProperties": ["award", "aggregateRating", "review", "unverifiedCredentials"],
+    "personDraft": {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "MD Zafar Ansari",
+      "jobTitle": "Senior Web Developer & Automation Architect",
+      "url": "https://codewithzaff.github.io/portfolio/",
+      "email": "mailto:Zafaransari4347@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "addressCountry": "IN"
+      },
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "St. Xavier's College, Ranchi"
+      },
+      "sameAs": [
+        "https://github.com/CodeWithZaff",
+        "https://www.linkedin.com/in/md-zafar-ansari-0763aa227/"
+      ]
+    }
+  }
+}

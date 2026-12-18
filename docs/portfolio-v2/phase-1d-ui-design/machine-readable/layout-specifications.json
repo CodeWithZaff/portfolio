@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0-phase1d",
+  "tokenSource": "../../design-tokens.json",
+  "deploymentBasePath": "/portfolio",
+  "containers": {
+    "fullBleed": { "maxWidth": "100%", "overflowX": "clip" },
+    "standard": { "maxWidth": "semantic.layout.containerMax", "desktopMargin": "64px", "tabletMargin": "32px", "mobileMargin": "20px" },
+    "editorial": { "maxWidth": "semantic.layout.editorialMax" },
+    "caseStudyProse": { "maxWidth": "semantic.layout.caseStudyMax", "measure": "semantic.layout.proseMeasure" }
+  },
+  "routes": {
+    "/": { "layoutType": "eight-scene-narrative", "pinnedSectionsMax": 1 },
+    "/work/": { "layoutType": "filterable-editorial-archive", "gridDesktopCols": 3, "gridTabletCols": 2, "gridMobileCols": 1 },
+    "/work/[slug]/": { "layoutType": "eight-part-technical-case-study", "container": "caseStudyProse" },
+    "/404": { "layoutType": "centered-editorial-recovery", "minHeight": "calc(100vh - 76px)" }
+  }
+}

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 760" width="1440" height="760">
+  <rect width="1440" height="760" fill="#090C12"/>
+  <text x="56" y="48" fill="#22D3EE" font-family="monospace" font-size="13" letter-spacing="2">PHASE 1D // SYSTEM FALLBACKS &amp; INTERACTION STATES</text>
+  <text x="56" y="82" fill="#F4F6FA" font-family="sans-serif" font-size="26" font-weight="700">Resilient Fallback States — WebGL, Media, Archive, Resume &amp; Copy-Email</text>
+
+  <g font-family="sans-serif">
+    <rect x="56" y="118" width="424" height="280" rx="6" fill="#101520" stroke="#22D3EE"/>
+    <text x="80" y="152" fill="#22D3EE" font-family="monospace" font-size="12">01 // WEBGL UNAVAILABLE / MOBILE SVG FALLBACK</text>
+    <rect x="80" y="172" width="376" height="160" rx="4" fill="#090C12" stroke="#273248"/>
+    <g transform="translate(268,252)" fill="none" stroke-width="1.5">
+      <polygon points="0,-44 40,-22 0,0 -40,-22" stroke="#5E7291"/>
+      <polygon points="40,-22 0,0 0,44 40,22" stroke="#22D3EE"/>
+      <polygon points="-40,-22 0,0 0,44 -40,22" stroke="#34D399"/>
+    </g>
+    <text x="80" y="366" fill="#CBD5E1" font-size="12">Renders static isometric SVG lattice (&lt;4KB) silently with zero error.</text>
+
+    <rect x="508" y="118" width="424" height="280" rx="6" fill="#101520" stroke="#5E7291"/>
+    <text x="532" y="152" fill="#94A3B8" font-family="monospace" font-size="12">02 // MISSING OR LOADING MEDIA PLACEHOLDER</text>
+    <rect x="532" y="172" width="376" height="160" rx="4" fill="#171E2E" stroke="#334155" stroke-dasharray="6 4"/>
+    <text x="720" y="246" text-anchor="middle" fill="#CBD5E1" font-family="monospace" font-size="12">[ SANITIZED ARCHITECTURE VIEW ]</text>
+    <text x="720" y="272" text-anchor="middle" fill="#94A3B8" font-size="12">Fallback keeps layout 16:9 ratio (CLS = 0)</text>
+    <text x="532" y="366" fill="#CBD5E1" font-size="12">No broken browser alt-icon; clean architectural schematic fallback.</text>
+
+    <rect x="960" y="118" width="424" height="280" rx="6" fill="#101520" stroke="#34D399"/>
+    <text x="984" y="152" fill="#34D399" font-family="monospace" font-size="12">03 // COPY-EMAIL SUCCESS &amp; FAILURE STATES</text>
+    <rect x="984" y="172" width="376" height="68" rx="4" fill="#090C12" stroke="#34D399"/>
+    <text x="1004" y="212" fill="#34D399" font-family="monospace" font-size="12">✓ Copied Zafaransari4347@gmail.com (role="status")</text>
+    <rect x="984" y="256" width="376" height="68" rx="4" fill="#090C12" stroke="#F87171"/>
+    <text x="1004" y="296" fill="#F87171" font-family="monospace" font-size="12">! Clipboard blocked — use Email Zafar → (mailto:)</text>
+    <text x="984" y="366" fill="#CBD5E1" font-size="12">Direct mailto: fallback always sits beside Copy button.</text>
+
+    <rect x="56" y="424" width="648" height="270" rx="6" fill="#101520" stroke="#FBBF24"/>
+    <text x="80" y="458" fill="#FBBF24" font-family="monospace" font-size="12">04 // RESUME PDF UNAVAILABLE / PENDING FALLBACK</text>
+    <rect x="80" y="482" width="600" height="120" rx="4" fill="#090C12" stroke="#334155"/>
+    <text x="102" y="522" fill="#F4F6FA" font-size="15" font-weight="700">Public Resume Redaction Pending Approval</text>
+    <text x="102" y="550" fill="#CBD5E1" font-size="13">If PDF asset fails or is unavailable, offer "Request Resume via Email →" directly.</text>
+    <text x="80" y="644" fill="#CBD5E1" font-size="12">Never link to deleted 2023 PDF or unredacted CV with raw phone number.</text>
+
+    <rect x="736" y="424" width="648" height="270" rx="6" fill="#101520" stroke="#5E7291"/>
+    <text x="760" y="458" fill="#22D3EE" font-family="monospace" font-size="12">05 // EMPTY PROJECT ARCHIVE FILTER STATE</text>
+    <rect x="760" y="482" width="600" height="120" rx="4" fill="#090C12" stroke="#5E7291" stroke-dasharray="5 4"/>
+    <text x="784" y="522" fill="#F4F6FA" font-size="15" font-weight="700">No projects match the selected filter.</text>
+    <rect x="784" y="544" width="136" height="36" rx="4" fill="#22D3EE"/><text x="852" y="567" text-anchor="middle" fill="#090C12" font-size="12" font-weight="700">Reset Filters</text>
+    <text x="760" y="644" fill="#CBD5E1" font-size="12">Single-click filter reset returns focus cleanly to "All" tab.</text>
+  </g>
+</svg>

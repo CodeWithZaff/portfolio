@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0-phase1d",
+  "tokenSource": "../../design-tokens.json",
+  "components": [
+    { "id": "HeaderNav", "heightDesktop": "76px", "heightMobile": "64px", "states": ["initial", "scrolled-sticky", "focus-visible"], "minTouchTarget": "44px" },
+    { "id": "MobileDrawer", "maxWidth": "380px", "states": ["closed", "open"], "a11y": ["aria-modal", "focus-trap", "escape-close", "focus-restore"] },
+    { "id": "PrimaryButton", "minHeight": "44px", "bgToken": "accent.primary", "fgToken": "accent.onPrimary", "states": ["default", "hover", "active", "focus-visible", "disabled", "magnetic-desktop"] },
+    { "id": "SecondaryButton", "minHeight": "44px", "borderToken": "border.control", "fgToken": "text.primary", "states": ["default", "hover", "active", "focus-visible", "disabled"] },
+    { "id": "ThemeToggle", "minHitBox": "44px", "states": ["dark-active", "light-active", "hover", "focus-visible"] },
+    { "id": "ProjectRailPanel", "desktopWidth": "min(620px, 68vw)", "mobileWidth": "100%", "states": ["default", "hover", "focus-within"] },
+    { "id": "PipelineNode", "states": ["default", "selected", "active-flow", "paused", "focus-visible"] },
+    { "id": "CopyEmailControl", "states": ["default", "hover", "focus-visible", "copy-success", "copy-failure"] },
+    { "id": "CodeBlock", "fontToken": "typography.code", "overflowX": "auto" }
+  ]
+}

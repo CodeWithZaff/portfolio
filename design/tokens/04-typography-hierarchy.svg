@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 960" width="1440" height="960">
+  <rect width="1440" height="960" fill="#090C12"/>
+  <text x="64" y="52" fill="#22D3EE" font-family="monospace" font-size="13" letter-spacing="2">PHASE 1B // VISUAL ARTIFACT 04</text>
+  <text x="64" y="86" fill="#F4F6FA" font-family="sans-serif" font-size="28" font-weight="700">Typography Scale &amp; Fluid Clamp Hierarchy</text>
+
+  <g stroke="#222B3D" stroke-width="1">
+    <line x1="64" y1="114" x2="1376" y2="114"/><line x1="64" y1="226" x2="1376" y2="226"/>
+    <line x1="64" y1="320" x2="1376" y2="320"/><line x1="64" y1="404" x2="1376" y2="404"/>
+    <line x1="64" y1="484" x2="1376" y2="484"/><line x1="64" y1="556" x2="1376" y2="556"/>
+    <line x1="64" y1="628" x2="1376" y2="628"/><line x1="64" y1="704" x2="1376" y2="704"/>
+    <line x1="64" y1="790" x2="1376" y2="790"/><line x1="64" y1="890" x2="1376" y2="890"/>
+  </g>
+
+  <g font-family="monospace" font-size="12" fill="#94A3B8">
+    <text x="64" y="148">DISPLAY XL</text><text x="64" y="170" fill="#22D3EE">clamp(2.75rem, 6.2vw, 5.75rem) / 0.96</text>
+    <text x="64" y="262">DISPLAY L</text><text x="64" y="284" fill="#22D3EE">clamp(2.25rem, 4.5vw, 4.0rem) / 1.02</text>
+    <text x="64" y="352">H1 / DISPLAY M</text><text x="64" y="374" fill="#22D3EE">clamp(2.0rem, 3.6vw, 3.25rem) / 1.08</text>
+    <text x="64" y="436">H2 / SECTION</text><text x="64" y="458" fill="#22D3EE">clamp(1.625rem, 2.8vw, 2.5rem) / 1.15</text>
+    <text x="64" y="514">H3 / SUBSECTION</text><text x="64" y="534" fill="#22D3EE">clamp(1.25rem, 1.8vw, 1.75rem) / 1.25</text>
+    <text x="64" y="586">BODY LARGE</text><text x="64" y="606" fill="#22D3EE">clamp(1.0625rem, 1.2vw, 1.25rem) / 1.60</text>
+    <text x="64" y="658">BODY REGULAR</text><text x="64" y="678" fill="#22D3EE">1rem (16px) / 1.65 · max 68ch</text>
+    <text x="64" y="736">EYEBROW &amp; TECH</text><text x="64" y="756" fill="#22D3EE">0.75rem (12px) / 1.40 · +0.08em</text>
+    <text x="64" y="832">METRIC NUMERAL</text><text x="64" y="852" fill="#34D399">clamp(2.25rem, 4vw, 3.5rem) · tabular</text>
+  </g>
+
+  <text x="430" y="192" fill="#F4F6FA" font-family="sans-serif" font-size="68" font-weight="700" letter-spacing="-2">Digital Architecture.</text>
+  <text x="430" y="286" fill="#F4F6FA" font-family="sans-serif" font-size="48" font-weight="700" letter-spacing="-1.2">Full-Stack &amp; AI Systems</text>
+  <text x="430" y="374" fill="#F4F6FA" font-family="sans-serif" font-size="38" font-weight="700" letter-spacing="-0.8">Senior Web Developer &amp; Lead</text>
+  <text x="430" y="454" fill="#F4F6FA" font-family="sans-serif" font-size="30" font-weight="600" letter-spacing="-0.5">Featured Engineering Case Studies</text>
+  <text x="430" y="528" fill="#CBD5E1" font-family="sans-serif" font-size="22" font-weight="600">WILA — Decoupled Next.js 15 &amp; Headless WordPress CMS</text>
+  <text x="430" y="596" fill="#CBD5E1" font-family="sans-serif" font-size="18">Unifying marketing velocity with resilient Node.js microservices and QA pipelines.</text>
+  <text x="430" y="672" fill="#94A3B8" font-family="sans-serif" font-size="16">Built custom Gutenberg block plugins and n8n AI workflows while maintaining 99.9% uptime across Nginx and Docker.</text>
+  <text x="430" y="752" fill="#22D3EE" font-family="monospace" font-size="13" letter-spacing="1.5">01 // ARCHITECTURE DECISION RECORDS · NEXT.JS 15 · TYPESCRIPT · PLAYWRIGHT</text>
+  <text x="430" y="856" fill="#F4F6FA" font-family="monospace" font-size="46" font-weight="700">99.9%   50+   69/32   3.5+ YRS</text>
+</svg>

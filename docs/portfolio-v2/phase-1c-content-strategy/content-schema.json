@@ -1,0 +1,281 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PortfolioContentModel",
+  "version": "1.0.0-phase1c",
+  "description": "Framework-independent schema separating public portfolio payload from private verification/confidentiality metadata.",
+  "definitions": {
+    "VerificationStatus": {
+      "type": "string",
+      "enum": ["cv-supported", "user-confirmed", "publicly-verifiable", "pending-confirmation", "conflicting-information", "unsupported", "excluded"]
+    },
+    "PublicationState": {
+      "type": "string",
+      "enum": ["draft", "pending-verification", "pending-permission", "approved", "published", "archived"]
+    },
+    "ConfidentialityLevel": {
+      "type": "string",
+      "enum": ["public", "sanitized-conceptual", "restricted-nda", "private-internal"]
+    },
+    "ProfessionalProfile": {
+      "type": "object",
+      "required": ["fullName", "displayName", "primaryTitle", "location", "summaryShort", "summaryExtended"],
+      "properties": {
+        "fullName": { "type": "string", "example": "MD Zafar Ansari" },
+        "displayName": { "type": "string", "example": "Zafar Ansari" },
+        "primaryTitle": { "type": "string", "example": "Senior Web Developer & Automation Architect" },
+        "secondaryTitles": { "type": "array", "items": { "type": "string" } },
+        "location": { "type": "string", "example": "Bengaluru, Karnataka, India" },
+        "experienceLabel": { "type": "string", "example": "3.5+ Years" },
+        "summaryShort": { "type": "string", "maxLength": 240 },
+        "summaryExtended": { "type": "string", "maxLength": 900 },
+        "pillars": { "type": "array", "minItems": 4, "maxItems": 4, "items": { "type": "string" } }
+      }
+    },
+    "ProfessionalExperience": {
+      "type": "object",
+      "required": ["id", "role", "organization", "engagementType", "durationLabel", "dateConfirmed", "responsibilities", "technologies"],
+      "properties": {
+        "id": { "type": "string" },
+        "role": { "type": "string" },
+        "organization": { "type": "string" },
+        "location": { "type": "string" },
+        "engagementType": { "type": "string", "enum": ["full-time", "freelance", "consulting", "unconfirmed"] },
+        "startDate": { "type": ["string", "null"], "format": "date", "description": "YYYY-MM or null while pending confirmation" },
+        "endDate": { "type": ["string", "null"], "description": "YYYY-MM, Present, or null while pending" },
+        "durationLabel": { "type": "string" },
+        "dateConfirmed": { "type": "boolean" },
+        "responsibilities": { "type": "array", "items": { "type": "string" } },
+        "leadershipHighlights": { "type": "array", "items": { "type": "string" } },
+        "technologies": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "Education": {
+      "type": "object",
+      "required": ["degree", "institution", "location", "graduationYear"],
+      "properties": {
+        "degree": { "type": "string", "example": "Bachelor of Science in Information Technology" },
+        "institution": { "type": "string", "example": "St. Xavier's College" },
+        "location": { "type": "string", "example": "Ranchi, Jharkhand" },
+        "graduationYear": { "type": "integer", "example": 2017 }
+      }
+    },
+    "AchievementMetric": {
+      "type": "object",
+      "required": ["id", "value", "label", "context", "source", "verificationStatus"],
+      "properties": {
+        "id": { "type": "string" },
+        "value": { "type": "string", "example": "99.9%" },
+        "label": { "type": "string", "example": "Production Uptime" },
+        "context": { "type": "string", "example": "Across multi-domain Nginx, Docker, and Hostinger deployments" },
+        "source": { "type": "string" },
+        "verificationStatus": { "$ref": "#/definitions/VerificationStatus" }
+      }
+    },
+    "ProjectSummary": {
+      "type": "object",
+      "required": ["slug", "title", "category", "status", "summary", "problemStatement", "stack", "verifiedOutcome", "tier", "publicationState"],
+      "properties": {
+        "slug": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+        "title": { "type": "string" },
+        "category": { "type": "string" },
+        "status": { "type": "string", "enum": ["production", "completed-private", "active-development", "prototype", "poc", "internal-platform", "archived", "unconfirmed"] },
+        "summary": { "type": "string", "maxLength": 220 },
+        "problemStatement": { "type": "string" },
+        "stack": { "type": "array", "items": { "type": "string" } },
+        "verifiedOutcome": { "type": "string" },
+        "tier": { "type": "string", "enum": ["flagship", "supporting", "pending-evidence", "excluded"] },
+        "publicationState": { "$ref": "#/definitions/PublicationState" },
+        "publicRepoUrl": { "type": ["string", "null"], "format": "uri" },
+        "liveUrl": { "type": ["string", "null"], "format": "uri" }
+      }
+    },
+    "ProjectCaseStudy": {
+      "type": "object",
+      "required": ["overview", "businessContext", "engineeringChallenges", "architectureSolution", "individualContributions", "resultsOutcomes", "technicalReflection", "supportingEvidence"],
+      "properties": {
+        "overview": {
+          "type": "object",
+          "required": ["title", "slug", "category", "status", "summary", "individualRole"],
+          "properties": {
+            "title": { "type": "string" },
+            "slug": { "type": "string" },
+            "category": { "type": "string" },
+            "status": { "type": "string" },
+            "summary": { "type": "string" },
+            "organization": { "type": ["string", "null"] },
+            "timeline": { "type": ["string", "null"] },
+            "individualRole": { "type": "string" }
+          }
+        },
+        "businessContext": {
+          "type": "object",
+          "properties": {
+            "problem": { "type": "string" },
+            "stakeholderRequirements": { "type": "array", "items": { "type": "string" } },
+            "existingLimitations": { "type": "array", "items": { "type": "string" } },
+            "objectives": { "type": "array", "items": { "type": "string" } }
+          }
+        },
+        "engineeringChallenges": { "type": "array", "items": { "type": "string" } },
+        "architectureSolution": {
+          "type": "object",
+          "properties": {
+            "architectureSummary": { "type": "string" },
+            "stack": { "type": "array", "items": { "type": "string" } },
+            "componentBoundaries": { "type": "array", "items": { "type": "string" } },
+            "dataFlow": { "type": "string" },
+            "integrations": { "type": "array", "items": { "type": "string" } },
+            "adrs": { "type": "array", "items": { "type": "string" } }
+          }
+        },
+        "individualContributions": {
+          "type": "object",
+          "properties": {
+            "personallyDesigned": { "type": "array", "items": { "type": "string" } },
+            "personallyImplemented": { "type": "array", "items": { "type": "string" } },
+            "ledOrCoordinated": { "type": "array", "items": { "type": "string" } },
+            "collaboratedOn": { "type": "array", "items": { "type": "string" } },
+            "maintained": { "type": "array", "items": { "type": "string" } },
+            "proposedOnly": { "type": "array", "items": { "type": "string" } }
+          }
+        },
+        "resultsOutcomes": { "type": "array", "items": { "type": "string" } },
+        "technicalReflection": {
+          "type": "object",
+          "properties": {
+            "tradeOffs": { "type": "array", "items": { "type": "string" } },
+            "lessonsLearned": { "type": "array", "items": { "type": "string" } },
+            "futureImprovements": { "type": "array", "items": { "type": "string" } }
+          }
+        },
+        "supportingEvidence": {
+          "type": "object",
+          "properties": {
+            "repoUrl": { "type": ["string", "null"] },
+            "liveUrl": { "type": ["string", "null"] },
+            "screenshotsApproved": { "type": "boolean" },
+            "diagramId": { "type": ["string", "null"] }
+          }
+        }
+      }
+    },
+    "TechnologyCategory": {
+      "type": "object",
+      "required": ["id", "name", "items"],
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["name", "evidenceClassification", "appliedProjects"],
+            "properties": {
+              "name": { "type": "string" },
+              "evidenceClassification": { "type": "string", "enum": ["cv-verified", "portfolio-implementation-only", "pending-confirmation"] },
+              "appliedProjects": { "type": "array", "items": { "type": "string" } }
+            }
+          }
+        }
+      }
+    },
+    "ArchitectureDiagram": {
+      "type": "object",
+      "required": ["id", "title", "sanitized", "nodes", "edges"],
+      "properties": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "sanitized": { "type": "boolean", "const": true },
+        "nodes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "label", "layer", "description"],
+            "properties": {
+              "id": { "type": "string" },
+              "label": { "type": "string" },
+              "layer": { "type": "string", "enum": ["system", "automation", "service", "storage"] },
+              "description": { "type": "string" }
+            }
+          }
+        },
+        "edges": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["from", "to", "protocol"],
+            "properties": {
+              "from": { "type": "string" },
+              "to": { "type": "string" },
+              "protocol": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "AutomationWorkflow": {
+      "type": "object",
+      "required": ["id", "title", "businessProblem", "trigger", "input", "processing", "decisionLogic", "integration", "output", "businessValue", "individualContribution", "implementationStatus"],
+      "properties": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "businessProblem": { "type": "string" },
+        "trigger": { "type": "string" },
+        "input": { "type": "string" },
+        "processing": { "type": "string" },
+        "decisionLogic": { "type": "string" },
+        "integration": { "type": "string" },
+        "output": { "type": "string" },
+        "businessValue": { "type": "string" },
+        "individualContribution": { "type": "string" },
+        "implementationStatus": { "type": "string" }
+      }
+    },
+    "SocialLink": {
+      "type": "object",
+      "required": ["platform", "label", "url", "approved"],
+      "properties": {
+        "platform": { "type": "string", "enum": ["github", "linkedin", "email"] },
+        "label": { "type": "string" },
+        "url": { "type": "string" },
+        "approved": { "type": "boolean" }
+      }
+    },
+    "ContactInformation": {
+      "type": "object",
+      "required": ["publicEmail", "location", "publishPhone", "formProviderStatus"],
+      "properties": {
+        "publicEmail": { "type": "string", "format": "email" },
+        "location": { "type": "string" },
+        "publishPhone": { "type": "boolean", "default": false },
+        "formProviderStatus": { "type": "string", "enum": ["pending-selection", "web3forms", "formspree", "custom-api", "mailto-only"] }
+      }
+    },
+    "SeoMetadata": {
+      "type": "object",
+      "required": ["route", "title", "description", "canonicalUrl", "robotsIndex"],
+      "properties": {
+        "route": { "type": "string" },
+        "title": { "type": "string", "maxLength": 65 },
+        "description": { "type": "string", "maxLength": 160 },
+        "canonicalUrl": { "type": "string", "format": "uri" },
+        "ogTitle": { "type": "string" },
+        "ogDescription": { "type": "string" },
+        "ogImage": { "type": "string" },
+        "robotsIndex": { "type": "boolean" }
+      }
+    },
+    "MediaAsset": {
+      "type": "object",
+      "required": ["id", "currentPath", "assetType", "intendedUsage", "publicationState", "replacementRequired"],
+      "properties": {
+        "id": { "type": "string" },
+        "currentPath": { "type": ["string", "null"] },
+        "assetType": { "type": "string", "enum": ["portrait", "screenshot", "diagram", "resume-pdf", "og-image", "icon"] },
+        "intendedUsage": { "type": "string" },
+        "publicationState": { "$ref": "#/definitions/PublicationState" },
+        "replacementRequired": { "type": "boolean" }
+      }
+    }
+  }
+}

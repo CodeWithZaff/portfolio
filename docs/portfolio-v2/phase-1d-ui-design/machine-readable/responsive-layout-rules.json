@@ -1,0 +1,10 @@
+{
+  "version": "1.0.0-phase1d",
+  "breakpoints": {
+    "mobileCompact": { "maxWidth": 479, "cols": 4, "gutter": "16px", "margin": "20px", "headerResumeVisible": false, "latticeMode": "static-svg" },
+    "mobile": { "minWidth": 320, "maxWidth": 767, "cols": 4, "gutter": "16px", "margin": "20px", "projectShowcase": "vertical-stack", "pipelineDirection": "vertical", "latticeMode": "static-svg" },
+    "tablet": { "minWidth": 768, "maxWidth": 1023, "cols": 8, "gutter": "20px", "margin": "32px", "projectShowcase": "vertical-stack", "pipelineDirection": "horizontal-4col", "latticeMode": "static-svg" },
+    "desktop": { "minWidth": 1024, "cols": 12, "gutter": "24px", "margin": "64px", "projectShowcase": "pinned-horizontal-rail", "pipelineDirection": "horizontal-4col", "latticeMode": "lazy-r3f-webgl" }
+  },
+  "verifiedTestWidths": [1920, 1440, 1280, 1024, 768, 430, 390, 360, 320]
+}

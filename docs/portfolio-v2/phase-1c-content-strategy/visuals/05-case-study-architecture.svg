@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 820" width="1440" height="820">
+  <rect width="1440" height="820" fill="#090C12"/>
+  <text x="64" y="52" fill="#22D3EE" font-family="monospace" font-size="13" letter-spacing="2">PHASE 1C // IA VISUAL 05</text>
+  <text x="64" y="86" fill="#F4F6FA" font-family="sans-serif" font-size="28" font-weight="700">Engineering Case Study Content Model (/work/[slug]/)</text>
+
+  <g font-family="sans-serif">
+    <rect x="64" y="128" width="420" height="184" rx="6" fill="#101520" stroke="#22D3EE"/>
+    <text x="86" y="160" fill="#22D3EE" font-family="monospace" font-size="12">A // PROJECT OVERVIEW</text>
+    <text x="86" y="190" fill="#F4F6FA" font-size="16" font-weight="700">Title · Slug · Category · Status</text>
+    <text x="86" y="218" fill="#CBD5E1" font-size="13">• Organization (if NDA cleared)</text>
+    <text x="86" y="242" fill="#CBD5E1" font-size="13">• Confirmed Timeline &amp; Individual Role</text>
+    <text x="86" y="266" fill="#CBD5E1" font-size="13">• Executive 2-line Summary</text>
+
+    <rect x="510" y="128" width="420" height="184" rx="6" fill="#101520" stroke="#273248"/>
+    <text x="532" y="160" fill="#22D3EE" font-family="monospace" font-size="12">B // BUSINESS CONTEXT</text>
+    <text x="532" y="190" fill="#F4F6FA" font-size="16" font-weight="700">Problem &amp; Objectives</text>
+    <text x="532" y="218" fill="#CBD5E1" font-size="13">• Original operational bottleneck</text>
+    <text x="532" y="242" fill="#CBD5E1" font-size="13">• Stakeholder requirements</text>
+    <text x="532" y="266" fill="#CBD5E1" font-size="13">• Legacy constraints</text>
+
+    <rect x="956" y="128" width="420" height="184" rx="6" fill="#101520" stroke="#273248"/>
+    <text x="978" y="160" fill="#22D3EE" font-family="monospace" font-size="12">C // ENGINEERING CHALLENGES</text>
+    <text x="978" y="190" fill="#F4F6FA" font-size="16" font-weight="700">Constraints &amp; Non-Functional Reqs</text>
+    <text x="978" y="218" fill="#CBD5E1" font-size="13">• Scalability &amp; Integration complexity</text>
+    <text x="978" y="242" fill="#CBD5E1" font-size="13">• Security, SEO &amp; Performance targets</text>
+    <text x="978" y="266" fill="#CBD5E1" font-size="13">• Accessibility &amp; QA requirements</text>
+
+    <rect x="64" y="338" width="644" height="214" rx="6" fill="#101520" stroke="#34D399"/>
+    <text x="86" y="370" fill="#34D399" font-family="monospace" font-size="12">D // ARCHITECTURE &amp; SOLUTION</text>
+    <text x="86" y="400" fill="#F4F6FA" font-size="17" font-weight="700">System Boundaries, Data Flow &amp; ADRs</text>
+    <text x="86" y="430" fill="#CBD5E1" font-size="13">• Decoupled system architecture &amp; component boundaries</text>
+    <text x="86" y="454" fill="#CBD5E1" font-size="13">• Sanitized interactive SVG architecture diagram (no internal URLs/PII)</text>
+    <text x="86" y="478" fill="#CBD5E1" font-size="13">• Verified tech stack + external API orchestration</text>
+    <text x="86" y="502" fill="#CBD5E1" font-size="13">• Key Architectural Decision Records (ADRs)</text>
+
+    <rect x="732" y="338" width="644" height="214" rx="6" fill="#101520" stroke="#22D3EE"/>
+    <text x="754" y="370" fill="#22D3EE" font-family="monospace" font-size="12">E // INDIVIDUAL CONTRIBUTIONS (TRANSPARENCY MATRIX)</text>
+    <text x="754" y="400" fill="#F4F6FA" font-size="17" font-weight="700">Clear Ownership Attribution</text>
+    <text x="754" y="430" fill="#CBD5E1" font-size="13">• Personally Designed vs. Personally Implemented</text>
+    <text x="754" y="454" fill="#CBD5E1" font-size="13">• Led / Coordinated vs. Collaborated On</text>
+    <text x="754" y="478" fill="#CBD5E1" font-size="13">• Maintained vs. Proposed Only (never blurred)</text>
+
+    <rect x="64" y="578" width="420" height="184" rx="6" fill="#101520" stroke="#34D399"/>
+    <text x="86" y="610" fill="#34D399" font-family="monospace" font-size="12">F // VERIFIED RESULTS</text>
+    <text x="86" y="640" fill="#F4F6FA" font-size="16" font-weight="700">Outcomes &amp; Qualitative Gains</text>
+    <text x="86" y="668" fill="#CBD5E1" font-size="13">• Only CV/user-verified numbers</text>
+    <text x="86" y="692" fill="#CBD5E1" font-size="13">• Clear scope (team vs. individual)</text>
+    <text x="86" y="716" fill="#CBD5E1" font-size="13">• Zero fabricated benchmarks</text>
+
+    <rect x="510" y="578" width="420" height="184" rx="6" fill="#101520" stroke="#273248"/>
+    <text x="532" y="610" fill="#22D3EE" font-family="monospace" font-size="12">G // TECHNICAL REFLECTION</text>
+    <text x="532" y="640" fill="#F4F6FA" font-size="16" font-weight="700">Trade-Offs &amp; Lessons</text>
+    <text x="532" y="668" fill="#CBD5E1" font-size="13">• Why decoupled/headless chosen</text>
+    <text x="532" y="692" fill="#CBD5E1" font-size="13">• Reliability &amp; QA lessons</text>
+    <text x="532" y="716" fill="#CBD5E1" font-size="13">• Future evolution roadmap</text>
+
+    <rect x="956" y="578" width="420" height="184" rx="6" fill="#101520" stroke="#273248"/>
+    <text x="978" y="610" fill="#22D3EE" font-family="monospace" font-size="12">H // SUPPORTING EVIDENCE</text>
+    <text x="978" y="640" fill="#F4F6FA" font-size="16" font-weight="700">Approved Artifacts &amp; Links</text>
+    <text x="978" y="668" fill="#CBD5E1" font-size="13">• Public Repo (e.g., wilacms)</text>
+    <text x="978" y="692" fill="#CBD5E1" font-size="13">• Approved URLs / Screenshots</text>
+    <text x="978" y="716" fill="#CBD5E1" font-size="13">• Sanitized Architecture Diagrams</text>
+  </g>
+</svg>

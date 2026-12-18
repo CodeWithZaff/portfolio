@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 720" width="1440" height="720">
+  <rect width="1440" height="720" fill="#090C12"/>
+  <text x="64" y="52" fill="#22D3EE" font-family="monospace" font-size="13" letter-spacing="2">PHASE 1C // IA VISUAL 04</text>
+  <text x="64" y="86" fill="#F4F6FA" font-family="sans-serif" font-size="28" font-weight="700">Engineering Manager &amp; CTO Technical Evaluation Journey</text>
+
+  <g font-family="sans-serif">
+    <rect x="64" y="136" width="300" height="320" rx="6" fill="#101520" stroke="#22D3EE"/>
+    <text x="86" y="172" fill="#22D3EE" font-family="monospace" font-size="12">STEP 01 // CODE &amp; CRAFT CHECK</text>
+    <text x="86" y="204" fill="#F4F6FA" font-size="17" font-weight="700">Inspect Live Frontend</text>
+    <text x="86" y="238" fill="#CBD5E1" font-size="13">• Evaluates LCP, keyboard nav,</text>
+    <text x="86" y="258" fill="#CBD5E1" font-size="13">  motion discipline, theme parity</text>
+    <text x="86" y="288" fill="#CBD5E1" font-size="13">• Reads Pillar Positioning:</text>
+    <text x="86" y="308" fill="#CBD5E1" font-size="13">  Architecture + Automation</text>
+    <text x="86" y="424" fill="#94A3B8" font-family="monospace" font-size="11">TRUST: Portfolio itself = proof</text>
+
+    <line x1="364" y1="296" x2="400" y2="296" stroke="#22D3EE" stroke-width="2"/>
+    <rect x="400" y="136" width="300" height="320" rx="6" fill="#101520" stroke="#273248"/>
+    <text x="422" y="172" fill="#22D3EE" font-family="monospace" font-size="12">STEP 02 // OWNERSHIP AUDIT</text>
+    <text x="422" y="204" fill="#F4F6FA" font-size="17" font-weight="700">Leadership &amp; QA Rigor</text>
+    <text x="422" y="238" fill="#CBD5E1" font-size="13">• Checks EdTech Organization [NDA Pending] Tech Lead</text>
+    <text x="422" y="258" fill="#CBD5E1" font-size="13">  ownership (ADRs, Nginx/Docker)</text>
+    <text x="422" y="288" fill="#CBD5E1" font-size="13">• Verifies Playwright E2E + Jest</text>
+    <text x="422" y="308" fill="#CBD5E1" font-size="13">  regression suites &amp; 99.9% SLA</text>
+    <text x="422" y="424" fill="#94A3B8" font-family="monospace" font-size="11">TRUST: Testing + Infra discipline</text>
+
+    <line x1="700" y1="296" x2="736" y2="296" stroke="#22D3EE" stroke-width="2"/>
+    <rect x="736" y="136" width="300" height="320" rx="6" fill="#101520" stroke="#34D399"/>
+    <text x="758" y="172" fill="#34D399" font-family="monospace" font-size="12">STEP 03 // DEEP CASE STUDY</text>
+    <text x="758" y="204" fill="#F4F6FA" font-size="17" font-weight="700">MDX Architecture Read</text>
+    <text x="758" y="238" fill="#CBD5E1" font-size="13">• Opens /work/wila-headless-cms/</text>
+    <text x="758" y="258" fill="#CBD5E1" font-size="13">• Reviews Component Boundaries,</text>
+    <text x="758" y="278" fill="#CBD5E1" font-size="13">  Individual Contributions &amp; ADRs</text>
+    <text x="758" y="308" fill="#CBD5E1" font-size="13">• Audits GitHub repo (wilacms)</text>
+    <text x="758" y="424" fill="#34D399" font-family="monospace" font-size="11">TRUST: Public Code + Trade-offs</text>
+
+    <line x1="1036" y1="296" x2="1072" y2="296" stroke="#34D399" stroke-width="2"/>
+    <rect x="1072" y="136" width="304" height="320" rx="6" fill="#171E2E" stroke="#34D399"/>
+    <text x="1094" y="172" fill="#34D399" font-family="monospace" font-size="12">STEP 04 // SYSTEMS &amp; CONTACT</text>
+    <text x="1094" y="204" fill="#F4F6FA" font-size="17" font-weight="700">Automation Fit &amp; Outreach</text>
+    <text x="1094" y="238" fill="#CBD5E1" font-size="13">• Inspects n8n / AI Agents /</text>
+    <text x="1094" y="258" fill="#CBD5E1" font-size="13">  Node.js PDF Pipeline Graph</text>
+    <text x="1094" y="288" fill="#CBD5E1" font-size="13">• Confirms B2B/Client readiness</text>
+    <text x="1094" y="308" fill="#CBD5E1" font-size="13">• Books interview via Email/Form</text>
+    <text x="1094" y="424" fill="#34D399" font-family="monospace" font-size="11">TRUST: Clear Individual Scope</text>
+  </g>
+
+  <rect x="64" y="488" width="1312" height="168" rx="8" fill="#101520" stroke="#273248"/>
+  <text x="92" y="526" fill="#22D3EE" font-family="monospace" font-size="12">KEYBOARD &amp; NON-LINEAR NAVIGATION SUPPORT</text>
+  <text x="92" y="560" fill="#CBD5E1" font-family="sans-serif" font-size="14">• Skip link jumps straight to &lt;main&gt;; header nav anchors jump directly to #experience, #work, or #systems.</text>
+  <text x="92" y="590" fill="#CBD5E1" font-family="sans-serif" font-size="14">• Direct /work/ index lets technical leads bypass the horizontal rail and filter projects by domain immediately.</text>
+  <text x="92" y="620" fill="#CBD5E1" font-family="sans-serif" font-size="14">• Case studies enforce strict distinction between Personally Designed, Personally Implemented, Led, and Collaborated.</text>
+</svg>

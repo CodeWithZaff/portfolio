@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Phase 1D Design Prototype — MD Zafar Ansari</title>
+  <script>
+    (function(){var t=new URLSearchParams(location.search).get('theme');if(t==='light'||t==='dark'){document.documentElement.setAttribute('data-theme',t);}})();
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <div class="prototype-banner font-mono">
+    <span>PHASE 1D ISOLATED DESIGN PROTOTYPE // NOT PRODUCTION CODE</span>
+    <span>PROVISIONAL COPY — PENDING PHASE 0A/1C CONFIRMATIONS</span>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-lockup" aria-label="MD Zafar Ansari Home">
+        <svg width="28" height="24" viewBox="0 0 110 94" aria-hidden="true">
+          <path d="M4,6 H68 L14,88 H74" fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="square"/>
+          <path d="M38,88 L70,12 L102,88" fill="none" stroke="var(--accent-primary)" stroke-width="10" stroke-linecap="square"/>
+          <line x1="50" y1="62" x2="90" y2="62" stroke="var(--accent-secondary)" stroke-width="8" stroke-linecap="square"/>
+        </svg>
+        <span class="brand-name font-display">ZAFAR ANSARI</span>
+      </a>
+
+      <nav class="nav-links font-mono" aria-label="Primary">
+        <a href="#hero" class="active">Home</a>
+        <a href="#identity">About</a>
+        <a href="#experience">Experience</a>
+        <a href="work.html">Work</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#resume-pending" class="btn btn-secondary btn-sm font-mono header-resume-btn" aria-label="Download Public Resume PDF (Draft Pending)">Resume ↓</a>
+        <button id="theme-toggle" class="icon-btn font-mono" type="button" aria-pressed="false" aria-label="Switch color theme">☀ Light</button>
+        <button id="mobile-menu-open" class="icon-btn mobile-menu-trigger font-mono" type="button" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+    <div class="progress-bar" aria-hidden="true"></div>
+  </header>
+
+  <div id="mobile-drawer" class="mobile-drawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+    <div class="mobile-drawer-panel">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <span class="font-mono" style="font-size:12px;color:var(--accent-primary);">NAVIGATION</span>
+        <button id="mobile-menu-close" class="icon-btn font-mono" type="button" aria-label="Close menu">✕</button>
+      </div>
+      <nav class="mobile-drawer-nav font-mono" aria-label="Mobile Primary">
+        <a href="#hero">01. Home</a>
+        <a href="#identity">02. About</a>
+        <a href="#experience">03. Experience</a>
+        <a href="work.html">04. Work Archive</a>
+        <a href="#systems">05. Systems &amp; AI</a>
+        <a href="#contact">06. Contact</a>
+      </nav>
+      <a href="#resume-pending" class="btn btn-primary" style="margin-top:auto;">Download Resume ↓</a>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- SCENE 01: CINEMATIC HERO -->
+    <section id="hero" class="scene">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow font-mono">MD ZAFAR ANSARI // BENGALURU</p>
+          <p class="hero-role font-mono">Senior Web Developer &amp; Automation Architect</p>
+          <h1 class="hero-h1 font-display">ENGINEER.<br/>ARCHITECT.<br/>BUILDER.</h1>
+          <p class="lead">Designing decoupled Next.js platforms, Headless WordPress ecosystems, Node.js microservices, and n8n/AI workflows across EdTech, healthcare, and eCommerce.</p>
+          <div class="cta-row">
+            <a href="#work" class="btn btn-primary">Explore My Work →</a>
+            <a href="#resume-pending" class="btn btn-secondary">Download Resume ↓</a>
+          </div>
+          <span class="scroll-cue font-mono">↓ SCROLL TO EXPLORE ARCHITECTURE</span>
+        </div>
+
+        <div class="lattice-frame" aria-hidden="true">
+          <svg width="260" height="240" viewBox="-120 -120 240 240">
+            <g fill="none" stroke-width="2">
+              <polygon points="0,-96 84,-48 0,0 -84,-48" stroke="var(--lattice-outer)"/>
+              <polygon points="-84,-48 0,0 0,96 -84,48" stroke="var(--lattice-outer)"/>
+              <polygon points="84,-48 0,0 0,96 84,48" stroke="var(--lattice-inner)"/>
+              <polygon points="0,-48 42,-24 0,0 -42,-24" stroke="var(--lattice-inner)"/>
+              <polygon points="-42,-24 0,0 0,48 -42,24" stroke="var(--lattice-accent)"/>
+              <polygon points="42,-24 0,0 0,48 42,24" stroke="var(--lattice-node)"/>
+            </g>
+            <circle cx="0" cy="-96" r="4" fill="var(--lattice-inner)"/>
+            <circle cx="84" cy="-48" r="4" fill="var(--lattice-accent)"/>
+            <circle cx="-84" cy="48" r="4" fill="var(--lattice-node)"/>
+            <circle cx="0" cy="0" r="5" fill="var(--lattice-inner)"/>
+          </svg>
+          <span class="font-mono" style="font-size:11px;color:var(--text-muted);">CONCEPTUAL 3D LATTICE PLACEHOLDER (VARIATION 01 · SVG FALLBACK)</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCENE 02: PROFESSIONAL IDENTITY -->
+    <section id="identity" class="scene scene-alt">
+      <div class="container editorial-container identity-grid">
+        <figure style="margin:0;">
+          <div class="portrait-placeholder">
+            <span class="font-mono" style="font-size:11px;color:var(--accent-primary);">PORTRAIT PLACEHOLDER // 4:5</span>
+            <div>
+              <p style="font-weight:700;margin:0 0 6px;">Editorial Portrait Pending</p>
+              <p style="font-size:13px;color:var(--text-muted);margin:0;">Requires ≥1000×1250px neutral studio portrait (replacing bright cutout assets in DP/).</p>
+            </div>
+            <span class="font-mono" style="font-size:11px;color:var(--text-muted);">TREATMENT: MONOCHROME / SUBTLE SLATE</span>
+          </div>
+        </figure>
+        <div>
+          <p class="eyebrow font-mono">01 // PROFESSIONAL IDENTITY</p>
+          <h2 class="h2 font-display">Connecting Frontend Craft, Backend Reliability &amp; Business Automation.</h2>
+          <p class="lead">With 3.5+ years of full-stack engineering experience, I build digital systems where user experience and operational automation operate as one cohesive architecture—backed by Architecture Decision Records, automated QA, and resilient infrastructure.</p>
+          <ul class="pillars-list">
+            <li><span class="font-mono" style="color:var(--accent-primary);">01</span><div><strong>Full-Stack Engineering</strong><br/><span style="color:var(--text-muted);font-size:14px;">Next.js 15, React 19, TypeScript, Tailwind CSS v4, Node.js, Express, REST APIs.</span></div></li>
+            <li><span class="font-mono" style="color:var(--accent-primary);">02</span><div><strong>System Architecture</strong><br/><span style="color:var(--text-muted);font-size:14px;">Headless WordPress CMS, decoupled microservices, ADRs, Docker, Nginx, SSL/TLS.</span></div></li>
+            <li><span class="font-mono" style="color:var(--accent-primary);">03</span><div><strong>AI &amp; Business Automation</strong><br/><span style="color:var(--text-muted);font-size:14px;">n8n, AI Agents, Salesforce API, Pabbly Connect, server-side PDF &amp; barcode workflows.</span></div></li>
+            <li><span class="font-mono" style="color:var(--accent-primary);">04</span><div><strong>Technical Leadership</strong><br/><span style="color:var(--text-muted);font-size:14px;">Architecture ownership, Playwright E2E + Jest QA pipelines, Core Web Vitals &amp; Technical SEO.</span></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCENE 03: IMPACT & ACHIEVEMENTS -->
+    <section id="impact" class="scene">
+      <div class="container">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:24px;">
+          <div>
+            <p class="eyebrow font-mono">02 // VERIFIED IMPACT</p>
+            <h2 class="h2 font-display" style="margin:0;">Operational Scale &amp; Delivery</h2>
+          </div>
+          <span class="provisional-tag font-mono">PROVISIONAL CV METRICS — SCOPE PENDING CONFIRMATION</span>
+        </div>
+        <div class="impact-ledger">
+          <div class="impact-cell">
+            <p class="impact-num font-mono tabular">3.5+</p>
+            <p class="impact-label">Years Experience</p>
+            <p class="impact-context">EdTech, healthcare &amp; eCommerce (exact dates pending).</p>
+          </div>
+          <div class="impact-cell">
+            <p class="impact-num font-mono tabular">50+</p>
+            <p class="impact-label">Landing Pages Enabled</p>
+            <p class="impact-context">Rapid marketing deployment via custom Gutenberg blocks.</p>
+          </div>
+          <div class="impact-cell">
+            <p class="impact-num font-mono tabular">69/32</p>
+            <p class="impact-label">Forms Unified to CRM</p>
+            <p class="impact-context">69 forms across 32 pages integrated with Salesforce via Pabbly.</p>
+          </div>
+          <div class="impact-cell">
+            <p class="impact-num font-mono tabular">99.9%</p>
+            <p class="impact-label">Infrastructure Uptime</p>
+            <p class="impact-context">Multi-domain Nginx, Docker, Hostinger &amp; SSL hardening.</p>
+          </div>
+          <div class="impact-cell">
+            <p class="impact-num font-mono tabular">5</p>
+            <p class="impact-label">E-Commerce Builds</p>
+            <p class="impact-context">Custom themes, payment gateways &amp; checkout optimization.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCENE 04: EXPERIENCE & LEADERSHIP -->
+    <section id="experience" class="scene scene-alt">
+      <div class="container editorial-container timeline-grid">
+        <div class="timeline-sticky">
+          <p class="eyebrow font-mono">03 // EXPERIENCE &amp; LEADERSHIP</p>
+          <h2 class="h2 font-display">Career Progression</h2>
+          <p class="lead">Progression from e-commerce and independent consulting into technical leadership across web ecosystems, microservices, and automation.</p>
+          <span class="provisional-tag font-mono">EMPLOYMENT DATES PENDING CONFIRMATION</span>
+        </div>
+        <ol class="timeline-list">
+          <li class="timeline-item">
+            <span class="font-mono" style="font-size:12px;color:var(--accent-primary);">BENGALURU · [START DATE PENDING] – PRESENT</span>
+            <h3 class="h3 font-display" style="margin-top:6px;">Senior Web Developer &amp; Technical Lead</h3>
+            <p style="margin:0 0 12px;color:var(--text-secondary);">EdTech Organization & Associated Brands [Employer Name NDA Pending] <span class="provisional-tag font-mono">NDA CHECK PENDING</span></p>
+            <ul style="padding-left:18px;margin:0;color:var(--text-secondary);font-size:14px;">
+              <li>Architected frontend WordPress ecosystems unified with Node.js backend microservices and admission portals.</li>
+              <li>Built custom Gutenberg block plugins (Drag Globe, Marquee, Hover Cards) supporting 50+ rapid landing pages.</li>
+              <li>Designed internal n8n + AI agent workflows for CRM lead routing, SEO content generation, and sales enablement.</li>
+              <li>Engineered React/TypeScript admission microservice with PDF generation, barcode tracking &amp; government APIs.</li>
+              <li>Maintained 99.9% uptime (Nginx, Docker, Hostinger) and instituted Playwright E2E + Jest QA pipelines.</li>
+            </ul>
+          </li>
+          <li class="timeline-item">
+            <span class="font-mono" style="font-size:12px;color:var(--accent-primary);">[DATES PENDING · 2 YRS LATEST CV / 1.5 YRS 2023 CV]</span>
+            <h3 class="h3 font-display" style="margin-top:6px;">Web Developer &amp; E-commerce Specialist</h3>
+            <p style="margin:0 0 12px;color:var(--text-secondary);">E-Commerce Brand [Employer Name NDA Pending] <span class="provisional-tag font-mono">DURATION &amp; NDA PENDING</span></p>
+            <ul style="padding-left:18px;margin:0;color:var(--text-secondary);font-size:14px;">
+              <li>Developed 5 dynamic e-commerce websites owning custom themes, payment gateways, and checkout UX optimization.</li>
+            </ul>
+          </li>
+          <li class="timeline-item">
+            <span class="font-mono" style="font-size:12px;color:var(--accent-primary);">FREELANCE · [DATE RANGE PENDING]</span>
+            <h3 class="h3 font-display" style="margin-top:6px;">Freelance Technical Consultant</h3>
+            <p style="margin:0;color:var(--text-secondary);font-size:14px;">Led full-stack development, CMS architecture, server deployment, and third-party API integrations for startup clients.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- SCENE 05: SELECTED ENGINEERING WORK -->
+    <section id="work" class="scene">
+      <div class="container">
+        <div class="rail-header">
+          <div>
+            <p class="eyebrow font-mono">04 // SELECTED ENGINEERING WORK (PINNED RAIL DESKTOP / STACKED MOBILE)</p>
+            <h2 class="h2 font-display" style="margin:0;">Flagship Case Studies</h2>
+          </div>
+          <a href="work.html" class="btn btn-secondary btn-sm font-mono">View All Projects →</a>
+        </div>
+
+        <div class="rail-track" role="region" aria-label="Selected Engineering Case Studies">
+          <article class="project-panel">
+            <div>
+              <span class="font-mono" style="font-size:12px;color:var(--accent-primary);">01 // HEADLESS CMS ARCHITECTURE</span>
+              <h3 class="h3 font-display" style="margin-top:8px;">WILA Headless CMS Architecture</h3>
+              <p style="font-size:14px;color:var(--text-secondary);">Decoupled WordPress REST API backend feeding a Next.js 15 + React 19 + TypeScript 5.8 frontend governed by ADRs.</p>
+            </div>
+            <div class="project-visual-stub">
+              <span class="font-mono" style="font-size:11px;color:var(--accent-secondary);">CONCEPTUAL ARCHITECTURE PREVIEW (NO FAKE SCREENSHOT)</span>
+              <span class="font-mono" style="font-size:12px;">WordPress REST API ──▶ Next.js 15 + Tailwind v4</span>
+            </div>
+            <div>
+              <div class="stack-row"><span class="tag font-mono">Next.js 15</span><span class="tag font-mono">React 19</span><span class="tag font-mono">TypeScript</span><span class="tag font-mono">WP REST API</span></div>
+              <div class="cta-row" style="margin:16px 0 0;"><a href="case-study-wila.html" class="btn btn-primary btn-sm">Read Case Study →</a><a href="https://github.com/CodeWithZaff/wilacms" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">GitHub ↗</a></div>
+            </div>
+          </article>
+
+          <article class="project-panel">
+            <div>
+              <span class="font-mono" style="font-size:12px;color:var(--accent-primary);">02 // MICROSERVICES &amp; QA</span>
+              <h3 class="h3 font-display" style="margin-top:8px;">Student Admission &amp; Document Automation</h3>
+              <p style="font-size:14px;color:var(--text-secondary);">React/TypeScript admission portal paired with a Node.js PDF &amp; barcode microservice, gov APIs, and Playwright/Jest QA.</p>
+            </div>
+            <div class="project-visual-stub">
+              <span class="font-mono" style="font-size:11px;color:var(--accent-secondary);">SANITIZED SERVICE DIAGRAM</span>
+              <span class="font-mono" style="font-size:12px;">React/TS Portal ──▶ Node.js PDF/Barcode ──▶ Gov API</span>
+            </div>
+            <div>
+              <div class="stack-row"><span class="tag font-mono">React</span><span class="tag font-mono">TypeScript</span><span class="tag font-mono">Node.js</span><span class="tag font-mono">Playwright</span></div>
+              <div class="cta-row" style="margin:16px 0 0;"><a href="case-study-admission.html" class="btn btn-primary btn-sm">Read Case Study →</a></div>
+            </div>
+          </article>
+
+          <article class="project-panel">
+            <div>
+              <span class="font-mono" style="font-size:12px;color:var(--accent-secondary);">03 // AI &amp; ORCHESTRATION</span>
+              <h3 class="h3 font-display" style="margin-top:8px;">AI-Driven Business Operations</h3>
+              <p style="font-size:14px;color:var(--text-secondary);">Agentic AI workflows via n8n automating lead intake, validation, CRM routing, SEO content &amp; sales enablement.</p>
+            </div>
+            <div class="project-visual-stub">
+              <span class="font-mono" style="font-size:11px;color:var(--accent-secondary);">CONCEPTUAL PIPELINE</span>
+              <span class="font-mono" style="font-size:12px;">Lead Trigger ──▶ n8n + AI Agents ──▶ CRM Sync</span>
+            </div>
+            <div>
+              <div class="stack-row"><span class="tag font-mono">n8n</span><span class="tag font-mono">AI Agents</span><span class="tag font-mono">Webhooks</span></div>
+              <div class="cta-row" style="margin:16px 0 0;"><a href="#automation" class="btn btn-secondary btn-sm">Inspect Workflow ↓</a></div>
+            </div>
+          </article>
+
+          <article class="project-panel">
+            <div>
+              <span class="font-mono" style="font-size:12px;color:var(--accent-primary);">04 // FULL-STACK INTEGRATION</span>
+              <h3 class="h3 font-display" style="margin-top:8px;">Unified EdTech Platform</h3>
+              <p style="font-size:14px;color:var(--text-secondary);">Merged WordPress marketing funnels with a custom React/Node.js LMS backend unified via Salesforce CRM automation.</p>
+            </div>
+            <div class="project-visual-stub">
+              <span class="font-mono" style="font-size:11px;color:var(--accent-secondary);">SYSTEM ARCHITECTURE</span>
+              <span class="font-mono" style="font-size:12px;">WP Funnels ──▶ Salesforce CRM ──▶ React/Node LMS</span>
+            </div>
+            <div>
+              <div class="stack-row"><span class="tag font-mono">WordPress</span><span class="tag font-mono">React</span><span class="tag font-mono">Node.js</span><span class="tag font-mono">Salesforce</span></div>
+              <div class="cta-row" style="margin:16px 0 0;"><a href="work.html" class="btn btn-secondary btn-sm">View in Archive →</a></div>
+            </div>
+          </article>
+
+          <article class="project-panel">
+            <div>
+              <span class="font-mono" style="font-size:12px;color:var(--accent-primary);">05 // CMS ENGINEERING</span>
+              <h3 class="h3 font-display" style="margin-top:8px;">Custom Gutenberg Block Engineering</h3>
+              <p style="font-size:14px;color:var(--text-secondary);">Custom interactive block plugins (Drag Globe, Marquee, Hover Cards) enabling rapid deployment of 50+ landing pages.</p>
+            </div>
+            <div class="project-visual-stub">
+              <span class="font-mono" style="font-size:11px;color:var(--accent-secondary);">BLOCK SYSTEM PREVIEW</span>
+              <span class="font-mono" style="font-size:12px;">Custom Block Library ──▶ 50+ Rapid Landing Pages</span>
+            </div>
+            <div>
+              <div class="stack-row"><span class="tag font-mono">Gutenberg</span><span class="tag font-mono">PHP</span><span class="tag font-mono">JavaScript</span></div>
+              <div class="cta-row" style="margin:16px 0 0;"><a href="work.html" class="btn btn-secondary btn-sm">View in Archive →</a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCENE 06: TECHNOLOGY ECOSYSTEM -->
+    <section id="systems" class="scene scene-alt">
+      <div class="container">
+        <p class="eyebrow font-mono">05 // TECHNOLOGY ECOSYSTEM (CV-VERIFIED · ZERO % BARS)</p>
+        <h2 class="h2 font-display">Applied Engineering Capabilities</h2>
+        <div class="eco-grid">
+          <div class="eco-group"><h3 class="font-mono" style="font-size:13px;color:var(--accent-primary);margin:0 0 8px;">01. FRONTEND ENGINEERING</h3><p style="margin:0;font-size:14px;color:var(--text-secondary);">Next.js 15, React 19, TypeScript 5.8, Tailwind CSS v4, JavaScript</p></div>
+          <div class="eco-group"><h3 class="font-mono" style="font-size:13px;color:var(--accent-primary);margin:0 0 8px;">02. BACKEND ENGINEERING</h3><p style="margin:0;font-size:14px;color:var(--text-secondary);">Node.js, Express.js, REST APIs, PHP, PDF &amp; Barcode Services</p></div>
+          <div class="eco-group"><h3 class="font-mono" style="font-size:13px;color:var(--accent-primary);margin:0 0 8px;">03. CMS &amp; COMMERCE</h3><p style="margin:0;font-size:14px;color:var(--text-secondary);">WordPress, Headless CMS, Gutenberg, Elementor Pro, Shopify</p></div>
+          <div class="eco-group"><h3 class="font-mono" style="font-size:13px;color:var(--accent-secondary);margin:0 0 8px;">04. DATABASE &amp; INFRASTRUCTURE</h3><p style="margin:0;font-size:14px;color:var(--text-secondary);">MongoDB, MySQL, Docker, Nginx, SSL/TLS, Hostinger, Git/GitHub</p></div>
+          <div class="eco-group"><h3 class="font-mono" style="font-size:13px;color:var(--accent-secondary);margin:0 0 8px;">05. AUTOMATION &amp; INTEGRATIONS</h3><p style="margin:0;font-size:14px;color:var(--text-secondary);">n8n, AI Agents, Agentic Workflows, Salesforce API, Pabbly, Webhooks</p></div>
+          <div class="eco-group"><h3 class="font-mono" style="font-size:13px;color:var(--accent-secondary);margin:0 0 8px;">06. QUALITY, ANALYTICS &amp; DESIGN</h3><p style="margin:0;font-size:14px;color:var(--text-secondary);">Playwright E2E, Jest, PostHog Analytics, CWV, Tech SEO, Schema, Figma, Penpot, ADRs</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCENE 07: AI & AUTOMATION -->
+    <section id="automation" class="scene">
+      <div class="container">
+        <p class="eyebrow font-mono">06 // AI &amp; AUTOMATION WORKFLOWS (SANITIZED CONCEPTUAL)</p>
+        <h2 class="h2 font-display">Turning Manual Operations into Resilient Pipelines</h2>
+        <div class="pipeline-box">
+          <div class="pipeline-controls">
+            <div class="tab-group" role="tablist" aria-label="Automation Workflows">
+              <button class="tab-btn font-mono" role="tab" aria-selected="true" data-wf-tab="ai-ops" data-wf-desc="Workflow 01: Lead Webhook -> n8n Validation & AI Agent Qualification -> Salesforce CRM Routing.">AI Business Operations</button>
+              <button class="tab-btn font-mono" role="tab" aria-selected="false" data-wf-tab="doc-service" data-wf-desc="Workflow 02: React/TS Admission Portal -> Node.js PDF & Barcode Microservice -> Government API & Playwright QA.">Document Microservice</button>
+            </div>
+            <button id="pipeline-pause-btn" class="btn btn-secondary btn-sm font-mono" type="button" aria-pressed="false">⏸ Pause Flow</button>
+          </div>
+          <div class="pipeline-nodes">
+            <button class="pipe-node" type="button" aria-pressed="true" data-pipe-node data-node-detail="Stage 01 — Intake: Standardized marketing forms & portal submissions trigger sanitized webhook payloads.">
+              <span class="font-mono" style="font-size:11px;color:var(--accent-primary);">01. INTAKE</span><br/><strong>WordPress / Portal</strong>
+            </button>
+            <button class="pipe-node" type="button" aria-pressed="false" data-pipe-node data-node-detail="Stage 02 — Orchestration: n8n + AI Agents validate fields, classify intent, and generate SEO/sales workflows.">
+              <span class="font-mono" style="font-size:11px;color:var(--accent-secondary);">02. ORCHESTRATION</span><br/><strong>n8n + AI Agents</strong>
+            </button>
+            <button class="pipe-node" type="button" aria-pressed="false" data-pipe-node data-node-detail="Stage 03 — Microservice: Node.js service handles server-side PDF creation, barcode tracking & external API sync.">
+              <span class="font-mono" style="font-size:11px;color:var(--accent-primary);">03. MICROSERVICE</span><br/><strong>Node.js + TS</strong>
+            </button>
+            <button class="pipe-node" type="button" aria-pressed="false" data-pipe-node data-node-detail="Stage 04 — CRM & QA: Direct Salesforce sync (69 forms / 32 pages) guarded by Playwright E2E + Jest.">
+              <span class="font-mono" style="font-size:11px;color:var(--accent-secondary);">04. CRM &amp; QA</span><br/><strong>Salesforce + E2E</strong>
+            </button>
+          </div>
+          <div class="node-inspector" aria-live="polite">
+            <span class="font-mono" style="font-size:11px;color:var(--accent-primary);">NODE INSPECTOR // </span>
+            <span id="node-inspector-text" style="font-size:14px;color:var(--text-secondary);">Stage 01 — Intake: Standardized marketing forms &amp; portal submissions trigger sanitized webhook payloads.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCENE 08: CONTACT & CLOSING -->
+    <section id="contact" class="scene scene-alt">
+      <div class="container editorial-container contact-grid">
+        <div>
+          <p class="eyebrow font-mono">07 // ENGINEERING PRACTICES &amp; EDUCATION</p>
+          <h2 class="h3 font-display">Rigor Behind Every Release</h2>
+          <p style="color:var(--text-secondary);font-size:14px;">• Architecture Decision Records (ADRs)<br/>• Playwright E2E &amp; Jest Unit Testing<br/>• Core Web Vitals, Security Hardening &amp; Schema<br/>• <strong>B.Sc. Information Technology</strong> — St. Xavier's College, Ranchi (2017)</p>
+        </div>
+        <div>
+          <p class="eyebrow font-mono">08 // COLLABORATION (EMAIL ONLY · NO PHONE/FORM)</p>
+          <h2 class="closing-statement font-display">LET'S BUILD<br/>WHAT'S NEXT.</h2>
+          <div class="cta-row">
+            <a href="mailto:Zafaransari4347@gmail.com" class="btn btn-primary">Email Zafar →</a>
+            <button id="copy-email-btn" class="btn btn-secondary font-mono" type="button">Copy Email</button>
+          </div>
+          <div id="copy-email-status" class="copy-feedback font-mono" role="status" aria-live="polite"></div>
+          <div class="cta-row" style="margin-top:16px;">
+            <a href="https://github.com/CodeWithZaff" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm font-mono">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/md-zafar-ansari-0763aa227/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm font-mono">LinkedIn ↗</a>
+            <a href="#resume-pending" class="btn btn-secondary btn-sm font-mono">Resume PDF ↓</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner font-mono" style="font-size:12px;color:var(--text-muted);">
+      <span>ZA // MD ZAFAR ANSARI — SENIOR WEB DEVELOPER &amp; AUTOMATION ARCHITECT</span>
+      <span>BUILT WITH NEXT.JS 15 · TAILWIND V4 · GSAP · R3F (PORTFOLIO COLOPHON)</span>
+    </div>
+  </footer>
+
+  <script src="prototype.js"></script>
+</body>
+</html>

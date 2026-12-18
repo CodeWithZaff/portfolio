@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 860" width="1440" height="860">
+  <rect width="1440" height="860" fill="#090C12"/>
+  <text x="64" y="52" fill="#22D3EE" font-family="monospace" font-size="13" letter-spacing="2">PHASE 1B // VISUAL ARTIFACT 08</text>
+  <text x="64" y="86" fill="#F4F6FA" font-family="sans-serif" font-size="28" font-weight="700">Motion Pattern Storyboard — Curves, Triggers &amp; Fallbacks</text>
+
+  <!-- Panel 1: Easing Curves -->
+  <rect x="64" y="120" width="420" height="330" rx="8" fill="#101520" stroke="#273248"/>
+  <text x="90" y="156" fill="#22D3EE" font-family="monospace" font-size="12">01 // EASING ARCHITECTURE</text>
+  <rect x="90" y="176" width="368" height="170" rx="4" fill="#090C12" stroke="#222B3D"/>
+  <path d="M110,326 C126,196 200,196 438,196" fill="none" stroke="#22D3EE" stroke-width="2.5"/>
+  <path d="M110,326 C210,326 290,196 438,196" fill="none" stroke="#34D399" stroke-width="2" stroke-dasharray="6 4"/>
+  <line x1="110" y1="326" x2="438" y2="196" stroke="#64748B" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="110" y="368" fill="#22D3EE" font-family="monospace" font-size="11">— expo.out (0.16, 1, 0.3, 1) Entrance / Reveal</text>
+  <text x="110" y="390" fill="#34D399" font-family="monospace" font-size="11">-- power2.inOut (0.45, 0, 0.55, 1) Transitions</text>
+  <text x="110" y="412" fill="#94A3B8" font-family="monospace" font-size="11">·· linear Scrub-linked ScrollTrigger (scrub: 0.8)</text>
+
+  <!-- Panel 2: Kinetic Typography & Image Mask -->
+  <rect x="510" y="120" width="420" height="330" rx="8" fill="#101520" stroke="#273248"/>
+  <text x="536" y="156" fill="#22D3EE" font-family="monospace" font-size="12">02 // SPLITTEXT &amp; CLIP-PATH REVEAL</text>
+  <rect x="536" y="176" width="368" height="170" rx="4" fill="#090C12" stroke="#222B3D"/>
+  <rect x="560" y="204" width="220" height="36" fill="none" stroke="#22D3EE" stroke-dasharray="4 3"/>
+  <text x="568" y="230" fill="#F4F6FA" font-family="sans-serif" font-size="22" font-weight="700">LINE 01 ↑ 0.04s</text>
+  <rect x="560" y="252" width="260" height="36" fill="none" stroke="#34D399" stroke-dasharray="4 3"/>
+  <text x="568" y="278" fill="#CBD5E1" font-family="sans-serif" font-size="22" font-weight="700">LINE 02 ↑ 0.08s</text>
+  <text x="536" y="370" fill="#CBD5E1" font-family="sans-serif" font-size="12">• Short headlines ≤8 words only; split.revert() cleanup</text>
+  <text x="536" y="394" fill="#CBD5E1" font-family="sans-serif" font-size="12">• Image wipe: clip-path inset(100% 0 0 0) → 0% (700ms)</text>
+  <text x="536" y="418" fill="#34D399" font-family="monospace" font-size="11">REDUCED MOTION: Instant final readable state</text>
+
+  <!-- Panel 3: Horizontal Case Study Rail -->
+  <rect x="956" y="120" width="420" height="330" rx="8" fill="#101520" stroke="#273248"/>
+  <text x="982" y="156" fill="#22D3EE" font-family="monospace" font-size="12">03 // PINNED HORIZONTAL RAIL (1 OF MAX 2)</text>
+  <rect x="982" y="176" width="368" height="170" rx="4" fill="#090C12" stroke="#222B3D"/>
+  <rect x="998" y="202" width="102" height="114" rx="4" fill="#171E2E" stroke="#22D3EE"/><text x="1014" y="264" fill="#F4F6FA" font-family="monospace" font-size="12">01 WILA</text>
+  <rect x="1114" y="202" width="102" height="114" rx="4" fill="#171E2E" stroke="#5E7291"/><text x="1130" y="264" fill="#CBD5E1" font-family="monospace" font-size="12">02 EDTECH</text>
+  <rect x="1230" y="202" width="102" height="114" rx="4" fill="#171E2E" stroke="#5E7291"/><text x="1246" y="264" fill="#CBD5E1" font-family="monospace" font-size="12">03 AI OPS</text>
+  <text x="982" y="370" fill="#CBD5E1" font-family="sans-serif" font-size="12">• ≥1024px: Pin + Scrub (0.8s) + Keyboard Next/Prev</text>
+  <text x="982" y="394" fill="#CBD5E1" font-family="sans-serif" font-size="12">• &lt;1024px: Unpinned vertical stack (no scroll trap)</text>
+  <text x="982" y="418" fill="#34D399" font-family="monospace" font-size="11">REDUCED MOTION: Vertical stack + Flip disabled</text>
+
+  <!-- Panel 4: Magnetic CTA & Counters -->
+  <rect x="64" y="476" width="644" height="320" rx="8" fill="#101520" stroke="#273248"/>
+  <text x="90" y="512" fill="#22D3EE" font-family="monospace" font-size="12">04 // MAGNETIC INTERACTION &amp; TABULAR COUNTERS</text>
+  <rect x="90" y="534" width="592" height="140" rx="4" fill="#090C12" stroke="#222B3D"/>
+  <circle cx="220" cy="604" r="48" fill="none" stroke="#22D3EE" stroke-dasharray="4 4"/>
+  <rect x="150" y="582" width="140" height="44" rx="4" fill="#22D3EE"/><text x="220" y="609" text-anchor="middle" fill="#090C12" font-family="sans-serif" font-size="13" font-weight="700">Pull ≤ 0.3x</text>
+  <text x="348" y="614" fill="#F4F6FA" font-family="monospace" font-size="36" font-weight="700">99.9%</text>
+  <text x="492" y="614" fill="#34D399" font-family="monospace" font-size="36" font-weight="700">50+</text>
+  <text x="90" y="706" fill="#CBD5E1" font-family="sans-serif" font-size="13">• Magnetic pull clamped * 0.3, elastic.out(1, 0.4) return, max 1–2 CTAs/viewport</text>
+  <text x="90" y="732" fill="#CBD5E1" font-family="sans-serif" font-size="13">• Counters use tabular-nums + aria-label with final value always in SSR DOM</text>
+  <text x="90" y="758" fill="#34D399" font-family="monospace" font-size="11">REDUCED MOTION: Static buttons (0px offset) + immediate final metrics</text>
+
+  <!-- Panel 5: Theme, Page Transition & Footer Curtain -->
+  <rect x="732" y="476" width="644" height="320" rx="8" fill="#101520" stroke="#273248"/>
+  <text x="758" y="512" fill="#22D3EE" font-family="monospace" font-size="12">05 // PAGE TRANSITION, PIPELINE PULSE &amp; FOOTER REVEAL</text>
+  <rect x="758" y="534" width="592" height="140" rx="4" fill="#090C12" stroke="#222B3D"/>
+  <rect x="782" y="556" width="250" height="96" rx="4" fill="#171E2E" stroke="#34D399"/>
+  <text x="800" y="592" fill="#F4F6FA" font-family="monospace" font-size="12">PAUSE / PLAY DATA FLOW</text>
+  <text x="800" y="618" fill="#94A3B8" font-family="monospace" font-size="11">Auto-pauses offscreen</text>
+  <rect x="1060" y="556" width="264" height="96" rx="4" fill="#171E2E" stroke="#22D3EE"/>
+  <text x="1078" y="592" fill="#F4F6FA" font-family="monospace" font-size="12">FOOTER CURTAIN REVEAL</text>
+  <text x="1078" y="618" fill="#94A3B8" font-family="monospace" font-size="11">Desktop ≥1024px · Focus safe</text>
+  <text x="758" y="706" fill="#CBD5E1" font-family="sans-serif" font-size="13">• Page exit faster than enter (200ms out / 350ms in); never stalls route swap</text>
+  <text x="758" y="732" fill="#CBD5E1" font-family="sans-serif" font-size="13">• Theme transition swaps CSS tokens cleanly with pre-paint FOUC prevention</text>
+  <text x="758" y="758" fill="#34D399" font-family="monospace" font-size="11">REDUCED MOTION: Instant crossfade (0–100ms), static footer, paused SVG packets</text>
+</svg>

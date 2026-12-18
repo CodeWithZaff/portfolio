@@ -1,0 +1,121 @@
+{
+  "version": "1.0.0-phase1c",
+  "weights": {
+    "technicalDepth": 0.25,
+    "businessImpact": 0.20,
+    "individualOwnership": 0.15,
+    "architectureComplexity": 0.15,
+    "audienceRelevance": 0.10,
+    "visualStorytelling": 0.10,
+    "evidenceAvailability": 0.05
+  },
+  "projects": [
+    {
+      "id": "proj-01",
+      "slug": "wila-headless-cms",
+      "name": "WILA Headless CMS Architecture",
+      "candidateNumber": 3,
+      "cvBacked": true,
+      "recommendation": "flagship",
+      "weightedScore": 8.95,
+      "publicRepo": "https://github.com/CodeWithZaff/wilacms",
+      "status": "pending-confirmation",
+      "permissionGate": "pending-confirmation"
+    },
+    {
+      "id": "proj-02",
+      "slug": "unified-edtech-platform",
+      "name": "Unified EdTech Platform",
+      "candidateNumber": 4,
+      "cvBacked": true,
+      "recommendation": "flagship",
+      "weightedScore": 8.70,
+      "publicRepo": null,
+      "status": "pending-confirmation",
+      "permissionGate": "pending-permission"
+    },
+    {
+      "id": "proj-03",
+      "slug": "ai-driven-business-operations",
+      "name": "AI-Driven Business Operations (n8n & AI Agents)",
+      "candidateNumber": 5,
+      "cvBacked": true,
+      "recommendation": "flagship",
+      "weightedScore": 8.65,
+      "publicRepo": null,
+      "status": "pending-confirmation",
+      "permissionGate": "pending-permission-sanitized"
+    },
+    {
+      "id": "proj-04",
+      "slug": "student-admission-and-pdf-service",
+      "name": "Student Admission Microservice & Server-Side PDF Workflows",
+      "candidateNumbers": [1, 2],
+      "cvBacked": true,
+      "recommendation": "flagship",
+      "note": "Track Admission Portal UI and Node.js PDF/Barcode Microservice cleanly without conflating separate repos/versions",
+      "weightedScore": 8.60,
+      "publicRepo": null,
+      "status": "pending-confirmation",
+      "permissionGate": "pending-permission"
+    },
+    {
+      "id": "proj-05",
+      "slug": "custom-gutenberg-block-engineering",
+      "name": "Custom Gutenberg Block Engineering & Landing System",
+      "candidateNumber": 7,
+      "cvBacked": true,
+      "recommendation": "flagship-or-supporting",
+      "weightedScore": 8.20,
+      "publicRepo": null,
+      "status": "pending-confirmation",
+      "permissionGate": "pending-permission"
+    },
+    {
+      "id": "proj-06",
+      "slug": "salesforce-crm-funnel-integration",
+      "name": "Salesforce CRM Integration Workflows (69 Forms / 32 Pages)",
+      "candidateNumber": 6,
+      "cvBacked": true,
+      "recommendation": "supporting",
+      "weightedScore": 7.75,
+      "publicRepo": null,
+      "status": "pending-confirmation",
+      "permissionGate": "pending-permission"
+    },
+    {
+      "id": "proj-07",
+      "slug": "ecommerce-store-builds",
+      "name": "Dynamic E-Commerce Website Development (5 Stores)",
+      "candidateNumber": 8,
+      "cvBacked": true,
+      "recommendation": "supporting",
+      "weightedScore": 7.55,
+      "publicRepo": null,
+      "status": "pending-confirmation",
+      "permissionGate": "pending-permission"
+    },
+    {
+      "id": "proj-08",
+      "slug": "product-analytics-posthog",
+      "name": "Product Analytics & PostHog Integration",
+      "candidateNumber": 10,
+      "cvBacked": "skill-only",
+      "recommendation": "requires-evidence",
+      "weightedScore": 5.10,
+      "status": "unsupported-as-standalone-project",
+      "permissionGate": "blocked-pending-evidence"
+    },
+    {
+      "id": "proj-09",
+      "slug": "internal-operations-ticketing",
+      "name": "Internal Operations and Ticketing Platform",
+      "candidateNumber": 9,
+      "cvBacked": false,
+      "recommendation": "excluded-pending-evidence",
+      "weightedScore": 0.0,
+      "status": "absent-from-cv-unverified",
+      "permissionGate": "blocked-pending-evidence-and-approval"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 860" width="1440" height="860">
+  <rect width="1440" height="860" fill="#090C12"/>
+  <text x="64" y="52" fill="#22D3EE" font-family="monospace" font-size="13" letter-spacing="2">PHASE 1B // VISUAL ARTIFACT 10</text>
+  <text x="64" y="86" fill="#F4F6FA" font-family="sans-serif" font-size="28" font-weight="700">Technical Visualization Language — Sanitized Architecture Nodes</text>
+
+  <!-- Node Taxonomy Legend -->
+  <rect x="64" y="120" width="1312" height="236" rx="8" fill="#101520" stroke="#273248"/>
+  <text x="92" y="156" fill="#22D3EE" font-family="monospace" font-size="12">01 // NODE TAXONOMY &amp; STATES (DARK THEME TOKENS)</text>
+
+  <!-- System Node -->
+  <rect x="92" y="180" width="230" height="140" rx="6" fill="#171E2E" stroke="#22D3EE" stroke-width="1.5"/>
+  <text x="112" y="210" fill="#22D3EE" font-family="monospace" font-size="11">SYSTEM / FRONTEND</text>
+  <text x="112" y="238" fill="#F4F6FA" font-family="sans-serif" font-size="16" font-weight="700">Next.js 15 / React 19</text>
+  <text x="112" y="264" fill="#94A3B8" font-family="sans-serif" font-size="12">Active Focus State</text>
+  <text x="112" y="298" fill="#22D3EE" font-family="monospace" font-size="11">● SELECTED / INSPECTED</text>
+
+  <!-- Service / Automation Node -->
+  <rect x="348" y="180" width="230" height="140" rx="6" fill="#171E2E" stroke="#34D399" stroke-width="1.5"/>
+  <text x="368" y="210" fill="#34D399" font-family="monospace" font-size="11">AUTOMATION / AI</text>
+  <text x="368" y="238" fill="#F4F6FA" font-family="sans-serif" font-size="16" font-weight="700">n8n + AI Agents</text>
+  <text x="368" y="264" fill="#94A3B8" font-family="sans-serif" font-size="12">Success / Operational</text>
+  <text x="368" y="298" fill="#34D399" font-family="monospace" font-size="11">✓ VERIFIED PIPELINE</text>
+
+  <!-- Database / CMS Node -->
+  <rect x="604" y="180" width="230" height="140" rx="6" fill="#101520" stroke="#5E7291" stroke-width="1.5"/>
+  <text x="624" y="210" fill="#94A3B8" font-family="monospace" font-size="11">CMS / STORAGE</text>
+  <text x="624" y="238" fill="#F4F6FA" font-family="sans-serif" font-size="16" font-weight="700">WordPress / MySQL</text>
+  <text x="624" y="264" fill="#94A3B8" font-family="sans-serif" font-size="12">Default Idle Node</text>
+  <text x="624" y="298" fill="#94A3B8" font-family="monospace" font-size="11">○ REST API / SCHEMA</text>
+
+  <!-- Inactive & Error States -->
+  <rect x="860" y="180" width="230" height="140" rx="6" fill="#090C12" stroke="#273248" opacity="0.7"/>
+  <text x="880" y="210" fill="#64748B" font-family="monospace" font-size="11">DIMMED / UNFILTERED</text>
+  <text x="880" y="238" fill="#94A3B8" font-family="sans-serif" font-size="16" font-weight="700">Inactive Node</text>
+  <text x="880" y="264" fill="#64748B" font-family="sans-serif" font-size="12">Opacity 0.45 when another</text>
+  <text x="880" y="282" fill="#64748B" font-family="sans-serif" font-size="12">pipeline tab is active</text>
+
+  <rect x="1116" y="180" width="230" height="140" rx="6" fill="#171E2E" stroke="#F87171" stroke-width="1.5"/>
+  <text x="1136" y="210" fill="#F87171" font-family="monospace" font-size="11">QA / GUARDRAIL STATE</text>
+  <text x="1136" y="238" fill="#F4F6FA" font-family="sans-serif" font-size="16" font-weight="700">Fallback / Retry</text>
+  <text x="1136" y="264" fill="#CBD5E1" font-family="sans-serif" font-size="12">Playwright + Jest check</text>
+  <text x="1136" y="298" fill="#F87171" font-family="monospace" font-size="11">! REGRESSION BLOCKED</text>
+
+  <!-- Conceptual Sanitized Pipeline Canvas -->
+  <rect x="64" y="382" width="1312" height="418" rx="8" fill="#101520" stroke="#273248"/>
+  <text x="92" y="420" fill="#22D3EE" font-family="monospace" font-size="12">02 // CONCEPTUAL SANITIZED DATA-FLOW DIAGRAM (WITH MANDATORY PAUSE/PLAY CONTROL)</text>
+  <rect x="1174" y="398" width="174" height="32" rx="4" fill="#171E2E" stroke="#5E7291"/>
+  <text x="1261" y="418" text-anchor="middle" fill="#F4F6FA" font-family="monospace" font-size="11">⏸ PAUSE FLOW PULSE</text>
+
+  <rect x="92" y="468" width="240" height="170" rx="6" fill="#090C12" stroke="#5E7291"/>
+  <text x="112" y="500" fill="#22D3EE" font-family="monospace" font-size="11">01. INTAKE LAYER</text>
+  <text x="112" y="532" fill="#F4F6FA" font-family="sans-serif" font-size="17" font-weight="700">WordPress &amp; Forms</text>
+  <text x="112" y="562" fill="#94A3B8" font-family="sans-serif" font-size="12">Gutenberg blocks &amp; unified</text>
+  <text x="112" y="580" fill="#94A3B8" font-family="sans-serif" font-size="12">capture endpoints</text>
+
+  <line x1="332" y1="553" x2="432" y2="553" stroke="#22D3EE" stroke-width="2" stroke-dasharray="6 4"/>
+  <polygon points="432,553 422,547 422,559" fill="#22D3EE"/>
+  <text x="382" y="538" text-anchor="middle" fill="#22D3EE" font-family="monospace" font-size="10">WEBHOOK</text>
+
+  <rect x="432" y="468" width="250" height="170" rx="6" fill="#090C12" stroke="#34D399" stroke-width="1.5"/>
+  <text x="452" y="500" fill="#34D399" font-family="monospace" font-size="11">02. ORCHESTRATION</text>
+  <text x="452" y="532" fill="#F4F6FA" font-family="sans-serif" font-size="17" font-weight="700">n8n + AI Agents</text>
+  <text x="452" y="562" fill="#94A3B8" font-family="sans-serif" font-size="12">Lead validation, routing,</text>
+  <text x="452" y="580" fill="#94A3B8" font-family="sans-serif" font-size="12">and sales enablement</text>
+
+  <line x1="682" y1="553" x2="782" y2="553" stroke="#34D399" stroke-width="2" stroke-dasharray="6 4"/>
+  <polygon points="782,553 772,547 772,559" fill="#34D399"/>
+  <text x="732" y="538" text-anchor="middle" fill="#34D399" font-family="monospace" font-size="10">REST API</text>
+
+  <rect x="782" y="468" width="250" height="170" rx="6" fill="#090C12" stroke="#22D3EE" stroke-width="1.5"/>
+  <text x="802" y="500" fill="#22D3EE" font-family="monospace" font-size="11">03. MICROSERVICE</text>
+  <text x="802" y="532" fill="#F4F6FA" font-family="sans-serif" font-size="17" font-weight="700">Node.js + TS Service</text>
+  <text x="802" y="562" fill="#94A3B8" font-family="sans-serif" font-size="12">Server-side PDF generation,</text>
+  <text x="802" y="580" fill="#94A3B8" font-family="sans-serif" font-size="12">barcode &amp; gov API sync</text>
+
+  <line x1="1032" y1="553" x2="1116" y2="553" stroke="#22D3EE" stroke-width="2" stroke-dasharray="6 4"/>
+  <polygon points="1116,553 1106,547 1106,559" fill="#22D3EE"/>
+  <text x="1074" y="538" text-anchor="middle" fill="#22D3EE" font-family="monospace" font-size="10">SYNC</text>
+
+  <rect x="1116" y="468" width="232" height="170" rx="6" fill="#090C12" stroke="#5E7291"/>
+  <text x="1136" y="500" fill="#CBD5E1" font-family="monospace" font-size="11">04. CRM &amp; QA</text>
+  <text x="1136" y="532" fill="#F4F6FA" font-family="sans-serif" font-size="17" font-weight="700">Salesforce &amp; E2E</text>
+  <text x="1136" y="562" fill="#94A3B8" font-family="sans-serif" font-size="12">Playwright + Jest verified</text>
+  <text x="1136" y="580" fill="#94A3B8" font-family="sans-serif" font-size="12">delivery workflows</text>
+
+  <rect x="92" y="676" width="1256" height="84" rx="4" fill="#090C12" stroke="#222B3D"/>
+  <text x="116" y="710" fill="#CBD5E1" font-family="sans-serif" font-size="13" font-weight="600">Keyboard &amp; Screen-Reader Architecture Contract</text>
+  <text x="116" y="736" fill="#94A3B8" font-family="sans-serif" font-size="12">Every node is a focusable &lt;button&gt; updating a live detail panel; animated dashes pause offscreen &amp; under prefers-reduced-motion.</text>
+</svg>
